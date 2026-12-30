@@ -1,0 +1,1077 @@
+﻿group,response,estimator,features,train_rows,test_rows,R2,original_R2,max_abs_diff,match,refit_path,check
+Benchmark,Kc,OLS,40,4000,48087,0.640715320035621,0.640715320035621,0.0,True,fitted/Benchmark/Kc/00_OLS.joblib,Predictions
+Benchmark,Kc,Ridge,40,4000,48087,0.5740567830422569,0.5740567830422569,0.0,True,fitted/Benchmark/Kc/01_Ridge.joblib,Predictions
+Benchmark,Kc,Lasso,40,4000,48087,0.6458242993140015,0.6458242993140015,0.0,True,fitted/Benchmark/Kc/02_Lasso.joblib,Predictions
+Benchmark,Kc,Huber,40,4000,48087,0.6263990180190443,0.6263990180190443,0.0,True,fitted/Benchmark/Kc/03_Huber.joblib,Predictions
+Benchmark,Kc,Median,40,4000,48087,0.6308396715287505,0.6308396715287505,0.0,True,fitted/Benchmark/Kc/04_Median.joblib,Predictions
+Benchmark,Kc,Gaussian KRR,40,4000,48087,0.6770272172567078,0.6770272172567078,0.0,True,fitted/Benchmark/Kc/05_Gaussian_KRR.joblib,Predictions
+Benchmark,Kc,Gaussian process,40,1500,48087,0.6609287018790059,0.6609287018790059,0.0,True,fitted/Benchmark/Kc/06_Gaussian_process.joblib,Predictions
+Benchmark,Kc,SVR,40,4000,48087,0.7218596399681021,0.7218596399681021,0.0,True,fitted/Benchmark/Kc/07_SVR.joblib,Predictions
+Benchmark,Kc,Tuned SVR,40,4000,48087,0.7095138162457315,0.7095138162457315,0.0,True,fitted/Benchmark/Kc/08_Tuned_SVR.joblib,Predictions
+Benchmark,Kc,MLP,40,4000,48087,0.677129706356512,0.677129706356512,0.0,True,fitted/Benchmark/Kc/09_MLP.joblib,Predictions
+Benchmark,Kc,Tree,40,4000,48087,0.5098049578367169,0.5098049578367169,0.0,True,fitted/Benchmark/Kc/10_Tree.joblib,Predictions
+Benchmark,Kc,Extra Trees,40,4000,48087,0.41208293406432084,0.41208293406432084,0.0,True,fitted/Benchmark/Kc/11_Extra_Trees.joblib,Predictions
+Benchmark,Kc,Tuned Extra Trees,40,4000,48087,0.6688549227650533,0.6688549227650533,0.0,True,fitted/Benchmark/Kc/12_Tuned_Extra_Trees.joblib,Predictions
+Benchmark,Kc,LSBoost,40,4000,48087,0.7115741196284828,0.7115741196284828,0.0,True,fitted/Benchmark/Kc/13_LSBoost.joblib,Predictions
+Benchmark,Kc,Boosted63,40,4000,48087,0.7149101530744073,0.7149101530744073,0.0,True,fitted/Benchmark/Kc/14_Boosted63.joblib,Predictions
+Benchmark,Kc,PairBoost,40,4000,48087,0.6855795509496256,0.6855795509496256,0.0,True,fitted/Benchmark/Kc/15_PairBoost.joblib,Predictions
+Benchmark,Kc,Stochastic GB,40,4000,48087,0.620601470419686,0.620601470419686,0.0,True,fitted/Benchmark/Kc/16_Stochastic_GB.joblib,Predictions
+Benchmark,Kc,XGBoost,40,4000,48087,0.7050080471047235,0.7050080471047235,0.0,True,fitted/Benchmark/Kc/17_XGBoost.joblib,Predictions
+Benchmark,Kc,DART,40,4000,48087,0.7120372148025189,0.7120372148025189,0.0,True,fitted/Benchmark/Kc/18_DART.joblib,Predictions
+Benchmark,Kc,LightGBM,40,4000,48087,0.7150381109160863,0.7150381109160863,0.0,True,fitted/Benchmark/Kc/19_LightGBM.joblib,Predictions
+Benchmark,Kc,GOSS,40,4000,48087,0.7104727677282003,0.7104727677282003,0.0,True,fitted/Benchmark/Kc/20_GOSS.joblib,Predictions
+Benchmark,Kc,CatBoost,40,4000,48087,0.7191310106200559,0.7191310106200559,0.0,True,fitted/Benchmark/Kc/21_CatBoost.joblib,Predictions
+Benchmark,Kc,NGBoost,40,4000,48087,0.607804752303216,0.607804752303216,0.0,True,fitted/Benchmark/Kc/22_NGBoost.joblib,Predictions
+Benchmark,Kw,OLS,40,4000,48087,0.27127328969070563,0.27127328969070563,0.0,True,fitted/Benchmark/Kw/00_OLS.joblib,Predictions
+Benchmark,Kw,Ridge,40,4000,48087,0.06425174109997789,0.06425174109997789,0.0,True,fitted/Benchmark/Kw/01_Ridge.joblib,Predictions
+Benchmark,Kw,Lasso,40,4000,48087,0.2816432709617208,0.2816432709617208,0.0,True,fitted/Benchmark/Kw/02_Lasso.joblib,Predictions
+Benchmark,Kw,Huber,40,4000,48087,0.2555729317425035,0.2555729317425035,0.0,True,fitted/Benchmark/Kw/03_Huber.joblib,Predictions
+Benchmark,Kw,Median,40,4000,48087,0.2654123207722143,0.2654123207722143,0.0,True,fitted/Benchmark/Kw/04_Median.joblib,Predictions
+Benchmark,Kw,Gaussian KRR,40,4000,48087,0.3929015734570025,0.3929015734570025,0.0,True,fitted/Benchmark/Kw/05_Gaussian_KRR.joblib,Predictions
+Benchmark,Kw,Gaussian process,40,1500,48087,0.39571761031394503,0.39571761031394503,0.0,True,fitted/Benchmark/Kw/06_Gaussian_process.joblib,Predictions
+Benchmark,Kw,SVR,40,4000,48087,0.44806092083536275,0.44806092083536275,0.0,True,fitted/Benchmark/Kw/07_SVR.joblib,Predictions
+Benchmark,Kw,Tuned SVR,40,4000,48087,0.5108238277947348,0.5108238277947348,0.0,True,fitted/Benchmark/Kw/08_Tuned_SVR.joblib,Predictions
+Benchmark,Kw,MLP,40,4000,48087,0.395199034805674,0.395199034805674,0.0,True,fitted/Benchmark/Kw/09_MLP.joblib,Predictions
+Benchmark,Kw,Tree,40,4000,48087,0.10293772218519526,0.10293772218519526,0.0,True,fitted/Benchmark/Kw/10_Tree.joblib,Predictions
+Benchmark,Kw,Extra Trees,40,4000,48087,0.04579597056606688,0.04579597056606688,0.0,True,fitted/Benchmark/Kw/11_Extra_Trees.joblib,Predictions
+Benchmark,Kw,Tuned Extra Trees,40,4000,48087,0.42228999077440954,0.42228999077440954,0.0,True,fitted/Benchmark/Kw/12_Tuned_Extra_Trees.joblib,Predictions
+Benchmark,Kw,LSBoost,40,4000,48087,0.4735414260872399,0.4735414260872399,0.0,True,fitted/Benchmark/Kw/13_LSBoost.joblib,Predictions
+Benchmark,Kw,Boosted63,40,4000,48087,0.482507163983635,0.482507163983635,0.0,True,fitted/Benchmark/Kw/14_Boosted63.joblib,Predictions
+Benchmark,Kw,PairBoost,40,4000,48087,0.38189491333140047,0.38189491333140047,0.0,True,fitted/Benchmark/Kw/15_PairBoost.joblib,Predictions
+Benchmark,Kw,Stochastic GB,40,4000,48087,0.27547995500315525,0.27547995500315525,0.0,True,fitted/Benchmark/Kw/16_Stochastic_GB.joblib,Predictions
+Benchmark,Kw,XGBoost,40,4000,48087,0.49094406914995414,0.49094406914995414,0.0,True,fitted/Benchmark/Kw/17_XGBoost.joblib,Predictions
+Benchmark,Kw,DART,40,4000,48087,0.49372037587010154,0.49372037587010154,0.0,True,fitted/Benchmark/Kw/18_DART.joblib,Predictions
+Benchmark,Kw,LightGBM,40,4000,48087,0.4802464688230892,0.4802464688230892,0.0,True,fitted/Benchmark/Kw/19_LightGBM.joblib,Predictions
+Benchmark,Kw,GOSS,40,4000,48087,0.46772759909201744,0.46772759909201744,0.0,True,fitted/Benchmark/Kw/20_GOSS.joblib,Predictions
+Benchmark,Kw,CatBoost,40,4000,48087,0.4899951402812044,0.4899951402812044,0.0,True,fitted/Benchmark/Kw/21_CatBoost.joblib,Predictions
+Benchmark,Kw,NGBoost,40,4000,48087,0.28929669049009477,0.28929669049009477,0.0,True,fitted/Benchmark/Kw/22_NGBoost.joblib,Predictions
+Benchmark,Qc,OLS,40,4000,48087,0.6963452765079501,0.6963452765079501,0.0,True,fitted/Benchmark/Qc/00_OLS.joblib,Predictions
+Benchmark,Qc,Ridge,40,4000,48087,0.6614876747422882,0.6614876747422882,0.0,True,fitted/Benchmark/Qc/01_Ridge.joblib,Predictions
+Benchmark,Qc,Lasso,40,4000,48087,0.6985741292030426,0.6985741292030426,0.0,True,fitted/Benchmark/Qc/02_Lasso.joblib,Predictions
+Benchmark,Qc,Huber,40,4000,48087,0.6930624464073097,0.6930624464073097,0.0,True,fitted/Benchmark/Qc/03_Huber.joblib,Predictions
+Benchmark,Qc,Median,40,4000,48087,0.6964851963118885,0.6964851963118885,0.0,True,fitted/Benchmark/Qc/04_Median.joblib,Predictions
+Benchmark,Qc,Gaussian KRR,40,4000,48087,0.7270101950291588,0.7270101950291588,0.0,True,fitted/Benchmark/Qc/05_Gaussian_KRR.joblib,Predictions
+Benchmark,Qc,Gaussian process,40,1500,48087,0.7006838024806362,0.7006838024806362,0.0,True,fitted/Benchmark/Qc/06_Gaussian_process.joblib,Predictions
+Benchmark,Qc,SVR,40,4000,48087,0.7069176862353921,0.7069176862353921,0.0,True,fitted/Benchmark/Qc/07_SVR.joblib,Predictions
+Benchmark,Qc,Tuned SVR,40,4000,48087,0.7339369616182783,0.7339369616182783,0.0,True,fitted/Benchmark/Qc/08_Tuned_SVR.joblib,Predictions
+Benchmark,Qc,MLP,40,4000,48087,0.673288821507698,0.673288821507698,0.0,True,fitted/Benchmark/Qc/09_MLP.joblib,Predictions
+Benchmark,Qc,Tree,40,4000,48087,0.5515562631090791,0.5515562631090791,0.0,True,fitted/Benchmark/Qc/10_Tree.joblib,Predictions
+Benchmark,Qc,Extra Trees,40,4000,48087,0.4539851291096375,0.4539851291096375,0.0,True,fitted/Benchmark/Qc/11_Extra_Trees.joblib,Predictions
+Benchmark,Qc,Tuned Extra Trees,40,4000,48087,0.7338488601043986,0.7338488601043986,0.0,True,fitted/Benchmark/Qc/12_Tuned_Extra_Trees.joblib,Predictions
+Benchmark,Qc,LSBoost,40,4000,48087,0.7572571390161719,0.7572571390161719,0.0,True,fitted/Benchmark/Qc/13_LSBoost.joblib,Predictions
+Benchmark,Qc,Boosted63,40,4000,48087,0.7591978675509584,0.7591978675509584,0.0,True,fitted/Benchmark/Qc/14_Boosted63.joblib,Predictions
+Benchmark,Qc,PairBoost,40,4000,48087,0.7319452678371171,0.7319452678371171,0.0,True,fitted/Benchmark/Qc/15_PairBoost.joblib,Predictions
+Benchmark,Qc,Stochastic GB,40,4000,48087,0.691574180190247,0.691574180190247,0.0,True,fitted/Benchmark/Qc/16_Stochastic_GB.joblib,Predictions
+Benchmark,Qc,XGBoost,40,4000,48087,0.7544300298691032,0.7544300298691032,0.0,True,fitted/Benchmark/Qc/17_XGBoost.joblib,Predictions
+Benchmark,Qc,DART,40,4000,48087,0.7587289788402746,0.7587289788402746,0.0,True,fitted/Benchmark/Qc/18_DART.joblib,Predictions
+Benchmark,Qc,LightGBM,40,4000,48087,0.7576148769829313,0.7576148769829313,0.0,True,fitted/Benchmark/Qc/19_LightGBM.joblib,Predictions
+Benchmark,Qc,GOSS,40,4000,48087,0.7490378477516721,0.7490378477516721,0.0,True,fitted/Benchmark/Qc/20_GOSS.joblib,Predictions
+Benchmark,Qc,CatBoost,40,4000,48087,0.7635386041587892,0.7635386041587892,0.0,True,fitted/Benchmark/Qc/21_CatBoost.joblib,Predictions
+Benchmark,Qc,NGBoost,40,4000,48087,0.6940464846868952,0.6940464846868952,0.0,True,fitted/Benchmark/Qc/22_NGBoost.joblib,Predictions
+Benchmark,Qw,OLS,40,4000,48087,0.273404613752516,0.273404613752516,0.0,True,fitted/Benchmark/Qw/00_OLS.joblib,Predictions
+Benchmark,Qw,Ridge,40,4000,48087,0.08002353694652975,0.08002353694652975,0.0,True,fitted/Benchmark/Qw/01_Ridge.joblib,Predictions
+Benchmark,Qw,Lasso,40,4000,48087,0.275180392789789,0.275180392789789,0.0,True,fitted/Benchmark/Qw/02_Lasso.joblib,Predictions
+Benchmark,Qw,Huber,40,4000,48087,0.25408895661756425,0.25408895661756425,0.0,True,fitted/Benchmark/Qw/03_Huber.joblib,Predictions
+Benchmark,Qw,Median,40,4000,48087,0.24795505457232403,0.24795505457232403,0.0,True,fitted/Benchmark/Qw/04_Median.joblib,Predictions
+Benchmark,Qw,Gaussian KRR,40,4000,48087,0.3853622198428863,0.3853622198428863,0.0,True,fitted/Benchmark/Qw/05_Gaussian_KRR.joblib,Predictions
+Benchmark,Qw,Gaussian process,40,1500,48087,0.365279360398408,0.365279360398408,0.0,True,fitted/Benchmark/Qw/06_Gaussian_process.joblib,Predictions
+Benchmark,Qw,SVR,40,4000,48087,0.32139778017787624,0.32139778017787624,0.0,True,fitted/Benchmark/Qw/07_SVR.joblib,Predictions
+Benchmark,Qw,Tuned SVR,40,4000,48087,0.5023066778641885,0.5023066778641885,0.0,True,fitted/Benchmark/Qw/08_Tuned_SVR.joblib,Predictions
+Benchmark,Qw,MLP,40,4000,48087,0.35153445939859873,0.35153445939859873,0.0,True,fitted/Benchmark/Qw/09_MLP.joblib,Predictions
+Benchmark,Qw,Tree,40,4000,48087,0.11140053598019672,0.11140053598019672,0.0,True,fitted/Benchmark/Qw/10_Tree.joblib,Predictions
+Benchmark,Qw,Extra Trees,40,4000,48087,0.044731175336743645,0.044731175336743645,0.0,True,fitted/Benchmark/Qw/11_Extra_Trees.joblib,Predictions
+Benchmark,Qw,Tuned Extra Trees,40,4000,48087,0.3748817069338406,0.3748817069338406,0.0,True,fitted/Benchmark/Qw/12_Tuned_Extra_Trees.joblib,Predictions
+Benchmark,Qw,LSBoost,40,4000,48087,0.45809580753037293,0.45809580753037293,0.0,True,fitted/Benchmark/Qw/13_LSBoost.joblib,Predictions
+Benchmark,Qw,Boosted63,40,4000,48087,0.4573441603913685,0.4573441603913685,0.0,True,fitted/Benchmark/Qw/14_Boosted63.joblib,Predictions
+Benchmark,Qw,PairBoost,40,4000,48087,0.3670624242521354,0.3670624242521354,0.0,True,fitted/Benchmark/Qw/15_PairBoost.joblib,Predictions
+Benchmark,Qw,Stochastic GB,40,4000,48087,0.306622658927461,0.306622658927461,0.0,True,fitted/Benchmark/Qw/16_Stochastic_GB.joblib,Predictions
+Benchmark,Qw,XGBoost,40,4000,48087,0.4696179238353372,0.4696179238353372,0.0,True,fitted/Benchmark/Qw/17_XGBoost.joblib,Predictions
+Benchmark,Qw,DART,40,4000,48087,0.47318653434025737,0.47318653434025737,0.0,True,fitted/Benchmark/Qw/18_DART.joblib,Predictions
+Benchmark,Qw,LightGBM,40,4000,48087,0.46275313260240947,0.46275313260240947,0.0,True,fitted/Benchmark/Qw/19_LightGBM.joblib,Predictions
+Benchmark,Qw,GOSS,40,4000,48087,0.44430328511870176,0.44430328511870176,0.0,True,fitted/Benchmark/Qw/20_GOSS.joblib,Predictions
+Benchmark,Qw,CatBoost,40,4000,48087,0.4718478733574223,0.4718478733574223,0.0,True,fitted/Benchmark/Qw/21_CatBoost.joblib,Predictions
+Benchmark,Qw,NGBoost,40,4000,48087,0.29258704102073874,0.29258704102073874,0.0,True,fitted/Benchmark/Qw/22_NGBoost.joblib,Predictions
+Benchmark,S,OLS,40,4000,48087,0.3148394731177103,0.3148394731177103,0.0,True,fitted/Benchmark/S/00_OLS.joblib,Predictions
+Benchmark,S,Ridge,40,4000,48087,0.11942733179565412,0.11942733179565412,0.0,True,fitted/Benchmark/S/01_Ridge.joblib,Predictions
+Benchmark,S,Lasso,40,4000,48087,0.32121969045387266,0.32121969045387266,0.0,True,fitted/Benchmark/S/02_Lasso.joblib,Predictions
+Benchmark,S,Huber,40,4000,48087,0.2968802357951592,0.2968802357951592,0.0,True,fitted/Benchmark/S/03_Huber.joblib,Predictions
+Benchmark,S,Median,40,4000,48087,0.3102344116440292,0.3102344116440292,0.0,True,fitted/Benchmark/S/04_Median.joblib,Predictions
+Benchmark,S,Gaussian KRR,40,4000,48087,0.42269605164524504,0.42269605164524504,0.0,True,fitted/Benchmark/S/05_Gaussian_KRR.joblib,Predictions
+Benchmark,S,Gaussian process,40,1500,48087,0.4270044106593097,0.4270044106593097,0.0,True,fitted/Benchmark/S/06_Gaussian_process.joblib,Predictions
+Benchmark,S,SVR,40,4000,48087,0.48057787220134296,0.48057787220134296,0.0,True,fitted/Benchmark/S/07_SVR.joblib,Predictions
+Benchmark,S,Tuned SVR,40,4000,48087,0.5379834522409099,0.5379834522409099,0.0,True,fitted/Benchmark/S/08_Tuned_SVR.joblib,Predictions
+Benchmark,S,MLP,40,4000,48087,0.45450253642590854,0.45450253642590854,0.0,True,fitted/Benchmark/S/09_MLP.joblib,Predictions
+Benchmark,S,Tree,40,4000,48087,0.15003027987284479,0.15003027987284479,0.0,True,fitted/Benchmark/S/10_Tree.joblib,Predictions
+Benchmark,S,Extra Trees,40,4000,48087,0.09881494306099503,0.09881494306099503,0.0,True,fitted/Benchmark/S/11_Extra_Trees.joblib,Predictions
+Benchmark,S,Tuned Extra Trees,40,4000,48087,0.43245488760954265,0.43245488760954265,0.0,True,fitted/Benchmark/S/12_Tuned_Extra_Trees.joblib,Predictions
+Benchmark,S,LSBoost,40,4000,48087,0.5013643691198835,0.5013643691198835,0.0,True,fitted/Benchmark/S/13_LSBoost.joblib,Predictions
+Benchmark,S,Boosted63,40,4000,48087,0.5093823455739908,0.5093823455739908,0.0,True,fitted/Benchmark/S/14_Boosted63.joblib,Predictions
+Benchmark,S,PairBoost,40,4000,48087,0.41671073365519906,0.41671073365519906,0.0,True,fitted/Benchmark/S/15_PairBoost.joblib,Predictions
+Benchmark,S,Stochastic GB,40,4000,48087,0.345230181490371,0.345230181490371,0.0,True,fitted/Benchmark/S/16_Stochastic_GB.joblib,Predictions
+Benchmark,S,XGBoost,40,4000,48087,0.5134448746624692,0.5134448746624692,0.0,True,fitted/Benchmark/S/17_XGBoost.joblib,Predictions
+Benchmark,S,DART,40,4000,48087,0.5138094069828952,0.5138094069828952,0.0,True,fitted/Benchmark/S/18_DART.joblib,Predictions
+Benchmark,S,LightGBM,40,4000,48087,0.5094359962367283,0.5094359962367283,0.0,True,fitted/Benchmark/S/19_LightGBM.joblib,Predictions
+Benchmark,S,GOSS,40,4000,48087,0.4932004483250958,0.4932004483250958,0.0,True,fitted/Benchmark/S/20_GOSS.joblib,Predictions
+Benchmark,S,CatBoost,40,4000,48087,0.5139416350331723,0.5139416350331723,0.0,True,fitted/Benchmark/S/21_CatBoost.joblib,Predictions
+Benchmark,S,NGBoost,40,4000,48087,0.3159871686195843,0.3159871686195843,0.0,True,fitted/Benchmark/S/22_NGBoost.joblib,Predictions
+Benchmark,U,OLS,40,4000,48087,0.6267433193874046,0.6267433193874046,0.0,True,fitted/Benchmark/U/00_OLS.joblib,Predictions
+Benchmark,U,Ridge,40,4000,48087,0.5635841869431142,0.5635841869431142,0.0,True,fitted/Benchmark/U/01_Ridge.joblib,Predictions
+Benchmark,U,Lasso,40,4000,48087,0.630869207580453,0.630869207580453,0.0,True,fitted/Benchmark/U/02_Lasso.joblib,Predictions
+Benchmark,U,Huber,40,4000,48087,0.6062895890365012,0.6062895890365012,0.0,True,fitted/Benchmark/U/03_Huber.joblib,Predictions
+Benchmark,U,Median,40,4000,48087,0.613562036245041,0.613562036245041,0.0,True,fitted/Benchmark/U/04_Median.joblib,Predictions
+Benchmark,U,Gaussian KRR,40,4000,48087,0.6627967046657262,0.6627967046657262,0.0,True,fitted/Benchmark/U/05_Gaussian_KRR.joblib,Predictions
+Benchmark,U,Gaussian process,40,1500,48087,0.6419089780245477,0.6419089780245477,0.0,True,fitted/Benchmark/U/06_Gaussian_process.joblib,Predictions
+Benchmark,U,SVR,40,4000,48087,0.7094816407547866,0.7094816407547866,0.0,True,fitted/Benchmark/U/07_SVR.joblib,Predictions
+Benchmark,U,Tuned SVR,40,4000,48087,0.6996195563453943,0.6996195563453943,0.0,True,fitted/Benchmark/U/08_Tuned_SVR.joblib,Predictions
+Benchmark,U,MLP,40,4000,48087,0.6557070010205559,0.6557070010205559,0.0,True,fitted/Benchmark/U/09_MLP.joblib,Predictions
+Benchmark,U,Tree,40,4000,48087,0.5017249066394017,0.5017249066394017,0.0,True,fitted/Benchmark/U/10_Tree.joblib,Predictions
+Benchmark,U,Extra Trees,40,4000,48087,0.4032972000888686,0.4032972000888686,0.0,True,fitted/Benchmark/U/11_Extra_Trees.joblib,Predictions
+Benchmark,U,Tuned Extra Trees,40,4000,48087,0.6784917475075716,0.6784917475075716,0.0,True,fitted/Benchmark/U/12_Tuned_Extra_Trees.joblib,Predictions
+Benchmark,U,LSBoost,40,4000,48087,0.6982835521143653,0.6982835521143653,0.0,True,fitted/Benchmark/U/13_LSBoost.joblib,Predictions
+Benchmark,U,Boosted63,40,4000,48087,0.7063047067153132,0.7063047067153132,0.0,True,fitted/Benchmark/U/14_Boosted63.joblib,Predictions
+Benchmark,U,PairBoost,40,4000,48087,0.6739081773150957,0.6739081773150957,0.0,True,fitted/Benchmark/U/15_PairBoost.joblib,Predictions
+Benchmark,U,Stochastic GB,40,4000,48087,0.61228399386107,0.61228399386107,0.0,True,fitted/Benchmark/U/16_Stochastic_GB.joblib,Predictions
+Benchmark,U,XGBoost,40,4000,48087,0.6960929891123772,0.6960929891123772,0.0,True,fitted/Benchmark/U/17_XGBoost.joblib,Predictions
+Benchmark,U,DART,40,4000,48087,0.7011117765586445,0.7011117765586445,0.0,True,fitted/Benchmark/U/18_DART.joblib,Predictions
+Benchmark,U,LightGBM,40,4000,48087,0.7061588839804005,0.7061588839804005,0.0,True,fitted/Benchmark/U/19_LightGBM.joblib,Predictions
+Benchmark,U,GOSS,40,4000,48087,0.6933083259199295,0.6933083259199295,0.0,True,fitted/Benchmark/U/20_GOSS.joblib,Predictions
+Benchmark,U,CatBoost,40,4000,48087,0.7058298357791204,0.7058298357791204,0.0,True,fitted/Benchmark/U/21_CatBoost.joblib,Predictions
+Benchmark,U,NGBoost,40,4000,48087,0.6247125841198342,0.6247125841198342,0.0,True,fitted/Benchmark/U/22_NGBoost.joblib,Predictions
+Control_131085.0,S,LightGBM,40,19472,220437,0.15951131503148774,0.1595113150314877,,True,fitted/Control_131085.0/S/LightGBM.joblib,R²
+Control_157072.0,S,LightGBM,40,19472,220437,0.16997349504062742,0.1699734950406274,,True,fitted/Control_157072.0/S/LightGBM.joblib,R²
+Control_168769.0,S,LightGBM,40,19472,220437,0.1634930161064604,0.1634930161064604,,True,fitted/Control_168769.0/S/LightGBM.joblib,R²
+Control_176142.0,S,LightGBM,40,19472,220437,0.16101858235852418,0.1610185823585241,,True,fitted/Control_176142.0/S/LightGBM.joblib,R²
+Control_208595.0,S,LightGBM,40,19472,220437,0.14902493992125143,0.1490249399212514,,True,fitted/Control_208595.0/S/LightGBM.joblib,R²
+Control_23974.0,S,LightGBM,40,19472,220437,0.16351661852273836,0.1635166185227383,,True,fitted/Control_23974.0/S/LightGBM.joblib,R²
+Control_26874.0,S,LightGBM,40,19472,220437,0.16019250069708402,0.160192500697084,,True,fitted/Control_26874.0/S/LightGBM.joblib,R²
+Control_29495.0,S,LightGBM,40,19472,220437,0.1585158536111987,0.1585158536111987,,True,fitted/Control_29495.0/S/LightGBM.joblib,R²
+Control_30169.0,S,LightGBM,40,19472,220437,0.15507594647492373,0.1550759464749237,,True,fitted/Control_30169.0/S/LightGBM.joblib,R²
+Control_34410.0,S,LightGBM,40,19472,220437,0.1598530715300296,0.1598530715300296,,True,fitted/Control_34410.0/S/LightGBM.joblib,R²
+Control_35201.0,S,LightGBM,40,19472,220437,0.1636219630090876,0.1636219630090876,,True,fitted/Control_35201.0/S/LightGBM.joblib,R²
+Control_3923.0,S,LightGBM,40,19472,220437,0.15432310919137815,0.1543231091913781,,True,fitted/Control_3923.0/S/LightGBM.joblib,R²
+Control_41648.0,S,LightGBM,40,19472,220437,0.16425722165720225,0.1642572216572022,,True,fitted/Control_41648.0/S/LightGBM.joblib,R²
+Control_45795.0,S,LightGBM,40,19472,220437,0.15813172259721853,0.1581317225972185,,True,fitted/Control_45795.0/S/LightGBM.joblib,R²
+Control_5541.0,S,LightGBM,40,19472,220437,0.1623034426995521,0.1623034426995521,,True,fitted/Control_5541.0/S/LightGBM.joblib,R²
+Control_56807.0,S,LightGBM,40,19472,220437,0.15679847450380913,0.1567984745038091,,True,fitted/Control_56807.0/S/LightGBM.joblib,R²
+Control_6583.0,S,LightGBM,40,19472,220437,0.16221642859405394,0.1622164285940539,,True,fitted/Control_6583.0/S/LightGBM.joblib,R²
+Control_76003.0,S,LightGBM,40,19472,220437,0.1621577845034049,0.1621577845034049,,True,fitted/Control_76003.0/S/LightGBM.joblib,R²
+Control_7792.0,S,LightGBM,40,19472,220437,0.15488880942266636,0.1548888094226663,,True,fitted/Control_7792.0/S/LightGBM.joblib,R²
+Control_8711.0,S,LightGBM,40,19472,220437,0.16119817617646148,0.1611981761764614,,True,fitted/Control_8711.0/S/LightGBM.joblib,R²
+Fold0,Kc,OLS,40,4000,38470,0.6198301084376855,0.6198301084376855,0.0,True,fitted/Fold0/Kc/00_OLS.joblib,Predictions
+Fold0,Kc,Ridge,40,4000,38470,0.5745001397728715,0.5745001397728715,0.0,True,fitted/Fold0/Kc/01_Ridge.joblib,Predictions
+Fold0,Kc,Lasso,40,4000,38470,0.6312236796524893,0.6312236796524893,0.0,True,fitted/Fold0/Kc/02_Lasso.joblib,Predictions
+Fold0,Kc,Huber,40,4000,38470,0.610052704408973,0.610052704408973,0.0,True,fitted/Fold0/Kc/03_Huber.joblib,Predictions
+Fold0,Kc,Median,40,4000,38470,0.6050813813384597,0.6050813813384597,0.0,True,fitted/Fold0/Kc/04_Median.joblib,Predictions
+Fold0,Kc,Gaussian KRR,40,4000,38470,0.6840733483904768,0.6840733483904768,0.0,True,fitted/Fold0/Kc/05_Gaussian_KRR.joblib,Predictions
+Fold0,Kc,Gaussian process,40,1500,38470,0.6372635055355684,0.6372635055355684,0.0,True,fitted/Fold0/Kc/06_Gaussian_process.joblib,Predictions
+Fold0,Kc,SVR,40,4000,38470,0.7316561743035088,0.7316561743035088,0.0,True,fitted/Fold0/Kc/07_SVR.joblib,Predictions
+Fold0,Kc,Tuned SVR,40,4000,38470,0.6859070641939059,0.6859070641939059,0.0,True,fitted/Fold0/Kc/08_Tuned_SVR.joblib,Predictions
+Fold0,Kc,MLP,40,4000,38470,0.6758142330471565,0.6758142330471565,0.0,True,fitted/Fold0/Kc/09_MLP.joblib,Predictions
+Fold0,Kc,Tree,40,4000,38470,0.4909256976922475,0.4909256976922475,0.0,True,fitted/Fold0/Kc/10_Tree.joblib,Predictions
+Fold0,Kc,Extra Trees,40,4000,38470,0.4180861174811461,0.4180861174811461,0.0,True,fitted/Fold0/Kc/11_Extra_Trees.joblib,Predictions
+Fold0,Kc,Tuned Extra Trees,40,4000,38470,0.6568646513017031,0.6568646513017031,0.0,True,fitted/Fold0/Kc/12_Tuned_Extra_Trees.joblib,Predictions
+Fold0,Kc,LSBoost,40,4000,38470,0.7108349922738938,0.7108349922738938,0.0,True,fitted/Fold0/Kc/13_LSBoost.joblib,Predictions
+Fold0,Kc,Boosted63,40,4000,38470,0.7133243292034309,0.7133243292034309,0.0,True,fitted/Fold0/Kc/14_Boosted63.joblib,Predictions
+Fold0,Kc,PairBoost,40,4000,38470,0.6756565318259148,0.6756565318259148,0.0,True,fitted/Fold0/Kc/15_PairBoost.joblib,Predictions
+Fold0,Kc,Stochastic GB,40,4000,38470,0.640803065320386,0.640803065320386,0.0,True,fitted/Fold0/Kc/16_Stochastic_GB.joblib,Predictions
+Fold0,Kc,XGBoost,40,4000,38470,0.7131988752245635,0.7131988752245635,0.0,True,fitted/Fold0/Kc/17_XGBoost.joblib,Predictions
+Fold0,Kc,DART,40,4000,38470,0.7138452698023154,0.7138452698023154,0.0,True,fitted/Fold0/Kc/18_DART.joblib,Predictions
+Fold0,Kc,LightGBM,40,4000,38470,0.7122560489858558,0.7122560489858558,0.0,True,fitted/Fold0/Kc/19_LightGBM.joblib,Predictions
+Fold0,Kc,GOSS,40,4000,38470,0.7115807510011043,0.7115807510011043,0.0,True,fitted/Fold0/Kc/20_GOSS.joblib,Predictions
+Fold0,Kc,CatBoost,40,4000,38470,0.7223027876040047,0.7223027876040047,0.0,True,fitted/Fold0/Kc/21_CatBoost.joblib,Predictions
+Fold0,Kc,NGBoost,40,4000,38470,0.6307358111349013,0.6307358111349013,0.0,True,fitted/Fold0/Kc/22_NGBoost.joblib,Predictions
+Fold0,Kw,OLS,40,4000,38470,0.24503684299636241,0.24503684299636241,0.0,True,fitted/Fold0/Kw/00_OLS.joblib,Predictions
+Fold0,Kw,Ridge,40,4000,38470,0.06891407594509202,0.06891407594509202,0.0,True,fitted/Fold0/Kw/01_Ridge.joblib,Predictions
+Fold0,Kw,Lasso,40,4000,38470,0.24633486357880285,0.24633486357880285,0.0,True,fitted/Fold0/Kw/02_Lasso.joblib,Predictions
+Fold0,Kw,Huber,40,4000,38470,0.1521735382459839,0.1521735382459839,0.0,True,fitted/Fold0/Kw/03_Huber.joblib,Predictions
+Fold0,Kw,Median,40,4000,38470,0.17844735565170844,0.17844735565170844,0.0,True,fitted/Fold0/Kw/04_Median.joblib,Predictions
+Fold0,Kw,Gaussian KRR,40,4000,38470,0.40812226099938376,0.40812226099938376,0.0,True,fitted/Fold0/Kw/05_Gaussian_KRR.joblib,Predictions
+Fold0,Kw,Gaussian process,40,1500,38470,0.381198918653494,0.381198918653494,0.0,True,fitted/Fold0/Kw/06_Gaussian_process.joblib,Predictions
+Fold0,Kw,SVR,40,4000,38470,0.4534901255953736,0.4534901255953736,0.0,True,fitted/Fold0/Kw/07_SVR.joblib,Predictions
+Fold0,Kw,Tuned SVR,40,4000,38470,0.48195093670322386,0.48195093670322386,0.0,True,fitted/Fold0/Kw/08_Tuned_SVR.joblib,Predictions
+Fold0,Kw,MLP,40,4000,38470,0.484099602989981,0.484099602989981,0.0,True,fitted/Fold0/Kw/09_MLP.joblib,Predictions
+Fold0,Kw,Tree,40,4000,38470,0.1016167812944826,0.1016167812944826,0.0,True,fitted/Fold0/Kw/10_Tree.joblib,Predictions
+Fold0,Kw,Extra Trees,40,4000,38470,0.04705600173786639,0.04705600173786639,0.0,True,fitted/Fold0/Kw/11_Extra_Trees.joblib,Predictions
+Fold0,Kw,Tuned Extra Trees,40,4000,38470,0.3574092252276282,0.3574092252276282,0.0,True,fitted/Fold0/Kw/12_Tuned_Extra_Trees.joblib,Predictions
+Fold0,Kw,LSBoost,40,4000,38470,0.48174692418585785,0.48174692418585785,0.0,True,fitted/Fold0/Kw/13_LSBoost.joblib,Predictions
+Fold0,Kw,Boosted63,40,4000,38470,0.5016344087891882,0.5016344087891882,0.0,True,fitted/Fold0/Kw/14_Boosted63.joblib,Predictions
+Fold0,Kw,PairBoost,40,4000,38470,0.39107734657041426,0.39107734657041426,0.0,True,fitted/Fold0/Kw/15_PairBoost.joblib,Predictions
+Fold0,Kw,Stochastic GB,40,4000,38470,0.3272877144457351,0.3272877144457351,0.0,True,fitted/Fold0/Kw/16_Stochastic_GB.joblib,Predictions
+Fold0,Kw,XGBoost,40,4000,38470,0.505535089069312,0.505535089069312,0.0,True,fitted/Fold0/Kw/17_XGBoost.joblib,Predictions
+Fold0,Kw,DART,40,4000,38470,0.506530433391877,0.506530433391877,0.0,True,fitted/Fold0/Kw/18_DART.joblib,Predictions
+Fold0,Kw,LightGBM,40,4000,38470,0.4998095655599135,0.4998095655599135,0.0,True,fitted/Fold0/Kw/19_LightGBM.joblib,Predictions
+Fold0,Kw,GOSS,40,4000,38470,0.4800101859114011,0.4800101859114011,0.0,True,fitted/Fold0/Kw/20_GOSS.joblib,Predictions
+Fold0,Kw,CatBoost,40,4000,38470,0.5034865855872152,0.5034865855872152,0.0,True,fitted/Fold0/Kw/21_CatBoost.joblib,Predictions
+Fold0,Kw,NGBoost,40,4000,38470,0.32083874282999414,0.32083874282999414,0.0,True,fitted/Fold0/Kw/22_NGBoost.joblib,Predictions
+Fold0,Qc,OLS,40,4000,38470,0.6811066856897044,0.6811066856897044,0.0,True,fitted/Fold0/Qc/00_OLS.joblib,Predictions
+Fold0,Qc,Ridge,40,4000,38470,0.6564344815151302,0.6564344815151302,0.0,True,fitted/Fold0/Qc/01_Ridge.joblib,Predictions
+Fold0,Qc,Lasso,40,4000,38470,0.6830696011569231,0.6830696011569231,0.0,True,fitted/Fold0/Qc/02_Lasso.joblib,Predictions
+Fold0,Qc,Huber,40,4000,38470,0.6578054046955497,0.6578054046955497,0.0,True,fitted/Fold0/Qc/03_Huber.joblib,Predictions
+Fold0,Qc,Median,40,4000,38470,0.6629060038199966,0.6629060038199966,0.0,True,fitted/Fold0/Qc/04_Median.joblib,Predictions
+Fold0,Qc,Gaussian KRR,40,4000,38470,0.7301324572476849,0.7301324572476849,0.0,True,fitted/Fold0/Qc/05_Gaussian_KRR.joblib,Predictions
+Fold0,Qc,Gaussian process,40,1500,38470,0.6839547218930062,0.6839547218930062,0.0,True,fitted/Fold0/Qc/06_Gaussian_process.joblib,Predictions
+Fold0,Qc,SVR,40,4000,38470,0.7072125610506921,0.7072125610506921,0.0,True,fitted/Fold0/Qc/07_SVR.joblib,Predictions
+Fold0,Qc,Tuned SVR,40,4000,38470,0.7295685660742006,0.7295685660742006,0.0,True,fitted/Fold0/Qc/08_Tuned_SVR.joblib,Predictions
+Fold0,Qc,MLP,40,4000,38470,0.7360733175169496,0.7360733175169496,0.0,True,fitted/Fold0/Qc/09_MLP.joblib,Predictions
+Fold0,Qc,Tree,40,4000,38470,0.5597129625553705,0.5597129625553705,0.0,True,fitted/Fold0/Qc/10_Tree.joblib,Predictions
+Fold0,Qc,Extra Trees,40,4000,38470,0.451833767255303,0.451833767255303,0.0,True,fitted/Fold0/Qc/11_Extra_Trees.joblib,Predictions
+Fold0,Qc,Tuned Extra Trees,40,4000,38470,0.7333045339884599,0.7333045339884599,0.0,True,fitted/Fold0/Qc/12_Tuned_Extra_Trees.joblib,Predictions
+Fold0,Qc,LSBoost,40,4000,38470,0.756049936047688,0.756049936047688,0.0,True,fitted/Fold0/Qc/13_LSBoost.joblib,Predictions
+Fold0,Qc,Boosted63,40,4000,38470,0.7596048464126963,0.7596048464126963,0.0,True,fitted/Fold0/Qc/14_Boosted63.joblib,Predictions
+Fold0,Qc,PairBoost,40,4000,38470,0.7291828613085649,0.7291828613085649,0.0,True,fitted/Fold0/Qc/15_PairBoost.joblib,Predictions
+Fold0,Qc,Stochastic GB,40,4000,38470,0.6892957700466358,0.6892957700466358,0.0,True,fitted/Fold0/Qc/16_Stochastic_GB.joblib,Predictions
+Fold0,Qc,XGBoost,40,4000,38470,0.7560997479044946,0.7560997479044946,0.0,True,fitted/Fold0/Qc/17_XGBoost.joblib,Predictions
+Fold0,Qc,DART,40,4000,38470,0.7611867335649135,0.7611867335649135,0.0,True,fitted/Fold0/Qc/18_DART.joblib,Predictions
+Fold0,Qc,LightGBM,40,4000,38470,0.7599959331398927,0.7599959331398927,0.0,True,fitted/Fold0/Qc/19_LightGBM.joblib,Predictions
+Fold0,Qc,GOSS,40,4000,38470,0.7496105652309553,0.7496105652309553,0.0,True,fitted/Fold0/Qc/20_GOSS.joblib,Predictions
+Fold0,Qc,CatBoost,40,4000,38470,0.7669136739817916,0.7669136739817916,0.0,True,fitted/Fold0/Qc/21_CatBoost.joblib,Predictions
+Fold0,Qc,NGBoost,40,4000,38470,0.6850197731591334,0.6850197731591334,0.0,True,fitted/Fold0/Qc/22_NGBoost.joblib,Predictions
+Fold0,Qw,OLS,40,4000,38470,0.24381710305497706,0.24381710305497706,0.0,True,fitted/Fold0/Qw/00_OLS.joblib,Predictions
+Fold0,Qw,Ridge,40,4000,38470,0.08023451721343533,0.08023451721343533,0.0,True,fitted/Fold0/Qw/01_Ridge.joblib,Predictions
+Fold0,Qw,Lasso,40,4000,38470,0.2444564157053719,0.2444564157053719,0.0,True,fitted/Fold0/Qw/02_Lasso.joblib,Predictions
+Fold0,Qw,Huber,40,4000,38470,0.18336635318035555,0.18336635318035555,0.0,True,fitted/Fold0/Qw/03_Huber.joblib,Predictions
+Fold0,Qw,Median,40,4000,38470,0.17809097517611217,0.17809097517611217,0.0,True,fitted/Fold0/Qw/04_Median.joblib,Predictions
+Fold0,Qw,Gaussian KRR,40,4000,38470,0.39752890710122935,0.39752890710122935,0.0,True,fitted/Fold0/Qw/05_Gaussian_KRR.joblib,Predictions
+Fold0,Qw,Gaussian process,40,1500,38470,0.3260500340004827,0.3260500340004827,0.0,True,fitted/Fold0/Qw/06_Gaussian_process.joblib,Predictions
+Fold0,Qw,SVR,40,4000,38470,0.3085550155199258,0.3085550155199258,0.0,True,fitted/Fold0/Qw/07_SVR.joblib,Predictions
+Fold0,Qw,Tuned SVR,40,4000,38470,0.4696332199618193,0.4696332199618193,0.0,True,fitted/Fold0/Qw/08_Tuned_SVR.joblib,Predictions
+Fold0,Qw,MLP,40,4000,38470,0.44471370132896226,0.44471370132896226,0.0,True,fitted/Fold0/Qw/09_MLP.joblib,Predictions
+Fold0,Qw,Tree,40,4000,38470,0.10409310895853785,0.10409310895853785,0.0,True,fitted/Fold0/Qw/10_Tree.joblib,Predictions
+Fold0,Qw,Extra Trees,40,4000,38470,0.046052775552920644,0.046052775552920644,0.0,True,fitted/Fold0/Qw/11_Extra_Trees.joblib,Predictions
+Fold0,Qw,Tuned Extra Trees,40,4000,38470,0.3920617473714154,0.3920617473714154,0.0,True,fitted/Fold0/Qw/12_Tuned_Extra_Trees.joblib,Predictions
+Fold0,Qw,LSBoost,40,4000,38470,0.4693187407791827,0.4693187407791827,0.0,True,fitted/Fold0/Qw/13_LSBoost.joblib,Predictions
+Fold0,Qw,Boosted63,40,4000,38470,0.47859480886586336,0.47859480886586336,0.0,True,fitted/Fold0/Qw/14_Boosted63.joblib,Predictions
+Fold0,Qw,PairBoost,40,4000,38470,0.3759182867279618,0.3759182867279618,0.0,True,fitted/Fold0/Qw/15_PairBoost.joblib,Predictions
+Fold0,Qw,Stochastic GB,40,4000,38470,0.3248783211248645,0.3248783211248645,0.0,True,fitted/Fold0/Qw/16_Stochastic_GB.joblib,Predictions
+Fold0,Qw,XGBoost,40,4000,38470,0.48630928462422485,0.48630928462422485,0.0,True,fitted/Fold0/Qw/17_XGBoost.joblib,Predictions
+Fold0,Qw,DART,40,4000,38470,0.48784997654944784,0.48784997654944784,0.0,True,fitted/Fold0/Qw/18_DART.joblib,Predictions
+Fold0,Qw,LightGBM,40,4000,38470,0.4806384722057734,0.4806384722057734,0.0,True,fitted/Fold0/Qw/19_LightGBM.joblib,Predictions
+Fold0,Qw,GOSS,40,4000,38470,0.4576496055723056,0.4576496055723056,0.0,True,fitted/Fold0/Qw/20_GOSS.joblib,Predictions
+Fold0,Qw,CatBoost,40,4000,38470,0.4883715076654459,0.4883715076654459,0.0,True,fitted/Fold0/Qw/21_CatBoost.joblib,Predictions
+Fold0,Qw,NGBoost,40,4000,38470,0.3251959692006863,0.3251959692006863,0.0,True,fitted/Fold0/Qw/22_NGBoost.joblib,Predictions
+Fold0,S,OLS,40,4000,38470,0.30632119985803496,0.30632119985803496,0.0,True,fitted/Fold0/S/00_OLS.joblib,Predictions
+Fold0,S,Ridge,40,4000,38470,0.13248500204081481,0.13248500204081481,0.0,True,fitted/Fold0/S/01_Ridge.joblib,Predictions
+Fold0,S,Lasso,40,4000,38470,0.30608091000321413,0.30608091000321413,0.0,True,fitted/Fold0/S/02_Lasso.joblib,Predictions
+Fold0,S,Huber,40,4000,38470,0.20275484198285043,0.20275484198285043,0.0,True,fitted/Fold0/S/03_Huber.joblib,Predictions
+Fold0,S,Median,40,4000,38470,0.2609397350375854,0.2609397350375854,0.0,True,fitted/Fold0/S/04_Median.joblib,Predictions
+Fold0,S,Gaussian KRR,40,4000,38470,0.44329291093844236,0.44329291093844236,0.0,True,fitted/Fold0/S/05_Gaussian_KRR.joblib,Predictions
+Fold0,S,Gaussian process,40,1500,38470,0.4233576933145434,0.4233576933145434,0.0,True,fitted/Fold0/S/06_Gaussian_process.joblib,Predictions
+Fold0,S,SVR,40,4000,38470,0.49281183692531516,0.49281183692531516,0.0,True,fitted/Fold0/S/07_SVR.joblib,Predictions
+Fold0,S,Tuned SVR,40,4000,38470,0.5439062464738322,0.5439062464738322,0.0,True,fitted/Fold0/S/08_Tuned_SVR.joblib,Predictions
+Fold0,S,MLP,40,4000,38470,0.4838184312326437,0.4838184312326437,0.0,True,fitted/Fold0/S/09_MLP.joblib,Predictions
+Fold0,S,Tree,40,4000,38470,0.1435521713902178,0.1435521713902178,0.0,True,fitted/Fold0/S/10_Tree.joblib,Predictions
+Fold0,S,Extra Trees,40,4000,38470,0.10141733470060998,0.10141733470060998,0.0,True,fitted/Fold0/S/11_Extra_Trees.joblib,Predictions
+Fold0,S,Tuned Extra Trees,40,4000,38470,0.4734747733887473,0.4734747733887473,0.0,True,fitted/Fold0/S/12_Tuned_Extra_Trees.joblib,Predictions
+Fold0,S,LSBoost,40,4000,38470,0.521650715055863,0.521650715055863,0.0,True,fitted/Fold0/S/13_LSBoost.joblib,Predictions
+Fold0,S,Boosted63,40,4000,38470,0.53697772816593,0.53697772816593,0.0,True,fitted/Fold0/S/14_Boosted63.joblib,Predictions
+Fold0,S,PairBoost,40,4000,38470,0.43903013708756367,0.43903013708756367,0.0,True,fitted/Fold0/S/15_PairBoost.joblib,Predictions
+Fold0,S,Stochastic GB,40,4000,38470,0.3888929660557471,0.3888929660557471,0.0,True,fitted/Fold0/S/16_Stochastic_GB.joblib,Predictions
+Fold0,S,XGBoost,40,4000,38470,0.5346522217300274,0.5346522217300274,0.0,True,fitted/Fold0/S/17_XGBoost.joblib,Predictions
+Fold0,S,DART,40,4000,38470,0.5331535061103172,0.5331535061103172,0.0,True,fitted/Fold0/S/18_DART.joblib,Predictions
+Fold0,S,LightGBM,40,4000,38470,0.5349665244351425,0.5349665244351425,0.0,True,fitted/Fold0/S/19_LightGBM.joblib,Predictions
+Fold0,S,GOSS,40,4000,38470,0.5100731211777718,0.5100731211777718,0.0,True,fitted/Fold0/S/20_GOSS.joblib,Predictions
+Fold0,S,CatBoost,40,4000,38470,0.539880716352524,0.539880716352524,0.0,True,fitted/Fold0/S/21_CatBoost.joblib,Predictions
+Fold0,S,NGBoost,40,4000,38470,0.3842374419123411,0.3842374419123411,0.0,True,fitted/Fold0/S/22_NGBoost.joblib,Predictions
+Fold0,U,OLS,40,4000,38470,0.6134445435558993,0.6134445435558993,0.0,True,fitted/Fold0/U/00_OLS.joblib,Predictions
+Fold0,U,Ridge,40,4000,38470,0.5652126292217345,0.5652126292217345,0.0,True,fitted/Fold0/U/01_Ridge.joblib,Predictions
+Fold0,U,Lasso,40,4000,38470,0.6209042873736492,0.6209042873736492,0.0,True,fitted/Fold0/U/02_Lasso.joblib,Predictions
+Fold0,U,Huber,40,4000,38470,0.6009081272592967,0.6009081272592967,0.0,True,fitted/Fold0/U/03_Huber.joblib,Predictions
+Fold0,U,Median,40,4000,38470,0.5983265292448525,0.5983265292448525,0.0,True,fitted/Fold0/U/04_Median.joblib,Predictions
+Fold0,U,Gaussian KRR,40,4000,38470,0.6710509018089323,0.6710509018089323,0.0,True,fitted/Fold0/U/05_Gaussian_KRR.joblib,Predictions
+Fold0,U,Gaussian process,40,1500,38470,0.6095764079523045,0.6095764079523045,0.0,True,fitted/Fold0/U/06_Gaussian_process.joblib,Predictions
+Fold0,U,SVR,40,4000,38470,0.7166991155056555,0.7166991155056555,0.0,True,fitted/Fold0/U/07_SVR.joblib,Predictions
+Fold0,U,Tuned SVR,40,4000,38470,0.6840435771246178,0.6840435771246178,0.0,True,fitted/Fold0/U/08_Tuned_SVR.joblib,Predictions
+Fold0,U,MLP,40,4000,38470,0.6685324301039712,0.6685324301039712,0.0,True,fitted/Fold0/U/09_MLP.joblib,Predictions
+Fold0,U,Tree,40,4000,38470,0.4869731762043257,0.4869731762043257,0.0,True,fitted/Fold0/U/10_Tree.joblib,Predictions
+Fold0,U,Extra Trees,40,4000,38470,0.40516414084815555,0.40516414084815555,0.0,True,fitted/Fold0/U/11_Extra_Trees.joblib,Predictions
+Fold0,U,Tuned Extra Trees,40,4000,38470,0.6606578807613118,0.6606578807613118,0.0,True,fitted/Fold0/U/12_Tuned_Extra_Trees.joblib,Predictions
+Fold0,U,LSBoost,40,4000,38470,0.6981126966523157,0.6981126966523157,0.0,True,fitted/Fold0/U/13_LSBoost.joblib,Predictions
+Fold0,U,Boosted63,40,4000,38470,0.7017928303605034,0.7017928303605034,0.0,True,fitted/Fold0/U/14_Boosted63.joblib,Predictions
+Fold0,U,PairBoost,40,4000,38470,0.6642772992799899,0.6642772992799899,0.0,True,fitted/Fold0/U/15_PairBoost.joblib,Predictions
+Fold0,U,Stochastic GB,40,4000,38470,0.6242623783634215,0.6242623783634215,0.0,True,fitted/Fold0/U/16_Stochastic_GB.joblib,Predictions
+Fold0,U,XGBoost,40,4000,38470,0.7004167422906358,0.7004167422906358,0.0,True,fitted/Fold0/U/17_XGBoost.joblib,Predictions
+Fold0,U,DART,40,4000,38470,0.7030416158180174,0.7030416158180174,0.0,True,fitted/Fold0/U/18_DART.joblib,Predictions
+Fold0,U,LightGBM,40,4000,38470,0.7036158843683311,0.7036158843683311,0.0,True,fitted/Fold0/U/19_LightGBM.joblib,Predictions
+Fold0,U,GOSS,40,4000,38470,0.7022456648007985,0.7022456648007985,0.0,True,fitted/Fold0/U/20_GOSS.joblib,Predictions
+Fold0,U,CatBoost,40,4000,38470,0.7119867184924359,0.7119867184924359,0.0,True,fitted/Fold0/U/21_CatBoost.joblib,Predictions
+Fold0,U,NGBoost,40,4000,38470,0.6106736284047113,0.6106736284047113,0.0,True,fitted/Fold0/U/22_NGBoost.joblib,Predictions
+Fold1,Kc,OLS,40,4000,38470,0.6189029020272625,0.6189029020272625,0.0,True,fitted/Fold1/Kc/00_OLS.joblib,Predictions
+Fold1,Kc,Ridge,40,4000,38470,0.5667530452872098,0.5667530452872098,0.0,True,fitted/Fold1/Kc/01_Ridge.joblib,Predictions
+Fold1,Kc,Lasso,40,4000,38470,0.6196488486235496,0.6196488486235496,0.0,True,fitted/Fold1/Kc/02_Lasso.joblib,Predictions
+Fold1,Kc,Huber,40,4000,38470,0.6191828541319397,0.6191828541319397,0.0,True,fitted/Fold1/Kc/03_Huber.joblib,Predictions
+Fold1,Kc,Median,40,4000,38470,0.6173497226189697,0.6173497226189697,0.0,True,fitted/Fold1/Kc/04_Median.joblib,Predictions
+Fold1,Kc,Gaussian KRR,40,4000,38470,0.6849339191441481,0.6849339191441481,0.0,True,fitted/Fold1/Kc/05_Gaussian_KRR.joblib,Predictions
+Fold1,Kc,Gaussian process,40,1500,38470,0.6661130012073586,0.6661130012073586,0.0,True,fitted/Fold1/Kc/06_Gaussian_process.joblib,Predictions
+Fold1,Kc,SVR,40,4000,38470,0.7218636221559955,0.7218636221559955,0.0,True,fitted/Fold1/Kc/07_SVR.joblib,Predictions
+Fold1,Kc,Tuned SVR,40,4000,38470,0.7160924973844536,0.7160924973844536,0.0,True,fitted/Fold1/Kc/08_Tuned_SVR.joblib,Predictions
+Fold1,Kc,MLP,40,4000,38470,0.6768768222098258,0.6768768222098258,0.0,True,fitted/Fold1/Kc/09_MLP.joblib,Predictions
+Fold1,Kc,Tree,40,4000,38470,0.5104907880235208,0.5104907880235208,0.0,True,fitted/Fold1/Kc/10_Tree.joblib,Predictions
+Fold1,Kc,Extra Trees,40,4000,38470,0.4092179223340373,0.4092179223340373,0.0,True,fitted/Fold1/Kc/11_Extra_Trees.joblib,Predictions
+Fold1,Kc,Tuned Extra Trees,40,4000,38470,0.6701495233690423,0.6701495233690423,0.0,True,fitted/Fold1/Kc/12_Tuned_Extra_Trees.joblib,Predictions
+Fold1,Kc,LSBoost,40,4000,38470,0.7170861225464471,0.7170861225464471,0.0,True,fitted/Fold1/Kc/13_LSBoost.joblib,Predictions
+Fold1,Kc,Boosted63,40,4000,38470,0.723804655373913,0.723804655373913,0.0,True,fitted/Fold1/Kc/14_Boosted63.joblib,Predictions
+Fold1,Kc,PairBoost,40,4000,38470,0.6852344199168321,0.6852344199168321,0.0,True,fitted/Fold1/Kc/15_PairBoost.joblib,Predictions
+Fold1,Kc,Stochastic GB,40,4000,38470,0.6301214927328999,0.6301214927328999,0.0,True,fitted/Fold1/Kc/16_Stochastic_GB.joblib,Predictions
+Fold1,Kc,XGBoost,40,4000,38470,0.7167972047464416,0.7167972047464416,0.0,True,fitted/Fold1/Kc/17_XGBoost.joblib,Predictions
+Fold1,Kc,DART,40,4000,38470,0.7189743946264999,0.7189743946264999,0.0,True,fitted/Fold1/Kc/18_DART.joblib,Predictions
+Fold1,Kc,LightGBM,40,4000,38470,0.7216313678951396,0.7216313678951396,0.0,True,fitted/Fold1/Kc/19_LightGBM.joblib,Predictions
+Fold1,Kc,GOSS,40,4000,38470,0.7143106911049344,0.7143106911049344,0.0,True,fitted/Fold1/Kc/20_GOSS.joblib,Predictions
+Fold1,Kc,CatBoost,40,4000,38470,0.7218796842742777,0.7218796842742777,0.0,True,fitted/Fold1/Kc/21_CatBoost.joblib,Predictions
+Fold1,Kc,NGBoost,40,4000,38470,0.6261848426677552,0.6261848426677552,0.0,True,fitted/Fold1/Kc/22_NGBoost.joblib,Predictions
+Fold1,Kw,OLS,40,4000,38470,0.1696766167382645,0.1696766167382645,0.0,True,fitted/Fold1/Kw/00_OLS.joblib,Predictions
+Fold1,Kw,Ridge,40,4000,38470,0.05412177344664992,0.05412177344664992,0.0,True,fitted/Fold1/Kw/01_Ridge.joblib,Predictions
+Fold1,Kw,Lasso,40,4000,38470,0.17612553724390334,0.17612553724390334,0.0,True,fitted/Fold1/Kw/02_Lasso.joblib,Predictions
+Fold1,Kw,Huber,40,4000,38470,0.09814766935068531,0.09814766935068531,0.0,True,fitted/Fold1/Kw/03_Huber.joblib,Predictions
+Fold1,Kw,Median,40,4000,38470,0.08967771133749247,0.08967771133749247,0.0,True,fitted/Fold1/Kw/04_Median.joblib,Predictions
+Fold1,Kw,Gaussian KRR,40,4000,38470,0.4108791094839689,0.4108791094839689,0.0,True,fitted/Fold1/Kw/05_Gaussian_KRR.joblib,Predictions
+Fold1,Kw,Gaussian process,40,1500,38470,0.4179139833061184,0.4179139833061184,0.0,True,fitted/Fold1/Kw/06_Gaussian_process.joblib,Predictions
+Fold1,Kw,SVR,40,4000,38470,0.4779204661214309,0.4779204661214309,0.0,True,fitted/Fold1/Kw/07_SVR.joblib,Predictions
+Fold1,Kw,Tuned SVR,40,4000,38470,0.5406761605164224,0.5406761605164224,0.0,True,fitted/Fold1/Kw/08_Tuned_SVR.joblib,Predictions
+Fold1,Kw,MLP,40,4000,38470,0.4671703820683144,0.4671703820683144,0.0,True,fitted/Fold1/Kw/09_MLP.joblib,Predictions
+Fold1,Kw,Tree,40,4000,38470,0.10249457700589881,0.10249457700589881,0.0,True,fitted/Fold1/Kw/10_Tree.joblib,Predictions
+Fold1,Kw,Extra Trees,40,4000,38470,0.044787302870676005,0.044787302870676005,0.0,True,fitted/Fold1/Kw/11_Extra_Trees.joblib,Predictions
+Fold1,Kw,Tuned Extra Trees,40,4000,38470,0.4182135152717731,0.4182135152717731,0.0,True,fitted/Fold1/Kw/12_Tuned_Extra_Trees.joblib,Predictions
+Fold1,Kw,LSBoost,40,4000,38470,0.4933513530419923,0.4933513530419923,0.0,True,fitted/Fold1/Kw/13_LSBoost.joblib,Predictions
+Fold1,Kw,Boosted63,40,4000,38470,0.5155525633599354,0.5155525633599354,0.0,True,fitted/Fold1/Kw/14_Boosted63.joblib,Predictions
+Fold1,Kw,PairBoost,40,4000,38470,0.3941027392823958,0.3941027392823958,0.0,True,fitted/Fold1/Kw/15_PairBoost.joblib,Predictions
+Fold1,Kw,Stochastic GB,40,4000,38470,0.33570049091782894,0.33570049091782894,0.0,True,fitted/Fold1/Kw/16_Stochastic_GB.joblib,Predictions
+Fold1,Kw,XGBoost,40,4000,38470,0.5046798710956413,0.5046798710956413,0.0,True,fitted/Fold1/Kw/17_XGBoost.joblib,Predictions
+Fold1,Kw,DART,40,4000,38470,0.5108035755587355,0.5108035755587355,0.0,True,fitted/Fold1/Kw/18_DART.joblib,Predictions
+Fold1,Kw,LightGBM,40,4000,38470,0.5097779853116922,0.5097779853116922,0.0,True,fitted/Fold1/Kw/19_LightGBM.joblib,Predictions
+Fold1,Kw,GOSS,40,4000,38470,0.48682062867932785,0.48682062867932785,0.0,True,fitted/Fold1/Kw/20_GOSS.joblib,Predictions
+Fold1,Kw,CatBoost,40,4000,38470,0.5067276095450086,0.5067276095450086,0.0,True,fitted/Fold1/Kw/21_CatBoost.joblib,Predictions
+Fold1,Kw,NGBoost,40,4000,38470,0.30156677194152737,0.30156677194152737,0.0,True,fitted/Fold1/Kw/22_NGBoost.joblib,Predictions
+Fold1,Qc,OLS,40,4000,38470,0.6671384515936688,0.6671384515936688,0.0,True,fitted/Fold1/Qc/00_OLS.joblib,Predictions
+Fold1,Qc,Ridge,40,4000,38470,0.6458322625294093,0.6458322625294093,0.0,True,fitted/Fold1/Qc/01_Ridge.joblib,Predictions
+Fold1,Qc,Lasso,40,4000,38470,0.6664111394466262,0.6664111394466262,0.0,True,fitted/Fold1/Qc/02_Lasso.joblib,Predictions
+Fold1,Qc,Huber,40,4000,38470,0.6652380812520748,0.6652380812520748,0.0,True,fitted/Fold1/Qc/03_Huber.joblib,Predictions
+Fold1,Qc,Median,40,4000,38470,0.6611593402470671,0.6611593402470671,0.0,True,fitted/Fold1/Qc/04_Median.joblib,Predictions
+Fold1,Qc,Gaussian KRR,40,4000,38470,0.7271444431382259,0.7271444431382259,0.0,True,fitted/Fold1/Qc/05_Gaussian_KRR.joblib,Predictions
+Fold1,Qc,Gaussian process,40,1500,38470,0.6886166257425945,0.6886166257425945,0.0,True,fitted/Fold1/Qc/06_Gaussian_process.joblib,Predictions
+Fold1,Qc,SVR,40,4000,38470,0.7059730408541809,0.7059730408541809,0.0,True,fitted/Fold1/Qc/07_SVR.joblib,Predictions
+Fold1,Qc,Tuned SVR,40,4000,38470,0.7672215733966015,0.7672215733966015,0.0,True,fitted/Fold1/Qc/08_Tuned_SVR.joblib,Predictions
+Fold1,Qc,MLP,40,4000,38470,0.7250127810451327,0.7250127810451327,0.0,True,fitted/Fold1/Qc/09_MLP.joblib,Predictions
+Fold1,Qc,Tree,40,4000,38470,0.5641142940451618,0.5641142940451618,0.0,True,fitted/Fold1/Qc/10_Tree.joblib,Predictions
+Fold1,Qc,Extra Trees,40,4000,38470,0.45197243969777856,0.45197243969777856,0.0,True,fitted/Fold1/Qc/11_Extra_Trees.joblib,Predictions
+Fold1,Qc,Tuned Extra Trees,40,4000,38470,0.7334087711749444,0.7334087711749444,0.0,True,fitted/Fold1/Qc/12_Tuned_Extra_Trees.joblib,Predictions
+Fold1,Qc,LSBoost,40,4000,38470,0.7572370227804268,0.7572370227804268,0.0,True,fitted/Fold1/Qc/13_LSBoost.joblib,Predictions
+Fold1,Qc,Boosted63,40,4000,38470,0.761896027832259,0.761896027832259,0.0,True,fitted/Fold1/Qc/14_Boosted63.joblib,Predictions
+Fold1,Qc,PairBoost,40,4000,38470,0.7313533369516887,0.7313533369516887,0.0,True,fitted/Fold1/Qc/15_PairBoost.joblib,Predictions
+Fold1,Qc,Stochastic GB,40,4000,38470,0.6833095259582045,0.6833095259582045,0.0,True,fitted/Fold1/Qc/16_Stochastic_GB.joblib,Predictions
+Fold1,Qc,XGBoost,40,4000,38470,0.7599134766712565,0.7599134766712565,0.0,True,fitted/Fold1/Qc/17_XGBoost.joblib,Predictions
+Fold1,Qc,DART,40,4000,38470,0.7624618607205969,0.7624618607205969,0.0,True,fitted/Fold1/Qc/18_DART.joblib,Predictions
+Fold1,Qc,LightGBM,40,4000,38470,0.7629782357961541,0.7629782357961541,0.0,True,fitted/Fold1/Qc/19_LightGBM.joblib,Predictions
+Fold1,Qc,GOSS,40,4000,38470,0.7524638652133226,0.7524638652133226,0.0,True,fitted/Fold1/Qc/20_GOSS.joblib,Predictions
+Fold1,Qc,CatBoost,40,4000,38470,0.7646645995422436,0.7646645995422436,0.0,True,fitted/Fold1/Qc/21_CatBoost.joblib,Predictions
+Fold1,Qc,NGBoost,40,4000,38470,0.6886082284915307,0.6886082284915307,0.0,True,fitted/Fold1/Qc/22_NGBoost.joblib,Predictions
+Fold1,Qw,OLS,40,4000,38470,0.16815365640075985,0.16815365640075985,0.0,True,fitted/Fold1/Qw/00_OLS.joblib,Predictions
+Fold1,Qw,Ridge,40,4000,38470,0.05802695764423593,0.05802695764423593,0.0,True,fitted/Fold1/Qw/01_Ridge.joblib,Predictions
+Fold1,Qw,Lasso,40,4000,38470,0.16875858909250552,0.16875858909250552,0.0,True,fitted/Fold1/Qw/02_Lasso.joblib,Predictions
+Fold1,Qw,Huber,40,4000,38470,0.07486381111081519,0.07486381111081519,0.0,True,fitted/Fold1/Qw/03_Huber.joblib,Predictions
+Fold1,Qw,Median,40,4000,38470,0.13584336835231947,0.13584336835231947,0.0,True,fitted/Fold1/Qw/04_Median.joblib,Predictions
+Fold1,Qw,Gaussian KRR,40,4000,38470,0.40095485860304747,0.40095485860304747,0.0,True,fitted/Fold1/Qw/05_Gaussian_KRR.joblib,Predictions
+Fold1,Qw,Gaussian process,40,1500,38470,0.37300968782297883,0.37300968782297883,0.0,True,fitted/Fold1/Qw/06_Gaussian_process.joblib,Predictions
+Fold1,Qw,SVR,40,4000,38470,0.3401319923716404,0.3401319923716404,0.0,True,fitted/Fold1/Qw/07_SVR.joblib,Predictions
+Fold1,Qw,Tuned SVR,40,4000,38470,0.5299960669319762,0.5299960669319762,0.0,True,fitted/Fold1/Qw/08_Tuned_SVR.joblib,Predictions
+Fold1,Qw,MLP,40,4000,38470,0.44029529511067156,0.44029529511067156,0.0,True,fitted/Fold1/Qw/09_MLP.joblib,Predictions
+Fold1,Qw,Tree,40,4000,38470,0.1129795447649311,0.1129795447649311,0.0,True,fitted/Fold1/Qw/10_Tree.joblib,Predictions
+Fold1,Qw,Extra Trees,40,4000,38470,0.046388284309843875,0.046388284309843875,0.0,True,fitted/Fold1/Qw/11_Extra_Trees.joblib,Predictions
+Fold1,Qw,Tuned Extra Trees,40,4000,38470,0.39478086649347,0.39478086649347,0.0,True,fitted/Fold1/Qw/12_Tuned_Extra_Trees.joblib,Predictions
+Fold1,Qw,LSBoost,40,4000,38470,0.4762701880824176,0.4762701880824176,0.0,True,fitted/Fold1/Qw/13_LSBoost.joblib,Predictions
+Fold1,Qw,Boosted63,40,4000,38470,0.4882066321777576,0.4882066321777576,0.0,True,fitted/Fold1/Qw/14_Boosted63.joblib,Predictions
+Fold1,Qw,PairBoost,40,4000,38470,0.3748302596022449,0.3748302596022449,0.0,True,fitted/Fold1/Qw/15_PairBoost.joblib,Predictions
+Fold1,Qw,Stochastic GB,40,4000,38470,0.3369812619846949,0.3369812619846949,0.0,True,fitted/Fold1/Qw/16_Stochastic_GB.joblib,Predictions
+Fold1,Qw,XGBoost,40,4000,38470,0.48744066559329935,0.48744066559329935,0.0,True,fitted/Fold1/Qw/17_XGBoost.joblib,Predictions
+Fold1,Qw,DART,40,4000,38470,0.49333477020770067,0.49333477020770067,0.0,True,fitted/Fold1/Qw/18_DART.joblib,Predictions
+Fold1,Qw,LightGBM,40,4000,38470,0.4856941133776793,0.4856941133776793,0.0,True,fitted/Fold1/Qw/19_LightGBM.joblib,Predictions
+Fold1,Qw,GOSS,40,4000,38470,0.46113671760458363,0.46113671760458363,0.0,True,fitted/Fold1/Qw/20_GOSS.joblib,Predictions
+Fold1,Qw,CatBoost,40,4000,38470,0.49166207791441396,0.49166207791441396,0.0,True,fitted/Fold1/Qw/21_CatBoost.joblib,Predictions
+Fold1,Qw,NGBoost,40,4000,38470,0.32277833300461445,0.32277833300461445,0.0,True,fitted/Fold1/Qw/22_NGBoost.joblib,Predictions
+Fold1,S,OLS,40,4000,38470,0.24205576661230266,0.24205576661230266,0.0,True,fitted/Fold1/S/00_OLS.joblib,Predictions
+Fold1,S,Ridge,40,4000,38470,0.1221046330590363,0.1221046330590363,0.0,True,fitted/Fold1/S/01_Ridge.joblib,Predictions
+Fold1,S,Lasso,40,4000,38470,0.2533041608085236,0.2533041608085236,0.0,True,fitted/Fold1/S/02_Lasso.joblib,Predictions
+Fold1,S,Huber,40,4000,38470,0.15876404285561885,0.15876404285561885,0.0,True,fitted/Fold1/S/03_Huber.joblib,Predictions
+Fold1,S,Median,40,4000,38470,0.1839366850960673,0.1839366850960673,0.0,True,fitted/Fold1/S/04_Median.joblib,Predictions
+Fold1,S,Gaussian KRR,40,4000,38470,0.4501125339352786,0.4501125339352786,0.0,True,fitted/Fold1/S/05_Gaussian_KRR.joblib,Predictions
+Fold1,S,Gaussian process,40,1500,38470,0.45212422842842037,0.45212422842842037,0.0,True,fitted/Fold1/S/06_Gaussian_process.joblib,Predictions
+Fold1,S,SVR,40,4000,38470,0.5174265620127054,0.5174265620127054,0.0,True,fitted/Fold1/S/07_SVR.joblib,Predictions
+Fold1,S,Tuned SVR,40,4000,38470,0.5803614682005254,0.5803614682005254,0.0,True,fitted/Fold1/S/08_Tuned_SVR.joblib,Predictions
+Fold1,S,MLP,40,4000,38470,0.5176003307826536,0.5176003307826536,0.0,True,fitted/Fold1/S/09_MLP.joblib,Predictions
+Fold1,S,Tree,40,4000,38470,0.15068916575829872,0.15068916575829872,0.0,True,fitted/Fold1/S/10_Tree.joblib,Predictions
+Fold1,S,Extra Trees,40,4000,38470,0.09655343144634732,0.09655343144634732,0.0,True,fitted/Fold1/S/11_Extra_Trees.joblib,Predictions
+Fold1,S,Tuned Extra Trees,40,4000,38470,0.4671513586215086,0.4671513586215086,0.0,True,fitted/Fold1/S/12_Tuned_Extra_Trees.joblib,Predictions
+Fold1,S,LSBoost,40,4000,38470,0.5317374074312946,0.5317374074312946,0.0,True,fitted/Fold1/S/13_LSBoost.joblib,Predictions
+Fold1,S,Boosted63,40,4000,38470,0.5435319492530764,0.5435319492530764,0.0,True,fitted/Fold1/S/14_Boosted63.joblib,Predictions
+Fold1,S,PairBoost,40,4000,38470,0.44004897071888416,0.44004897071888416,0.0,True,fitted/Fold1/S/15_PairBoost.joblib,Predictions
+Fold1,S,Stochastic GB,40,4000,38470,0.3777229040795296,0.3777229040795296,0.0,True,fitted/Fold1/S/16_Stochastic_GB.joblib,Predictions
+Fold1,S,XGBoost,40,4000,38470,0.5364499470983154,0.5364499470983154,0.0,True,fitted/Fold1/S/17_XGBoost.joblib,Predictions
+Fold1,S,DART,40,4000,38470,0.5390977595500777,0.5390977595500777,0.0,True,fitted/Fold1/S/18_DART.joblib,Predictions
+Fold1,S,LightGBM,40,4000,38470,0.5459601333375494,0.5459601333375494,0.0,True,fitted/Fold1/S/19_LightGBM.joblib,Predictions
+Fold1,S,GOSS,40,4000,38470,0.5213430712656857,0.5213430712656857,0.0,True,fitted/Fold1/S/20_GOSS.joblib,Predictions
+Fold1,S,CatBoost,40,4000,38470,0.5424540672804703,0.5424540672804703,0.0,True,fitted/Fold1/S/21_CatBoost.joblib,Predictions
+Fold1,S,NGBoost,40,4000,38470,0.36055869181241973,0.36055869181241973,0.0,True,fitted/Fold1/S/22_NGBoost.joblib,Predictions
+Fold1,U,OLS,40,4000,38470,0.6024490141337804,0.6024490141337804,0.0,True,fitted/Fold1/U/00_OLS.joblib,Predictions
+Fold1,U,Ridge,40,4000,38470,0.5540769046939431,0.5540769046939431,0.0,True,fitted/Fold1/U/01_Ridge.joblib,Predictions
+Fold1,U,Lasso,40,4000,38470,0.6021663038903524,0.6021663038903524,0.0,True,fitted/Fold1/U/02_Lasso.joblib,Predictions
+Fold1,U,Huber,40,4000,38470,0.6026534159582165,0.6026534159582165,0.0,True,fitted/Fold1/U/03_Huber.joblib,Predictions
+Fold1,U,Median,40,4000,38470,0.5985721584266624,0.5985721584266624,0.0,True,fitted/Fold1/U/04_Median.joblib,Predictions
+Fold1,U,Gaussian KRR,40,4000,38470,0.667862990710436,0.667862990710436,0.0,True,fitted/Fold1/U/05_Gaussian_KRR.joblib,Predictions
+Fold1,U,Gaussian process,40,1500,38470,0.6401128414975038,0.6401128414975038,0.0,True,fitted/Fold1/U/06_Gaussian_process.joblib,Predictions
+Fold1,U,SVR,40,4000,38470,0.7078710671780407,0.7078710671780407,0.0,True,fitted/Fold1/U/07_SVR.joblib,Predictions
+Fold1,U,Tuned SVR,40,4000,38470,0.7024966929373454,0.7024966929373454,0.0,True,fitted/Fold1/U/08_Tuned_SVR.joblib,Predictions
+Fold1,U,MLP,40,4000,38470,0.6655826353239251,0.6655826353239251,0.0,True,fitted/Fold1/U/09_MLP.joblib,Predictions
+Fold1,U,Tree,40,4000,38470,0.4946670658938185,0.4946670658938185,0.0,True,fitted/Fold1/U/10_Tree.joblib,Predictions
+Fold1,U,Extra Trees,40,4000,38470,0.4011510281658549,0.4011510281658549,0.0,True,fitted/Fold1/U/11_Extra_Trees.joblib,Predictions
+Fold1,U,Tuned Extra Trees,40,4000,38470,0.6699057528889989,0.6699057528889989,0.0,True,fitted/Fold1/U/12_Tuned_Extra_Trees.joblib,Predictions
+Fold1,U,LSBoost,40,4000,38470,0.7024168223041718,0.7024168223041718,0.0,True,fitted/Fold1/U/13_LSBoost.joblib,Predictions
+Fold1,U,Boosted63,40,4000,38470,0.704974767490206,0.704974767490206,0.0,True,fitted/Fold1/U/14_Boosted63.joblib,Predictions
+Fold1,U,PairBoost,40,4000,38470,0.6700380945328076,0.6700380945328076,0.0,True,fitted/Fold1/U/15_PairBoost.joblib,Predictions
+Fold1,U,Stochastic GB,40,4000,38470,0.6156900518864413,0.6156900518864413,0.0,True,fitted/Fold1/U/16_Stochastic_GB.joblib,Predictions
+Fold1,U,XGBoost,40,4000,38470,0.7034922433578219,0.7034922433578219,0.0,True,fitted/Fold1/U/17_XGBoost.joblib,Predictions
+Fold1,U,DART,40,4000,38470,0.7073971469271806,0.7073971469271806,0.0,True,fitted/Fold1/U/18_DART.joblib,Predictions
+Fold1,U,LightGBM,40,4000,38470,0.7060281595887792,0.7060281595887792,0.0,True,fitted/Fold1/U/19_LightGBM.joblib,Predictions
+Fold1,U,GOSS,40,4000,38470,0.700283987431708,0.700283987431708,0.0,True,fitted/Fold1/U/20_GOSS.joblib,Predictions
+Fold1,U,CatBoost,40,4000,38470,0.7102451743926177,0.7102451743926177,0.0,True,fitted/Fold1/U/21_CatBoost.joblib,Predictions
+Fold1,U,NGBoost,40,4000,38470,0.6078644005064182,0.6078644005064182,0.0,True,fitted/Fold1/U/22_NGBoost.joblib,Predictions
+Fold2,Kc,OLS,40,4000,38470,0.6365019340236389,0.6365019340236389,0.0,True,fitted/Fold2/Kc/00_OLS.joblib,Predictions
+Fold2,Kc,Ridge,40,4000,38470,0.5632215460735785,0.5632215460735785,0.0,True,fitted/Fold2/Kc/01_Ridge.joblib,Predictions
+Fold2,Kc,Lasso,40,4000,38470,0.6410346408080273,0.6410346408080273,0.0,True,fitted/Fold2/Kc/02_Lasso.joblib,Predictions
+Fold2,Kc,Huber,40,4000,38470,0.6233035249557185,0.6233035249557185,0.0,True,fitted/Fold2/Kc/03_Huber.joblib,Predictions
+Fold2,Kc,Median,40,4000,38470,0.6256956685707636,0.6256956685707636,0.0,True,fitted/Fold2/Kc/04_Median.joblib,Predictions
+Fold2,Kc,Gaussian KRR,40,4000,38470,0.6845856884663781,0.6845856884663781,0.0,True,fitted/Fold2/Kc/05_Gaussian_KRR.joblib,Predictions
+Fold2,Kc,Gaussian process,40,1500,38470,0.6450963312301692,0.6450963312301692,0.0,True,fitted/Fold2/Kc/06_Gaussian_process.joblib,Predictions
+Fold2,Kc,SVR,40,4000,38470,0.7209673699288923,0.7209673699288923,0.0,True,fitted/Fold2/Kc/07_SVR.joblib,Predictions
+Fold2,Kc,Tuned SVR,40,4000,38470,0.6892192517507716,0.6892192517507716,0.0,True,fitted/Fold2/Kc/08_Tuned_SVR.joblib,Predictions
+Fold2,Kc,MLP,40,4000,38470,0.6886674976126786,0.6886674976126786,0.0,True,fitted/Fold2/Kc/09_MLP.joblib,Predictions
+Fold2,Kc,Tree,40,4000,38470,0.4991153804363968,0.4991153804363968,0.0,True,fitted/Fold2/Kc/10_Tree.joblib,Predictions
+Fold2,Kc,Extra Trees,40,4000,38470,0.4031220597788874,0.4031220597788874,0.0,True,fitted/Fold2/Kc/11_Extra_Trees.joblib,Predictions
+Fold2,Kc,Tuned Extra Trees,40,4000,38470,0.6660055539644123,0.6660055539644123,0.0,True,fitted/Fold2/Kc/12_Tuned_Extra_Trees.joblib,Predictions
+Fold2,Kc,LSBoost,40,4000,38470,0.7067399209839873,0.7067399209839873,0.0,True,fitted/Fold2/Kc/13_LSBoost.joblib,Predictions
+Fold2,Kc,Boosted63,40,4000,38470,0.708874364271768,0.708874364271768,0.0,True,fitted/Fold2/Kc/14_Boosted63.joblib,Predictions
+Fold2,Kc,PairBoost,40,4000,38470,0.6739979858618073,0.6739979858618073,0.0,True,fitted/Fold2/Kc/15_PairBoost.joblib,Predictions
+Fold2,Kc,Stochastic GB,40,4000,38470,0.6149901759179075,0.6149901759179075,0.0,True,fitted/Fold2/Kc/16_Stochastic_GB.joblib,Predictions
+Fold2,Kc,XGBoost,40,4000,38470,0.7076776697673226,0.7076776697673226,0.0,True,fitted/Fold2/Kc/17_XGBoost.joblib,Predictions
+Fold2,Kc,DART,40,4000,38470,0.7141802469872338,0.7141802469872338,0.0,True,fitted/Fold2/Kc/18_DART.joblib,Predictions
+Fold2,Kc,LightGBM,40,4000,38470,0.7052922936168953,0.7052922936168953,0.0,True,fitted/Fold2/Kc/19_LightGBM.joblib,Predictions
+Fold2,Kc,GOSS,40,4000,38470,0.7020201486396971,0.7020201486396971,0.0,True,fitted/Fold2/Kc/20_GOSS.joblib,Predictions
+Fold2,Kc,CatBoost,40,4000,38470,0.7205658703189253,0.7205658703189253,0.0,True,fitted/Fold2/Kc/21_CatBoost.joblib,Predictions
+Fold2,Kc,NGBoost,40,4000,38470,0.5996063634200506,0.5996063634200506,0.0,True,fitted/Fold2/Kc/22_NGBoost.joblib,Predictions
+Fold2,Kw,OLS,40,4000,38470,0.2514927683975009,0.2514927683975009,0.0,True,fitted/Fold2/Kw/00_OLS.joblib,Predictions
+Fold2,Kw,Ridge,40,4000,38470,0.04992251045904739,0.04992251045904739,0.0,True,fitted/Fold2/Kw/01_Ridge.joblib,Predictions
+Fold2,Kw,Lasso,40,4000,38470,0.2546272533185625,0.2546272533185625,0.0,True,fitted/Fold2/Kw/02_Lasso.joblib,Predictions
+Fold2,Kw,Huber,40,4000,38470,0.20474394108676675,0.20474394108676675,0.0,True,fitted/Fold2/Kw/03_Huber.joblib,Predictions
+Fold2,Kw,Median,40,4000,38470,0.21316404349421747,0.21316404349421747,0.0,True,fitted/Fold2/Kw/04_Median.joblib,Predictions
+Fold2,Kw,Gaussian KRR,40,4000,38470,0.3897002516976851,0.3897002516976851,0.0,True,fitted/Fold2/Kw/05_Gaussian_KRR.joblib,Predictions
+Fold2,Kw,Gaussian process,40,1500,38470,0.40143143123694536,0.40143143123694536,0.0,True,fitted/Fold2/Kw/06_Gaussian_process.joblib,Predictions
+Fold2,Kw,SVR,40,4000,38470,0.4486553088539168,0.4486553088539168,0.0,True,fitted/Fold2/Kw/07_SVR.joblib,Predictions
+Fold2,Kw,Tuned SVR,40,4000,38470,0.4339412185249758,0.4339412185249758,0.0,True,fitted/Fold2/Kw/08_Tuned_SVR.joblib,Predictions
+Fold2,Kw,MLP,40,4000,38470,0.38533559874538525,0.38533559874538525,0.0,True,fitted/Fold2/Kw/09_MLP.joblib,Predictions
+Fold2,Kw,Tree,40,4000,38470,0.1442941457669883,0.1442941457669883,0.0,True,fitted/Fold2/Kw/10_Tree.joblib,Predictions
+Fold2,Kw,Extra Trees,40,4000,38470,0.04103176325263391,0.04103176325263391,0.0,True,fitted/Fold2/Kw/11_Extra_Trees.joblib,Predictions
+Fold2,Kw,Tuned Extra Trees,40,4000,38470,0.4138512614876817,0.4138512614876817,0.0,True,fitted/Fold2/Kw/12_Tuned_Extra_Trees.joblib,Predictions
+Fold2,Kw,LSBoost,40,4000,38470,0.4974320859374378,0.4974320859374378,0.0,True,fitted/Fold2/Kw/13_LSBoost.joblib,Predictions
+Fold2,Kw,Boosted63,40,4000,38470,0.5182596831752218,0.5182596831752218,0.0,True,fitted/Fold2/Kw/14_Boosted63.joblib,Predictions
+Fold2,Kw,PairBoost,40,4000,38470,0.40194219984489876,0.40194219984489876,0.0,True,fitted/Fold2/Kw/15_PairBoost.joblib,Predictions
+Fold2,Kw,Stochastic GB,40,4000,38470,0.358306690765681,0.358306690765681,0.0,True,fitted/Fold2/Kw/16_Stochastic_GB.joblib,Predictions
+Fold2,Kw,XGBoost,40,4000,38470,0.5149310721936743,0.5149310721936743,0.0,True,fitted/Fold2/Kw/17_XGBoost.joblib,Predictions
+Fold2,Kw,DART,40,4000,38470,0.5164825736325878,0.5164825736325878,0.0,True,fitted/Fold2/Kw/18_DART.joblib,Predictions
+Fold2,Kw,LightGBM,40,4000,38470,0.5177313683446422,0.5177313683446422,0.0,True,fitted/Fold2/Kw/19_LightGBM.joblib,Predictions
+Fold2,Kw,GOSS,40,4000,38470,0.501715463388148,0.501715463388148,0.0,True,fitted/Fold2/Kw/20_GOSS.joblib,Predictions
+Fold2,Kw,CatBoost,40,4000,38470,0.5100048224561627,0.5100048224561627,0.0,True,fitted/Fold2/Kw/21_CatBoost.joblib,Predictions
+Fold2,Kw,NGBoost,40,4000,38470,0.32550646397557814,0.32550646397557814,0.0,True,fitted/Fold2/Kw/22_NGBoost.joblib,Predictions
+Fold2,Qc,OLS,40,4000,38470,0.6866605326156148,0.6866605326156148,0.0,True,fitted/Fold2/Qc/00_OLS.joblib,Predictions
+Fold2,Qc,Ridge,40,4000,38470,0.638752045877091,0.638752045877091,0.0,True,fitted/Fold2/Qc/01_Ridge.joblib,Predictions
+Fold2,Qc,Lasso,40,4000,38470,0.6868972870067458,0.6868972870067458,0.0,True,fitted/Fold2/Qc/02_Lasso.joblib,Predictions
+Fold2,Qc,Huber,40,4000,38470,0.6752426579969699,0.6752426579969699,0.0,True,fitted/Fold2/Qc/03_Huber.joblib,Predictions
+Fold2,Qc,Median,40,4000,38470,0.6732140874044643,0.6732140874044643,0.0,True,fitted/Fold2/Qc/04_Median.joblib,Predictions
+Fold2,Qc,Gaussian KRR,40,4000,38470,0.7289221663538532,0.7289221663538532,0.0,True,fitted/Fold2/Qc/05_Gaussian_KRR.joblib,Predictions
+Fold2,Qc,Gaussian process,40,1500,38470,0.6700525271537712,0.6700525271537712,0.0,True,fitted/Fold2/Qc/06_Gaussian_process.joblib,Predictions
+Fold2,Qc,SVR,40,4000,38470,0.6990753704639043,0.6990753704639043,0.0,True,fitted/Fold2/Qc/07_SVR.joblib,Predictions
+Fold2,Qc,Tuned SVR,40,4000,38470,0.7687513082259941,0.7687513082259941,0.0,True,fitted/Fold2/Qc/08_Tuned_SVR.joblib,Predictions
+Fold2,Qc,MLP,40,4000,38470,0.703438983876829,0.703438983876829,0.0,True,fitted/Fold2/Qc/09_MLP.joblib,Predictions
+Fold2,Qc,Tree,40,4000,38470,0.5291397158303908,0.5291397158303908,0.0,True,fitted/Fold2/Qc/10_Tree.joblib,Predictions
+Fold2,Qc,Extra Trees,40,4000,38470,0.44863114209121135,0.44863114209121135,0.0,True,fitted/Fold2/Qc/11_Extra_Trees.joblib,Predictions
+Fold2,Qc,Tuned Extra Trees,40,4000,38470,0.7212420700351324,0.7212420700351324,0.0,True,fitted/Fold2/Qc/12_Tuned_Extra_Trees.joblib,Predictions
+Fold2,Qc,LSBoost,40,4000,38470,0.7570922418856995,0.7570922418856995,0.0,True,fitted/Fold2/Qc/13_LSBoost.joblib,Predictions
+Fold2,Qc,Boosted63,40,4000,38470,0.7578915549445666,0.7578915549445666,0.0,True,fitted/Fold2/Qc/14_Boosted63.joblib,Predictions
+Fold2,Qc,PairBoost,40,4000,38470,0.7318916376403285,0.7318916376403285,0.0,True,fitted/Fold2/Qc/15_PairBoost.joblib,Predictions
+Fold2,Qc,Stochastic GB,40,4000,38470,0.6734296108024376,0.6734296108024376,0.0,True,fitted/Fold2/Qc/16_Stochastic_GB.joblib,Predictions
+Fold2,Qc,XGBoost,40,4000,38470,0.7556462316282242,0.7556462316282242,0.0,True,fitted/Fold2/Qc/17_XGBoost.joblib,Predictions
+Fold2,Qc,DART,40,4000,38470,0.7593339029066595,0.7593339029066595,0.0,True,fitted/Fold2/Qc/18_DART.joblib,Predictions
+Fold2,Qc,LightGBM,40,4000,38470,0.7591523197529902,0.7591523197529902,0.0,True,fitted/Fold2/Qc/19_LightGBM.joblib,Predictions
+Fold2,Qc,GOSS,40,4000,38470,0.7473192913918056,0.7473192913918056,0.0,True,fitted/Fold2/Qc/20_GOSS.joblib,Predictions
+Fold2,Qc,CatBoost,40,4000,38470,0.7637328556905865,0.7637328556905865,0.0,True,fitted/Fold2/Qc/21_CatBoost.joblib,Predictions
+Fold2,Qc,NGBoost,40,4000,38470,0.6762601246953013,0.6762601246953013,0.0,True,fitted/Fold2/Qc/22_NGBoost.joblib,Predictions
+Fold2,Qw,OLS,40,4000,38470,0.24698214421051157,0.24698214421051157,0.0,True,fitted/Fold2/Qw/00_OLS.joblib,Predictions
+Fold2,Qw,Ridge,40,4000,38470,0.05204268560419001,0.05204268560419001,0.0,True,fitted/Fold2/Qw/01_Ridge.joblib,Predictions
+Fold2,Qw,Lasso,40,4000,38470,0.24746567559968102,0.24746567559968102,0.0,True,fitted/Fold2/Qw/02_Lasso.joblib,Predictions
+Fold2,Qw,Huber,40,4000,38470,0.18714697058047292,0.18714697058047292,0.0,True,fitted/Fold2/Qw/03_Huber.joblib,Predictions
+Fold2,Qw,Median,40,4000,38470,0.19195416381712727,0.19195416381712727,0.0,True,fitted/Fold2/Qw/04_Median.joblib,Predictions
+Fold2,Qw,Gaussian KRR,40,4000,38470,0.38029378268763325,0.38029378268763325,0.0,True,fitted/Fold2/Qw/05_Gaussian_KRR.joblib,Predictions
+Fold2,Qw,Gaussian process,40,1500,38470,0.37075934489297935,0.37075934489297935,0.0,True,fitted/Fold2/Qw/06_Gaussian_process.joblib,Predictions
+Fold2,Qw,SVR,40,4000,38470,0.29154239490816747,0.29154239490816747,0.0,True,fitted/Fold2/Qw/07_SVR.joblib,Predictions
+Fold2,Qw,Tuned SVR,40,4000,38470,0.45648244063714416,0.45648244063714416,0.0,True,fitted/Fold2/Qw/08_Tuned_SVR.joblib,Predictions
+Fold2,Qw,MLP,40,4000,38470,0.3779323682509077,0.3779323682509077,0.0,True,fitted/Fold2/Qw/09_MLP.joblib,Predictions
+Fold2,Qw,Tree,40,4000,38470,0.1031784926331556,0.1031784926331556,0.0,True,fitted/Fold2/Qw/10_Tree.joblib,Predictions
+Fold2,Qw,Extra Trees,40,4000,38470,0.04222505509278918,0.04222505509278918,0.0,True,fitted/Fold2/Qw/11_Extra_Trees.joblib,Predictions
+Fold2,Qw,Tuned Extra Trees,40,4000,38470,0.40943942366654873,0.40943942366654873,0.0,True,fitted/Fold2/Qw/12_Tuned_Extra_Trees.joblib,Predictions
+Fold2,Qw,LSBoost,40,4000,38470,0.4721116420042203,0.4721116420042203,0.0,True,fitted/Fold2/Qw/13_LSBoost.joblib,Predictions
+Fold2,Qw,Boosted63,40,4000,38470,0.4870976369908864,0.4870976369908864,0.0,True,fitted/Fold2/Qw/14_Boosted63.joblib,Predictions
+Fold2,Qw,PairBoost,40,4000,38470,0.3848375367099409,0.3848375367099409,0.0,True,fitted/Fold2/Qw/15_PairBoost.joblib,Predictions
+Fold2,Qw,Stochastic GB,40,4000,38470,0.3263370071717181,0.3263370071717181,0.0,True,fitted/Fold2/Qw/16_Stochastic_GB.joblib,Predictions
+Fold2,Qw,XGBoost,40,4000,38470,0.4917875286867155,0.4917875286867155,0.0,True,fitted/Fold2/Qw/17_XGBoost.joblib,Predictions
+Fold2,Qw,DART,40,4000,38470,0.4945813054917694,0.4945813054917694,0.0,True,fitted/Fold2/Qw/18_DART.joblib,Predictions
+Fold2,Qw,LightGBM,40,4000,38470,0.48752234456115207,0.48752234456115207,0.0,True,fitted/Fold2/Qw/19_LightGBM.joblib,Predictions
+Fold2,Qw,GOSS,40,4000,38470,0.4657303095472688,0.4657303095472688,0.0,True,fitted/Fold2/Qw/20_GOSS.joblib,Predictions
+Fold2,Qw,CatBoost,40,4000,38470,0.49453132675387745,0.49453132675387745,0.0,True,fitted/Fold2/Qw/21_CatBoost.joblib,Predictions
+Fold2,Qw,NGBoost,40,4000,38470,0.33398021075872786,0.33398021075872786,0.0,True,fitted/Fold2/Qw/22_NGBoost.joblib,Predictions
+Fold2,S,OLS,40,4000,38470,0.30351091553036624,0.30351091553036624,0.0,True,fitted/Fold2/S/00_OLS.joblib,Predictions
+Fold2,S,Ridge,40,4000,38470,0.11176556222143796,0.11176556222143796,0.0,True,fitted/Fold2/S/01_Ridge.joblib,Predictions
+Fold2,S,Lasso,40,4000,38470,0.30407328714985526,0.30407328714985526,0.0,True,fitted/Fold2/S/02_Lasso.joblib,Predictions
+Fold2,S,Huber,40,4000,38470,0.26043568797644934,0.26043568797644934,0.0,True,fitted/Fold2/S/03_Huber.joblib,Predictions
+Fold2,S,Median,40,4000,38470,0.2642380313400897,0.2642380313400897,0.0,True,fitted/Fold2/S/04_Median.joblib,Predictions
+Fold2,S,Gaussian KRR,40,4000,38470,0.4212583100108608,0.4212583100108608,0.0,True,fitted/Fold2/S/05_Gaussian_KRR.joblib,Predictions
+Fold2,S,Gaussian process,40,1500,38470,0.43331115634720785,0.43331115634720785,0.0,True,fitted/Fold2/S/06_Gaussian_process.joblib,Predictions
+Fold2,S,SVR,40,4000,38470,0.4857776044402181,0.4857776044402181,0.0,True,fitted/Fold2/S/07_SVR.joblib,Predictions
+Fold2,S,Tuned SVR,40,4000,38470,0.47022518446425443,0.47022518446425443,0.0,True,fitted/Fold2/S/08_Tuned_SVR.joblib,Predictions
+Fold2,S,MLP,40,4000,38470,0.47180610510044185,0.47180610510044185,0.0,True,fitted/Fold2/S/09_MLP.joblib,Predictions
+Fold2,S,Tree,40,4000,38470,0.14811618519250624,0.14811618519250624,0.0,True,fitted/Fold2/S/10_Tree.joblib,Predictions
+Fold2,S,Extra Trees,40,4000,38470,0.09313173632590377,0.09313173632590377,0.0,True,fitted/Fold2/S/11_Extra_Trees.joblib,Predictions
+Fold2,S,Tuned Extra Trees,40,4000,38470,0.4670371033005889,0.4670371033005889,0.0,True,fitted/Fold2/S/12_Tuned_Extra_Trees.joblib,Predictions
+Fold2,S,LSBoost,40,4000,38470,0.52654319449072,0.52654319449072,0.0,True,fitted/Fold2/S/13_LSBoost.joblib,Predictions
+Fold2,S,Boosted63,40,4000,38470,0.5426732873137885,0.5426732873137885,0.0,True,fitted/Fold2/S/14_Boosted63.joblib,Predictions
+Fold2,S,PairBoost,40,4000,38470,0.44278458659087294,0.44278458659087294,0.0,True,fitted/Fold2/S/15_PairBoost.joblib,Predictions
+Fold2,S,Stochastic GB,40,4000,38470,0.3827584758977616,0.3827584758977616,0.0,True,fitted/Fold2/S/16_Stochastic_GB.joblib,Predictions
+Fold2,S,XGBoost,40,4000,38470,0.5442084273887473,0.5442084273887473,0.0,True,fitted/Fold2/S/17_XGBoost.joblib,Predictions
+Fold2,S,DART,40,4000,38470,0.5448029889318315,0.5448029889318315,0.0,True,fitted/Fold2/S/18_DART.joblib,Predictions
+Fold2,S,LightGBM,40,4000,38470,0.5418316584033375,0.5418316584033375,0.0,True,fitted/Fold2/S/19_LightGBM.joblib,Predictions
+Fold2,S,GOSS,40,4000,38470,0.5206519425209188,0.5206519425209188,0.0,True,fitted/Fold2/S/20_GOSS.joblib,Predictions
+Fold2,S,CatBoost,40,4000,38470,0.5413914383015027,0.5413914383015027,0.0,True,fitted/Fold2/S/21_CatBoost.joblib,Predictions
+Fold2,S,NGBoost,40,4000,38470,0.37981387420377943,0.37981387420377943,0.0,True,fitted/Fold2/S/22_NGBoost.joblib,Predictions
+Fold2,U,OLS,40,4000,38470,0.6211768149875803,0.6211768149875803,0.0,True,fitted/Fold2/U/00_OLS.joblib,Predictions
+Fold2,U,Ridge,40,4000,38470,0.5514364704820724,0.5514364704820724,0.0,True,fitted/Fold2/U/01_Ridge.joblib,Predictions
+Fold2,U,Lasso,40,4000,38470,0.6245134377181103,0.6245134377181103,0.0,True,fitted/Fold2/U/02_Lasso.joblib,Predictions
+Fold2,U,Huber,40,4000,38470,0.6074120196090611,0.6074120196090611,0.0,True,fitted/Fold2/U/03_Huber.joblib,Predictions
+Fold2,U,Median,40,4000,38470,0.6087943579089548,0.6087943579089548,0.0,True,fitted/Fold2/U/04_Median.joblib,Predictions
+Fold2,U,Gaussian KRR,40,4000,38470,0.6679215522318858,0.6679215522318858,0.0,True,fitted/Fold2/U/05_Gaussian_KRR.joblib,Predictions
+Fold2,U,Gaussian process,40,1500,38470,0.6213130444405482,0.6213130444405482,0.0,True,fitted/Fold2/U/06_Gaussian_process.joblib,Predictions
+Fold2,U,SVR,40,4000,38470,0.7067677636781466,0.7067677636781466,0.0,True,fitted/Fold2/U/07_SVR.joblib,Predictions
+Fold2,U,Tuned SVR,40,4000,38470,0.6696277250238252,0.6696277250238252,0.0,True,fitted/Fold2/U/08_Tuned_SVR.joblib,Predictions
+Fold2,U,MLP,40,4000,38470,0.671530004342979,0.671530004342979,0.0,True,fitted/Fold2/U/09_MLP.joblib,Predictions
+Fold2,U,Tree,40,4000,38470,0.484582554776247,0.484582554776247,0.0,True,fitted/Fold2/U/10_Tree.joblib,Predictions
+Fold2,U,Extra Trees,40,4000,38470,0.3923639959866848,0.3923639959866848,0.0,True,fitted/Fold2/U/11_Extra_Trees.joblib,Predictions
+Fold2,U,Tuned Extra Trees,40,4000,38470,0.6604957405809163,0.6604957405809163,0.0,True,fitted/Fold2/U/12_Tuned_Extra_Trees.joblib,Predictions
+Fold2,U,LSBoost,40,4000,38470,0.695799991464505,0.695799991464505,0.0,True,fitted/Fold2/U/13_LSBoost.joblib,Predictions
+Fold2,U,Boosted63,40,4000,38470,0.6977410687547108,0.6977410687547108,0.0,True,fitted/Fold2/U/14_Boosted63.joblib,Predictions
+Fold2,U,PairBoost,40,4000,38470,0.6617247937305271,0.6617247937305271,0.0,True,fitted/Fold2/U/15_PairBoost.joblib,Predictions
+Fold2,U,Stochastic GB,40,4000,38470,0.5985880015583687,0.5985880015583687,0.0,True,fitted/Fold2/U/16_Stochastic_GB.joblib,Predictions
+Fold2,U,XGBoost,40,4000,38470,0.6952914768151378,0.6952914768151378,0.0,True,fitted/Fold2/U/17_XGBoost.joblib,Predictions
+Fold2,U,DART,40,4000,38470,0.702792693603314,0.702792693603314,0.0,True,fitted/Fold2/U/18_DART.joblib,Predictions
+Fold2,U,LightGBM,40,4000,38470,0.6966466745158311,0.6966466745158311,0.0,True,fitted/Fold2/U/19_LightGBM.joblib,Predictions
+Fold2,U,GOSS,40,4000,38470,0.6944687882790804,0.6944687882790804,0.0,True,fitted/Fold2/U/20_GOSS.joblib,Predictions
+Fold2,U,CatBoost,40,4000,38470,0.7073232571945897,0.7073232571945897,0.0,True,fitted/Fold2/U/21_CatBoost.joblib,Predictions
+Fold2,U,NGBoost,40,4000,38470,0.5897087548971738,0.5897087548971738,0.0,True,fitted/Fold2/U/22_NGBoost.joblib,Predictions
+Fold3,Kc,OLS,40,4000,38469,0.6396456546054667,0.6396456546054667,0.0,True,fitted/Fold3/Kc/00_OLS.joblib,Predictions
+Fold3,Kc,Ridge,40,4000,38469,0.5809529958377875,0.5809529958377875,0.0,True,fitted/Fold3/Kc/01_Ridge.joblib,Predictions
+Fold3,Kc,Lasso,40,4000,38469,0.6437048750467298,0.6437048750467298,0.0,True,fitted/Fold3/Kc/02_Lasso.joblib,Predictions
+Fold3,Kc,Huber,40,4000,38469,0.6365034402686766,0.6365034402686766,0.0,True,fitted/Fold3/Kc/03_Huber.joblib,Predictions
+Fold3,Kc,Median,40,4000,38469,0.633030053547531,0.633030053547531,0.0,True,fitted/Fold3/Kc/04_Median.joblib,Predictions
+Fold3,Kc,Gaussian KRR,40,4000,38469,0.6782795629028964,0.6782795629028964,0.0,True,fitted/Fold3/Kc/05_Gaussian_KRR.joblib,Predictions
+Fold3,Kc,Gaussian process,40,1500,38469,0.677411837784587,0.677411837784587,0.0,True,fitted/Fold3/Kc/06_Gaussian_process.joblib,Predictions
+Fold3,Kc,SVR,40,4000,38469,0.7216742300621743,0.7216742300621743,0.0,True,fitted/Fold3/Kc/07_SVR.joblib,Predictions
+Fold3,Kc,Tuned SVR,40,4000,38469,0.6665293430457309,0.6665293430457309,0.0,True,fitted/Fold3/Kc/08_Tuned_SVR.joblib,Predictions
+Fold3,Kc,MLP,40,4000,38469,0.684174311499096,0.684174311499096,0.0,True,fitted/Fold3/Kc/09_MLP.joblib,Predictions
+Fold3,Kc,Tree,40,4000,38469,0.5096290168391728,0.5096290168391728,0.0,True,fitted/Fold3/Kc/10_Tree.joblib,Predictions
+Fold3,Kc,Extra Trees,40,4000,38469,0.3984041226070659,0.3984041226070659,0.0,True,fitted/Fold3/Kc/11_Extra_Trees.joblib,Predictions
+Fold3,Kc,Tuned Extra Trees,40,4000,38469,0.6946398551042072,0.6946398551042072,0.0,True,fitted/Fold3/Kc/12_Tuned_Extra_Trees.joblib,Predictions
+Fold3,Kc,LSBoost,40,4000,38469,0.7059162657812825,0.7059162657812825,0.0,True,fitted/Fold3/Kc/13_LSBoost.joblib,Predictions
+Fold3,Kc,Boosted63,40,4000,38469,0.7076755871841403,0.7076755871841403,0.0,True,fitted/Fold3/Kc/14_Boosted63.joblib,Predictions
+Fold3,Kc,PairBoost,40,4000,38469,0.6745637110655319,0.6745637110655319,0.0,True,fitted/Fold3/Kc/15_PairBoost.joblib,Predictions
+Fold3,Kc,Stochastic GB,40,4000,38469,0.6339006049656617,0.6339006049656617,0.0,True,fitted/Fold3/Kc/16_Stochastic_GB.joblib,Predictions
+Fold3,Kc,XGBoost,40,4000,38469,0.7120265383287886,0.7120265383287886,0.0,True,fitted/Fold3/Kc/17_XGBoost.joblib,Predictions
+Fold3,Kc,DART,40,4000,38469,0.7208019345073493,0.7208019345073493,0.0,True,fitted/Fold3/Kc/18_DART.joblib,Predictions
+Fold3,Kc,LightGBM,40,4000,38469,0.7079463395052082,0.7079463395052082,0.0,True,fitted/Fold3/Kc/19_LightGBM.joblib,Predictions
+Fold3,Kc,GOSS,40,4000,38469,0.702748698862399,0.702748698862399,0.0,True,fitted/Fold3/Kc/20_GOSS.joblib,Predictions
+Fold3,Kc,CatBoost,40,4000,38469,0.7231999638250365,0.7231999638250365,0.0,True,fitted/Fold3/Kc/21_CatBoost.joblib,Predictions
+Fold3,Kc,NGBoost,40,4000,38469,0.6270859941725337,0.6270859941725337,0.0,True,fitted/Fold3/Kc/22_NGBoost.joblib,Predictions
+Fold3,Kw,OLS,40,4000,38469,0.2797505769443448,0.2797505769443448,0.0,True,fitted/Fold3/Kw/00_OLS.joblib,Predictions
+Fold3,Kw,Ridge,40,4000,38469,0.06024065910793719,0.06024065910793719,0.0,True,fitted/Fold3/Kw/01_Ridge.joblib,Predictions
+Fold3,Kw,Lasso,40,4000,38469,0.28045659263421574,0.28045659263421574,0.0,True,fitted/Fold3/Kw/02_Lasso.joblib,Predictions
+Fold3,Kw,Huber,40,4000,38469,0.2640076381021276,0.2640076381021276,0.0,True,fitted/Fold3/Kw/03_Huber.joblib,Predictions
+Fold3,Kw,Median,40,4000,38469,0.24468513785688573,0.24468513785688573,0.0,True,fitted/Fold3/Kw/04_Median.joblib,Predictions
+Fold3,Kw,Gaussian KRR,40,4000,38469,0.40617290858065436,0.40617290858065436,0.0,True,fitted/Fold3/Kw/05_Gaussian_KRR.joblib,Predictions
+Fold3,Kw,Gaussian process,40,1500,38469,0.41564888664597355,0.41564888664597355,0.0,True,fitted/Fold3/Kw/06_Gaussian_process.joblib,Predictions
+Fold3,Kw,SVR,40,4000,38469,0.45686954585242856,0.45686954585242856,0.0,True,fitted/Fold3/Kw/07_SVR.joblib,Predictions
+Fold3,Kw,Tuned SVR,40,4000,38469,0.5332105278337835,0.5332105278337835,0.0,True,fitted/Fold3/Kw/08_Tuned_SVR.joblib,Predictions
+Fold3,Kw,MLP,40,4000,38469,0.48656441341752643,0.48656441341752643,0.0,True,fitted/Fold3/Kw/09_MLP.joblib,Predictions
+Fold3,Kw,Tree,40,4000,38469,0.10693048362642044,0.10693048362642044,0.0,True,fitted/Fold3/Kw/10_Tree.joblib,Predictions
+Fold3,Kw,Extra Trees,40,4000,38469,0.047893584471094375,0.047893584471094375,0.0,True,fitted/Fold3/Kw/11_Extra_Trees.joblib,Predictions
+Fold3,Kw,Tuned Extra Trees,40,4000,38469,0.42961771960336637,0.42961771960336637,0.0,True,fitted/Fold3/Kw/12_Tuned_Extra_Trees.joblib,Predictions
+Fold3,Kw,LSBoost,40,4000,38469,0.4862738906908106,0.4862738906908106,0.0,True,fitted/Fold3/Kw/13_LSBoost.joblib,Predictions
+Fold3,Kw,Boosted63,40,4000,38469,0.5006031310640632,0.5006031310640632,0.0,True,fitted/Fold3/Kw/14_Boosted63.joblib,Predictions
+Fold3,Kw,PairBoost,40,4000,38469,0.39176330576937846,0.39176330576937846,0.0,True,fitted/Fold3/Kw/15_PairBoost.joblib,Predictions
+Fold3,Kw,Stochastic GB,40,4000,38469,0.3221169166649861,0.3221169166649861,0.0,True,fitted/Fold3/Kw/16_Stochastic_GB.joblib,Predictions
+Fold3,Kw,XGBoost,40,4000,38469,0.505122939472705,0.505122939472705,0.0,True,fitted/Fold3/Kw/17_XGBoost.joblib,Predictions
+Fold3,Kw,DART,40,4000,38469,0.5033492378845952,0.5033492378845952,0.0,True,fitted/Fold3/Kw/18_DART.joblib,Predictions
+Fold3,Kw,LightGBM,40,4000,38469,0.5022254379933565,0.5022254379933565,0.0,True,fitted/Fold3/Kw/19_LightGBM.joblib,Predictions
+Fold3,Kw,GOSS,40,4000,38469,0.4786880310431779,0.4786880310431779,0.0,True,fitted/Fold3/Kw/20_GOSS.joblib,Predictions
+Fold3,Kw,CatBoost,40,4000,38469,0.5072176601788225,0.5072176601788225,0.0,True,fitted/Fold3/Kw/21_CatBoost.joblib,Predictions
+Fold3,Kw,NGBoost,40,4000,38469,0.3118847798738018,0.3118847798738018,0.0,True,fitted/Fold3/Kw/22_NGBoost.joblib,Predictions
+Fold3,Qc,OLS,40,4000,38469,0.6840159977074114,0.6840159977074114,0.0,True,fitted/Fold3/Qc/00_OLS.joblib,Predictions
+Fold3,Qc,Ridge,40,4000,38469,0.6596406211699766,0.6596406211699766,0.0,True,fitted/Fold3/Qc/01_Ridge.joblib,Predictions
+Fold3,Qc,Lasso,40,4000,38469,0.6843535069561383,0.6843535069561383,0.0,True,fitted/Fold3/Qc/02_Lasso.joblib,Predictions
+Fold3,Qc,Huber,40,4000,38469,0.6722658637779616,0.6722658637779616,0.0,True,fitted/Fold3/Qc/03_Huber.joblib,Predictions
+Fold3,Qc,Median,40,4000,38469,0.6777925899420811,0.6777925899420811,0.0,True,fitted/Fold3/Qc/04_Median.joblib,Predictions
+Fold3,Qc,Gaussian KRR,40,4000,38469,0.7208723681249376,0.7208723681249376,0.0,True,fitted/Fold3/Qc/05_Gaussian_KRR.joblib,Predictions
+Fold3,Qc,Gaussian process,40,1500,38469,0.6927461396538893,0.6927461396538893,0.0,True,fitted/Fold3/Qc/06_Gaussian_process.joblib,Predictions
+Fold3,Qc,SVR,40,4000,38469,0.696207536472045,0.696207536472045,0.0,True,fitted/Fold3/Qc/07_SVR.joblib,Predictions
+Fold3,Qc,Tuned SVR,40,4000,38469,0.7306739466256927,0.7306739466256927,0.0,True,fitted/Fold3/Qc/08_Tuned_SVR.joblib,Predictions
+Fold3,Qc,MLP,40,4000,38469,0.7279067495008131,0.7279067495008131,0.0,True,fitted/Fold3/Qc/09_MLP.joblib,Predictions
+Fold3,Qc,Tree,40,4000,38469,0.5329840386836773,0.5329840386836773,0.0,True,fitted/Fold3/Qc/10_Tree.joblib,Predictions
+Fold3,Qc,Extra Trees,40,4000,38469,0.44374927804750586,0.44374927804750586,0.0,True,fitted/Fold3/Qc/11_Extra_Trees.joblib,Predictions
+Fold3,Qc,Tuned Extra Trees,40,4000,38469,0.7271346564688497,0.7271346564688497,0.0,True,fitted/Fold3/Qc/12_Tuned_Extra_Trees.joblib,Predictions
+Fold3,Qc,LSBoost,40,4000,38469,0.7519868357450554,0.7519868357450554,0.0,True,fitted/Fold3/Qc/13_LSBoost.joblib,Predictions
+Fold3,Qc,Boosted63,40,4000,38469,0.7544242741754523,0.7544242741754523,0.0,True,fitted/Fold3/Qc/14_Boosted63.joblib,Predictions
+Fold3,Qc,PairBoost,40,4000,38469,0.7242982913908469,0.7242982913908469,0.0,True,fitted/Fold3/Qc/15_PairBoost.joblib,Predictions
+Fold3,Qc,Stochastic GB,40,4000,38469,0.6864838990799089,0.6864838990799089,0.0,True,fitted/Fold3/Qc/16_Stochastic_GB.joblib,Predictions
+Fold3,Qc,XGBoost,40,4000,38469,0.7520683023482265,0.7520683023482265,0.0,True,fitted/Fold3/Qc/17_XGBoost.joblib,Predictions
+Fold3,Qc,DART,40,4000,38469,0.7538781456066237,0.7538781456066237,0.0,True,fitted/Fold3/Qc/18_DART.joblib,Predictions
+Fold3,Qc,LightGBM,40,4000,38469,0.7572174285802171,0.7572174285802171,0.0,True,fitted/Fold3/Qc/19_LightGBM.joblib,Predictions
+Fold3,Qc,GOSS,40,4000,38469,0.7460093011888409,0.7460093011888409,0.0,True,fitted/Fold3/Qc/20_GOSS.joblib,Predictions
+Fold3,Qc,CatBoost,40,4000,38469,0.7593640965042245,0.7593640965042245,0.0,True,fitted/Fold3/Qc/21_CatBoost.joblib,Predictions
+Fold3,Qc,NGBoost,40,4000,38469,0.6800836346778332,0.6800836346778332,0.0,True,fitted/Fold3/Qc/22_NGBoost.joblib,Predictions
+Fold3,Qw,OLS,40,4000,38469,0.2793682142634648,0.2793682142634648,0.0,True,fitted/Fold3/Qw/00_OLS.joblib,Predictions
+Fold3,Qw,Ridge,40,4000,38469,0.07569498157711463,0.07569498157711463,0.0,True,fitted/Fold3/Qw/01_Ridge.joblib,Predictions
+Fold3,Qw,Lasso,40,4000,38469,0.2799239609913391,0.2799239609913391,0.0,True,fitted/Fold3/Qw/02_Lasso.joblib,Predictions
+Fold3,Qw,Huber,40,4000,38469,0.26453639549385277,0.26453639549385277,0.0,True,fitted/Fold3/Qw/03_Huber.joblib,Predictions
+Fold3,Qw,Median,40,4000,38469,0.2310826512624523,0.2310826512624523,0.0,True,fitted/Fold3/Qw/04_Median.joblib,Predictions
+Fold3,Qw,Gaussian KRR,40,4000,38469,0.39822423621724823,0.39822423621724823,0.0,True,fitted/Fold3/Qw/05_Gaussian_KRR.joblib,Predictions
+Fold3,Qw,Gaussian process,40,1500,38469,0.37580932687151136,0.37580932687151136,0.0,True,fitted/Fold3/Qw/06_Gaussian_process.joblib,Predictions
+Fold3,Qw,SVR,40,4000,38469,0.3206823155952576,0.3206823155952576,0.0,True,fitted/Fold3/Qw/07_SVR.joblib,Predictions
+Fold3,Qw,Tuned SVR,40,4000,38469,0.4666523546531435,0.4666523546531435,0.0,True,fitted/Fold3/Qw/08_Tuned_SVR.joblib,Predictions
+Fold3,Qw,MLP,40,4000,38469,0.4141658119643479,0.4141658119643479,0.0,True,fitted/Fold3/Qw/09_MLP.joblib,Predictions
+Fold3,Qw,Tree,40,4000,38469,0.10983062933112653,0.10983062933112653,0.0,True,fitted/Fold3/Qw/10_Tree.joblib,Predictions
+Fold3,Qw,Extra Trees,40,4000,38469,0.04725688018314855,0.04725688018314855,0.0,True,fitted/Fold3/Qw/11_Extra_Trees.joblib,Predictions
+Fold3,Qw,Tuned Extra Trees,40,4000,38469,0.3937699832630446,0.3937699832630446,0.0,True,fitted/Fold3/Qw/12_Tuned_Extra_Trees.joblib,Predictions
+Fold3,Qw,LSBoost,40,4000,38469,0.46857060748635393,0.46857060748635393,0.0,True,fitted/Fold3/Qw/13_LSBoost.joblib,Predictions
+Fold3,Qw,Boosted63,40,4000,38469,0.47898945537864257,0.47898945537864257,0.0,True,fitted/Fold3/Qw/14_Boosted63.joblib,Predictions
+Fold3,Qw,PairBoost,40,4000,38469,0.37671578608435663,0.37671578608435663,0.0,True,fitted/Fold3/Qw/15_PairBoost.joblib,Predictions
+Fold3,Qw,Stochastic GB,40,4000,38469,0.3090128734361349,0.3090128734361349,0.0,True,fitted/Fold3/Qw/16_Stochastic_GB.joblib,Predictions
+Fold3,Qw,XGBoost,40,4000,38469,0.4825663203038951,0.4825663203038951,0.0,True,fitted/Fold3/Qw/17_XGBoost.joblib,Predictions
+Fold3,Qw,DART,40,4000,38469,0.48598045278116064,0.48598045278116064,0.0,True,fitted/Fold3/Qw/18_DART.joblib,Predictions
+Fold3,Qw,LightGBM,40,4000,38469,0.48010078981208737,0.48010078981208737,0.0,True,fitted/Fold3/Qw/19_LightGBM.joblib,Predictions
+Fold3,Qw,GOSS,40,4000,38469,0.4582382359995334,0.4582382359995334,0.0,True,fitted/Fold3/Qw/20_GOSS.joblib,Predictions
+Fold3,Qw,CatBoost,40,4000,38469,0.4817315498941215,0.4817315498941215,0.0,True,fitted/Fold3/Qw/21_CatBoost.joblib,Predictions
+Fold3,Qw,NGBoost,40,4000,38469,0.30448680221020297,0.30448680221020297,0.0,True,fitted/Fold3/Qw/22_NGBoost.joblib,Predictions
+Fold3,S,OLS,40,4000,38469,0.32598796078095094,0.32598796078095094,0.0,True,fitted/Fold3/S/00_OLS.joblib,Predictions
+Fold3,S,Ridge,40,4000,38469,0.1141911443244229,0.1141911443244229,0.0,True,fitted/Fold3/S/01_Ridge.joblib,Predictions
+Fold3,S,Lasso,40,4000,38469,0.32492136431062135,0.32492136431062135,0.0,True,fitted/Fold3/S/02_Lasso.joblib,Predictions
+Fold3,S,Huber,40,4000,38469,0.3137060310245564,0.3137060310245564,0.0,True,fitted/Fold3/S/03_Huber.joblib,Predictions
+Fold3,S,Median,40,4000,38469,0.2976747868249461,0.2976747868249461,0.0,True,fitted/Fold3/S/04_Median.joblib,Predictions
+Fold3,S,Gaussian KRR,40,4000,38469,0.44063337648226886,0.44063337648226886,0.0,True,fitted/Fold3/S/05_Gaussian_KRR.joblib,Predictions
+Fold3,S,Gaussian process,40,1500,38469,0.4406380228230615,0.4406380228230615,0.0,True,fitted/Fold3/S/06_Gaussian_process.joblib,Predictions
+Fold3,S,SVR,40,4000,38469,0.48979839460772967,0.48979839460772967,0.0,True,fitted/Fold3/S/07_SVR.joblib,Predictions
+Fold3,S,Tuned SVR,40,4000,38469,0.5529496262871624,0.5529496262871624,0.0,True,fitted/Fold3/S/08_Tuned_SVR.joblib,Predictions
+Fold3,S,MLP,40,4000,38469,0.459250736600736,0.459250736600736,0.0,True,fitted/Fold3/S/09_MLP.joblib,Predictions
+Fold3,S,Tree,40,4000,38469,0.14737581049444293,0.14737581049444293,0.0,True,fitted/Fold3/S/10_Tree.joblib,Predictions
+Fold3,S,Extra Trees,40,4000,38469,0.09797758833730597,0.09797758833730597,0.0,True,fitted/Fold3/S/11_Extra_Trees.joblib,Predictions
+Fold3,S,Tuned Extra Trees,40,4000,38469,0.41410187239562046,0.41410187239562046,0.0,True,fitted/Fold3/S/12_Tuned_Extra_Trees.joblib,Predictions
+Fold3,S,LSBoost,40,4000,38469,0.5167180716441209,0.5167180716441209,0.0,True,fitted/Fold3/S/13_LSBoost.joblib,Predictions
+Fold3,S,Boosted63,40,4000,38469,0.5292170865316685,0.5292170865316685,0.0,True,fitted/Fold3/S/14_Boosted63.joblib,Predictions
+Fold3,S,PairBoost,40,4000,38469,0.43355366916871096,0.43355366916871096,0.0,True,fitted/Fold3/S/15_PairBoost.joblib,Predictions
+Fold3,S,Stochastic GB,40,4000,38469,0.3697490429772924,0.3697490429772924,0.0,True,fitted/Fold3/S/16_Stochastic_GB.joblib,Predictions
+Fold3,S,XGBoost,40,4000,38469,0.532153946885805,0.532153946885805,0.0,True,fitted/Fold3/S/17_XGBoost.joblib,Predictions
+Fold3,S,DART,40,4000,38469,0.5363036541650692,0.5363036541650692,0.0,True,fitted/Fold3/S/18_DART.joblib,Predictions
+Fold3,S,LightGBM,40,4000,38469,0.530978925900154,0.530978925900154,0.0,True,fitted/Fold3/S/19_LightGBM.joblib,Predictions
+Fold3,S,GOSS,40,4000,38469,0.5166162571292382,0.5166162571292382,0.0,True,fitted/Fold3/S/20_GOSS.joblib,Predictions
+Fold3,S,CatBoost,40,4000,38469,0.5310723390836908,0.5310723390836908,0.0,True,fitted/Fold3/S/21_CatBoost.joblib,Predictions
+Fold3,S,NGBoost,40,4000,38469,0.3713478497177177,0.3713478497177177,0.0,True,fitted/Fold3/S/22_NGBoost.joblib,Predictions
+Fold3,U,OLS,40,4000,38469,0.6261934744316616,0.6261934744316616,0.0,True,fitted/Fold3/U/00_OLS.joblib,Predictions
+Fold3,U,Ridge,40,4000,38469,0.5705678487571386,0.5705678487571386,0.0,True,fitted/Fold3/U/01_Ridge.joblib,Predictions
+Fold3,U,Lasso,40,4000,38469,0.6285352395176179,0.6285352395176179,0.0,True,fitted/Fold3/U/02_Lasso.joblib,Predictions
+Fold3,U,Huber,40,4000,38469,0.6264499152978227,0.6264499152978227,0.0,True,fitted/Fold3/U/03_Huber.joblib,Predictions
+Fold3,U,Median,40,4000,38469,0.6220898281827512,0.6220898281827512,0.0,True,fitted/Fold3/U/04_Median.joblib,Predictions
+Fold3,U,Gaussian KRR,40,4000,38469,0.6650511692805743,0.6650511692805743,0.0,True,fitted/Fold3/U/05_Gaussian_KRR.joblib,Predictions
+Fold3,U,Gaussian process,40,1500,38469,0.655409728663934,0.655409728663934,0.0,True,fitted/Fold3/U/06_Gaussian_process.joblib,Predictions
+Fold3,U,SVR,40,4000,38469,0.7094741680956103,0.7094741680956103,0.0,True,fitted/Fold3/U/07_SVR.joblib,Predictions
+Fold3,U,Tuned SVR,40,4000,38469,0.6469291589666846,0.6469291589666846,0.0,True,fitted/Fold3/U/08_Tuned_SVR.joblib,Predictions
+Fold3,U,MLP,40,4000,38469,0.6723291308115746,0.6723291308115746,0.0,True,fitted/Fold3/U/09_MLP.joblib,Predictions
+Fold3,U,Tree,40,4000,38469,0.5027519699017637,0.5027519699017637,0.0,True,fitted/Fold3/U/10_Tree.joblib,Predictions
+Fold3,U,Extra Trees,40,4000,38469,0.3894591476680054,0.3894591476680054,0.0,True,fitted/Fold3/U/11_Extra_Trees.joblib,Predictions
+Fold3,U,Tuned Extra Trees,40,4000,38469,0.6851156157401328,0.6851156157401328,0.0,True,fitted/Fold3/U/12_Tuned_Extra_Trees.joblib,Predictions
+Fold3,U,LSBoost,40,4000,38469,0.6955775467440226,0.6955775467440226,0.0,True,fitted/Fold3/U/13_LSBoost.joblib,Predictions
+Fold3,U,Boosted63,40,4000,38469,0.697639843808743,0.697639843808743,0.0,True,fitted/Fold3/U/14_Boosted63.joblib,Predictions
+Fold3,U,PairBoost,40,4000,38469,0.6634916873528374,0.6634916873528374,0.0,True,fitted/Fold3/U/15_PairBoost.joblib,Predictions
+Fold3,U,Stochastic GB,40,4000,38469,0.6117956910482156,0.6117956910482156,0.0,True,fitted/Fold3/U/16_Stochastic_GB.joblib,Predictions
+Fold3,U,XGBoost,40,4000,38469,0.7005112484484419,0.7005112484484419,0.0,True,fitted/Fold3/U/17_XGBoost.joblib,Predictions
+Fold3,U,DART,40,4000,38469,0.7083541892765295,0.7083541892765295,0.0,True,fitted/Fold3/U/18_DART.joblib,Predictions
+Fold3,U,LightGBM,40,4000,38469,0.7004747523588629,0.7004747523588629,0.0,True,fitted/Fold3/U/19_LightGBM.joblib,Predictions
+Fold3,U,GOSS,40,4000,38469,0.690382693022928,0.690382693022928,0.0,True,fitted/Fold3/U/20_GOSS.joblib,Predictions
+Fold3,U,CatBoost,40,4000,38469,0.7137047568434316,0.7137047568434316,0.0,True,fitted/Fold3/U/21_CatBoost.joblib,Predictions
+Fold3,U,NGBoost,40,4000,38469,0.612016685285612,0.612016685285612,0.0,True,fitted/Fold3/U/22_NGBoost.joblib,Predictions
+Fold4,Kc,OLS,40,4000,38469,0.6366378695181805,0.6366378695181805,0.0,True,fitted/Fold4/Kc/00_OLS.joblib,Predictions
+Fold4,Kc,Ridge,40,4000,38469,0.5736529571962634,0.5736529571962634,0.0,True,fitted/Fold4/Kc/01_Ridge.joblib,Predictions
+Fold4,Kc,Lasso,40,4000,38469,0.642183494454683,0.642183494454683,0.0,True,fitted/Fold4/Kc/02_Lasso.joblib,Predictions
+Fold4,Kc,Huber,40,4000,38469,0.630581631125587,0.630581631125587,0.0,True,fitted/Fold4/Kc/03_Huber.joblib,Predictions
+Fold4,Kc,Median,40,4000,38469,0.6299896652878425,0.6299896652878425,0.0,True,fitted/Fold4/Kc/04_Median.joblib,Predictions
+Fold4,Kc,Gaussian KRR,40,4000,38469,0.6794563692130917,0.6794563692130917,0.0,True,fitted/Fold4/Kc/05_Gaussian_KRR.joblib,Predictions
+Fold4,Kc,Gaussian process,40,1500,38469,0.665788439040407,0.665788439040407,0.0,True,fitted/Fold4/Kc/06_Gaussian_process.joblib,Predictions
+Fold4,Kc,SVR,40,4000,38469,0.717041412506275,0.717041412506275,0.0,True,fitted/Fold4/Kc/07_SVR.joblib,Predictions
+Fold4,Kc,Tuned SVR,40,4000,38469,0.6946915263199731,0.6946915263199731,0.0,True,fitted/Fold4/Kc/08_Tuned_SVR.joblib,Predictions
+Fold4,Kc,MLP,40,4000,38469,0.6615496413877726,0.6615496413877726,0.0,True,fitted/Fold4/Kc/09_MLP.joblib,Predictions
+Fold4,Kc,Tree,40,4000,38469,0.48162679117325613,0.48162679117325613,0.0,True,fitted/Fold4/Kc/10_Tree.joblib,Predictions
+Fold4,Kc,Extra Trees,40,4000,38469,0.4004072913445721,0.4004072913445721,0.0,True,fitted/Fold4/Kc/11_Extra_Trees.joblib,Predictions
+Fold4,Kc,Tuned Extra Trees,40,4000,38469,0.6882699290031113,0.6882699290031113,0.0,True,fitted/Fold4/Kc/12_Tuned_Extra_Trees.joblib,Predictions
+Fold4,Kc,LSBoost,40,4000,38469,0.7059943733769888,0.7059943733769888,0.0,True,fitted/Fold4/Kc/13_LSBoost.joblib,Predictions
+Fold4,Kc,Boosted63,40,4000,38469,0.7084973996702619,0.7084973996702619,0.0,True,fitted/Fold4/Kc/14_Boosted63.joblib,Predictions
+Fold4,Kc,PairBoost,40,4000,38469,0.6784880545247476,0.6784880545247476,0.0,True,fitted/Fold4/Kc/15_PairBoost.joblib,Predictions
+Fold4,Kc,Stochastic GB,40,4000,38469,0.6018977313970209,0.6018977313970209,0.0,True,fitted/Fold4/Kc/16_Stochastic_GB.joblib,Predictions
+Fold4,Kc,XGBoost,40,4000,38469,0.7071291435404697,0.7071291435404697,0.0,True,fitted/Fold4/Kc/17_XGBoost.joblib,Predictions
+Fold4,Kc,DART,40,4000,38469,0.7103112016053819,0.7103112016053819,0.0,True,fitted/Fold4/Kc/18_DART.joblib,Predictions
+Fold4,Kc,LightGBM,40,4000,38469,0.7104392214076329,0.7104392214076329,0.0,True,fitted/Fold4/Kc/19_LightGBM.joblib,Predictions
+Fold4,Kc,GOSS,40,4000,38469,0.7093571436056109,0.7093571436056109,0.0,True,fitted/Fold4/Kc/20_GOSS.joblib,Predictions
+Fold4,Kc,CatBoost,40,4000,38469,0.7209965544452999,0.7209965544452999,0.0,True,fitted/Fold4/Kc/21_CatBoost.joblib,Predictions
+Fold4,Kc,NGBoost,40,4000,38469,0.6203212428134053,0.6203212428134053,0.0,True,fitted/Fold4/Kc/22_NGBoost.joblib,Predictions
+Fold4,Kw,OLS,40,4000,38469,0.27725738935295463,0.27725738935295463,0.0,True,fitted/Fold4/Kw/00_OLS.joblib,Predictions
+Fold4,Kw,Ridge,40,4000,38469,0.0702183114781405,0.0702183114781405,0.0,True,fitted/Fold4/Kw/01_Ridge.joblib,Predictions
+Fold4,Kw,Lasso,40,4000,38469,0.2814458104755866,0.2814458104755866,0.0,True,fitted/Fold4/Kw/02_Lasso.joblib,Predictions
+Fold4,Kw,Huber,40,4000,38469,0.2664659758298752,0.2664659758298752,0.0,True,fitted/Fold4/Kw/03_Huber.joblib,Predictions
+Fold4,Kw,Median,40,4000,38469,0.26126128643790913,0.26126128643790913,0.0,True,fitted/Fold4/Kw/04_Median.joblib,Predictions
+Fold4,Kw,Gaussian KRR,40,4000,38469,0.3915472509256215,0.3915472509256215,0.0,True,fitted/Fold4/Kw/05_Gaussian_KRR.joblib,Predictions
+Fold4,Kw,Gaussian process,40,1500,38469,0.36997861748707994,0.36997861748707994,0.0,True,fitted/Fold4/Kw/06_Gaussian_process.joblib,Predictions
+Fold4,Kw,SVR,40,4000,38469,0.4630640227985918,0.4630640227985918,0.0,True,fitted/Fold4/Kw/07_SVR.joblib,Predictions
+Fold4,Kw,Tuned SVR,40,4000,38469,0.5311268737312392,0.5311268737312392,0.0,True,fitted/Fold4/Kw/08_Tuned_SVR.joblib,Predictions
+Fold4,Kw,MLP,40,4000,38469,0.43686851272441796,0.43686851272441796,0.0,True,fitted/Fold4/Kw/09_MLP.joblib,Predictions
+Fold4,Kw,Tree,40,4000,38469,0.09561147162371986,0.09561147162371986,0.0,True,fitted/Fold4/Kw/10_Tree.joblib,Predictions
+Fold4,Kw,Extra Trees,40,4000,38469,0.043190569889568486,0.043190569889568486,0.0,True,fitted/Fold4/Kw/11_Extra_Trees.joblib,Predictions
+Fold4,Kw,Tuned Extra Trees,40,4000,38469,0.42788570231382006,0.42788570231382006,0.0,True,fitted/Fold4/Kw/12_Tuned_Extra_Trees.joblib,Predictions
+Fold4,Kw,LSBoost,40,4000,38469,0.4802459684418664,0.4802459684418664,0.0,True,fitted/Fold4/Kw/13_LSBoost.joblib,Predictions
+Fold4,Kw,Boosted63,40,4000,38469,0.4942642795183796,0.4942642795183796,0.0,True,fitted/Fold4/Kw/14_Boosted63.joblib,Predictions
+Fold4,Kw,PairBoost,40,4000,38469,0.38412649574724855,0.38412649574724855,0.0,True,fitted/Fold4/Kw/15_PairBoost.joblib,Predictions
+Fold4,Kw,Stochastic GB,40,4000,38469,0.32437597458414125,0.32437597458414125,0.0,True,fitted/Fold4/Kw/16_Stochastic_GB.joblib,Predictions
+Fold4,Kw,XGBoost,40,4000,38469,0.49467227574619543,0.49467227574619543,0.0,True,fitted/Fold4/Kw/17_XGBoost.joblib,Predictions
+Fold4,Kw,DART,40,4000,38469,0.4959464580575996,0.4959464580575996,0.0,True,fitted/Fold4/Kw/18_DART.joblib,Predictions
+Fold4,Kw,LightGBM,40,4000,38469,0.496944663301642,0.496944663301642,0.0,True,fitted/Fold4/Kw/19_LightGBM.joblib,Predictions
+Fold4,Kw,GOSS,40,4000,38469,0.47349359512116007,0.47349359512116007,0.0,True,fitted/Fold4/Kw/20_GOSS.joblib,Predictions
+Fold4,Kw,CatBoost,40,4000,38469,0.4953860973073757,0.4953860973073757,0.0,True,fitted/Fold4/Kw/21_CatBoost.joblib,Predictions
+Fold4,Kw,NGBoost,40,4000,38469,0.31736123763398594,0.31736123763398594,0.0,True,fitted/Fold4/Kw/22_NGBoost.joblib,Predictions
+Fold4,Qc,OLS,40,4000,38469,0.6973264184701684,0.6973264184701684,0.0,True,fitted/Fold4/Qc/00_OLS.joblib,Predictions
+Fold4,Qc,Ridge,40,4000,38469,0.6638543481716253,0.6638543481716253,0.0,True,fitted/Fold4/Qc/01_Ridge.joblib,Predictions
+Fold4,Qc,Lasso,40,4000,38469,0.6992190580269885,0.6992190580269885,0.0,True,fitted/Fold4/Qc/02_Lasso.joblib,Predictions
+Fold4,Qc,Huber,40,4000,38469,0.6931689845122095,0.6931689845122095,0.0,True,fitted/Fold4/Qc/03_Huber.joblib,Predictions
+Fold4,Qc,Median,40,4000,38469,0.6910787839690409,0.6910787839690409,0.0,True,fitted/Fold4/Qc/04_Median.joblib,Predictions
+Fold4,Qc,Gaussian KRR,40,4000,38469,0.7268605764602242,0.7268605764602242,0.0,True,fitted/Fold4/Qc/05_Gaussian_KRR.joblib,Predictions
+Fold4,Qc,Gaussian process,40,1500,38469,0.6973251147490305,0.6973251147490305,0.0,True,fitted/Fold4/Qc/06_Gaussian_process.joblib,Predictions
+Fold4,Qc,SVR,40,4000,38469,0.7022829391866707,0.7022829391866707,0.0,True,fitted/Fold4/Qc/07_SVR.joblib,Predictions
+Fold4,Qc,Tuned SVR,40,4000,38469,0.7397932153226192,0.7397932153226192,0.0,True,fitted/Fold4/Qc/08_Tuned_SVR.joblib,Predictions
+Fold4,Qc,MLP,40,4000,38469,0.702457690681991,0.702457690681991,0.0,True,fitted/Fold4/Qc/09_MLP.joblib,Predictions
+Fold4,Qc,Tree,40,4000,38469,0.5590377981368444,0.5590377981368444,0.0,True,fitted/Fold4/Qc/10_Tree.joblib,Predictions
+Fold4,Qc,Extra Trees,40,4000,38469,0.4509302221223652,0.4509302221223652,0.0,True,fitted/Fold4/Qc/11_Extra_Trees.joblib,Predictions
+Fold4,Qc,Tuned Extra Trees,40,4000,38469,0.7341883975694894,0.7341883975694894,0.0,True,fitted/Fold4/Qc/12_Tuned_Extra_Trees.joblib,Predictions
+Fold4,Qc,LSBoost,40,4000,38469,0.7574750961583587,0.7574750961583587,0.0,True,fitted/Fold4/Qc/13_LSBoost.joblib,Predictions
+Fold4,Qc,Boosted63,40,4000,38469,0.7595506291653857,0.7595506291653857,0.0,True,fitted/Fold4/Qc/14_Boosted63.joblib,Predictions
+Fold4,Qc,PairBoost,40,4000,38469,0.7266151101705505,0.7266151101705505,0.0,True,fitted/Fold4/Qc/15_PairBoost.joblib,Predictions
+Fold4,Qc,Stochastic GB,40,4000,38469,0.6905797545658741,0.6905797545658741,0.0,True,fitted/Fold4/Qc/16_Stochastic_GB.joblib,Predictions
+Fold4,Qc,XGBoost,40,4000,38469,0.752786262713942,0.752786262713942,0.0,True,fitted/Fold4/Qc/17_XGBoost.joblib,Predictions
+Fold4,Qc,DART,40,4000,38469,0.7604179425271256,0.7604179425271256,0.0,True,fitted/Fold4/Qc/18_DART.joblib,Predictions
+Fold4,Qc,LightGBM,40,4000,38469,0.7614402810824379,0.7614402810824379,0.0,True,fitted/Fold4/Qc/19_LightGBM.joblib,Predictions
+Fold4,Qc,GOSS,40,4000,38469,0.7485003702331696,0.7485003702331696,0.0,True,fitted/Fold4/Qc/20_GOSS.joblib,Predictions
+Fold4,Qc,CatBoost,40,4000,38469,0.7616776937027181,0.7616776937027181,0.0,True,fitted/Fold4/Qc/21_CatBoost.joblib,Predictions
+Fold4,Qc,NGBoost,40,4000,38469,0.6872793263405313,0.6872793263405313,0.0,True,fitted/Fold4/Qc/22_NGBoost.joblib,Predictions
+Fold4,Qw,OLS,40,4000,38469,0.28243938046505646,0.28243938046505646,0.0,True,fitted/Fold4/Qw/00_OLS.joblib,Predictions
+Fold4,Qw,Ridge,40,4000,38469,0.08693890417471417,0.08693890417471417,0.0,True,fitted/Fold4/Qw/01_Ridge.joblib,Predictions
+Fold4,Qw,Lasso,40,4000,38469,0.2836319692221857,0.2836319692221857,0.0,True,fitted/Fold4/Qw/02_Lasso.joblib,Predictions
+Fold4,Qw,Huber,40,4000,38469,0.27070777072100716,0.27070777072100716,0.0,True,fitted/Fold4/Qw/03_Huber.joblib,Predictions
+Fold4,Qw,Median,40,4000,38469,0.2331621113904797,0.2331621113904797,0.0,True,fitted/Fold4/Qw/04_Median.joblib,Predictions
+Fold4,Qw,Gaussian KRR,40,4000,38469,0.3871112249058759,0.3871112249058759,0.0,True,fitted/Fold4/Qw/05_Gaussian_KRR.joblib,Predictions
+Fold4,Qw,Gaussian process,40,1500,38469,0.33773254277053355,0.33773254277053355,0.0,True,fitted/Fold4/Qw/06_Gaussian_process.joblib,Predictions
+Fold4,Qw,SVR,40,4000,38469,0.31675472362971135,0.31675472362971135,0.0,True,fitted/Fold4/Qw/07_SVR.joblib,Predictions
+Fold4,Qw,Tuned SVR,40,4000,38469,0.4746113673037117,0.4746113673037117,0.0,True,fitted/Fold4/Qw/08_Tuned_SVR.joblib,Predictions
+Fold4,Qw,MLP,40,4000,38469,0.43478464545188045,0.43478464545188045,0.0,True,fitted/Fold4/Qw/09_MLP.joblib,Predictions
+Fold4,Qw,Tree,40,4000,38469,0.10699952906742338,0.10699952906742338,0.0,True,fitted/Fold4/Qw/10_Tree.joblib,Predictions
+Fold4,Qw,Extra Trees,40,4000,38469,0.046988636330047795,0.046988636330047795,0.0,True,fitted/Fold4/Qw/11_Extra_Trees.joblib,Predictions
+Fold4,Qw,Tuned Extra Trees,40,4000,38469,0.40425097629758144,0.40425097629758144,0.0,True,fitted/Fold4/Qw/12_Tuned_Extra_Trees.joblib,Predictions
+Fold4,Qw,LSBoost,40,4000,38469,0.4617538589883523,0.4617538589883523,0.0,True,fitted/Fold4/Qw/13_LSBoost.joblib,Predictions
+Fold4,Qw,Boosted63,40,4000,38469,0.4783640277361578,0.4783640277361578,0.0,True,fitted/Fold4/Qw/14_Boosted63.joblib,Predictions
+Fold4,Qw,PairBoost,40,4000,38469,0.36820967684515205,0.36820967684515205,0.0,True,fitted/Fold4/Qw/15_PairBoost.joblib,Predictions
+Fold4,Qw,Stochastic GB,40,4000,38469,0.3060719955704241,0.3060719955704241,0.0,True,fitted/Fold4/Qw/16_Stochastic_GB.joblib,Predictions
+Fold4,Qw,XGBoost,40,4000,38469,0.47193281937536213,0.47193281937536213,0.0,True,fitted/Fold4/Qw/17_XGBoost.joblib,Predictions
+Fold4,Qw,DART,40,4000,38469,0.4819216725321034,0.4819216725321034,0.0,True,fitted/Fold4/Qw/18_DART.joblib,Predictions
+Fold4,Qw,LightGBM,40,4000,38469,0.4779563326390842,0.4779563326390842,0.0,True,fitted/Fold4/Qw/19_LightGBM.joblib,Predictions
+Fold4,Qw,GOSS,40,4000,38469,0.4546411879936929,0.4546411879936929,0.0,True,fitted/Fold4/Qw/20_GOSS.joblib,Predictions
+Fold4,Qw,CatBoost,40,4000,38469,0.47835995756448346,0.47835995756448346,0.0,True,fitted/Fold4/Qw/21_CatBoost.joblib,Predictions
+Fold4,Qw,NGBoost,40,4000,38469,0.31078111602442604,0.31078111602442604,0.0,True,fitted/Fold4/Qw/22_NGBoost.joblib,Predictions
+Fold4,S,OLS,40,4000,38469,0.3237169050941,0.3237169050941,0.0,True,fitted/Fold4/S/00_OLS.joblib,Predictions
+Fold4,S,Ridge,40,4000,38469,0.1206989262676521,0.1206989262676521,0.0,True,fitted/Fold4/S/01_Ridge.joblib,Predictions
+Fold4,S,Lasso,40,4000,38469,0.32575888745118675,0.32575888745118675,0.0,True,fitted/Fold4/S/02_Lasso.joblib,Predictions
+Fold4,S,Huber,40,4000,38469,0.3101676121754947,0.3101676121754947,0.0,True,fitted/Fold4/S/03_Huber.joblib,Predictions
+Fold4,S,Median,40,4000,38469,0.3076484376947247,0.3076484376947247,0.0,True,fitted/Fold4/S/04_Median.joblib,Predictions
+Fold4,S,Gaussian KRR,40,4000,38469,0.4228468017308642,0.4228468017308642,0.0,True,fitted/Fold4/S/05_Gaussian_KRR.joblib,Predictions
+Fold4,S,Gaussian process,40,1500,38469,0.4041511284050411,0.4041511284050411,0.0,True,fitted/Fold4/S/06_Gaussian_process.joblib,Predictions
+Fold4,S,SVR,40,4000,38469,0.49399715742901784,0.49399715742901784,0.0,True,fitted/Fold4/S/07_SVR.joblib,Predictions
+Fold4,S,Tuned SVR,40,4000,38469,0.5419702949695815,0.5419702949695815,0.0,True,fitted/Fold4/S/08_Tuned_SVR.joblib,Predictions
+Fold4,S,MLP,40,4000,38469,0.4958023337394124,0.4958023337394124,0.0,True,fitted/Fold4/S/09_MLP.joblib,Predictions
+Fold4,S,Tree,40,4000,38469,0.13792880181739242,0.13792880181739242,0.0,True,fitted/Fold4/S/10_Tree.joblib,Predictions
+Fold4,S,Extra Trees,40,4000,38469,0.09112425035274574,0.09112425035274574,0.0,True,fitted/Fold4/S/11_Extra_Trees.joblib,Predictions
+Fold4,S,Tuned Extra Trees,40,4000,38469,0.4147807019921598,0.4147807019921598,0.0,True,fitted/Fold4/S/12_Tuned_Extra_Trees.joblib,Predictions
+Fold4,S,LSBoost,40,4000,38469,0.5100379864872151,0.5100379864872151,0.0,True,fitted/Fold4/S/13_LSBoost.joblib,Predictions
+Fold4,S,Boosted63,40,4000,38469,0.5226047175823798,0.5226047175823798,0.0,True,fitted/Fold4/S/14_Boosted63.joblib,Predictions
+Fold4,S,PairBoost,40,4000,38469,0.4278760059360598,0.4278760059360598,0.0,True,fitted/Fold4/S/15_PairBoost.joblib,Predictions
+Fold4,S,Stochastic GB,40,4000,38469,0.35296075573771735,0.35296075573771735,0.0,True,fitted/Fold4/S/16_Stochastic_GB.joblib,Predictions
+Fold4,S,XGBoost,40,4000,38469,0.5205923975376376,0.5205923975376376,0.0,True,fitted/Fold4/S/17_XGBoost.joblib,Predictions
+Fold4,S,DART,40,4000,38469,0.5252122776149875,0.5252122776149875,0.0,True,fitted/Fold4/S/18_DART.joblib,Predictions
+Fold4,S,LightGBM,40,4000,38469,0.5202165229921741,0.5202165229921741,0.0,True,fitted/Fold4/S/19_LightGBM.joblib,Predictions
+Fold4,S,GOSS,40,4000,38469,0.5027374599389527,0.5027374599389527,0.0,True,fitted/Fold4/S/20_GOSS.joblib,Predictions
+Fold4,S,CatBoost,40,4000,38469,0.5207903085351586,0.5207903085351586,0.0,True,fitted/Fold4/S/21_CatBoost.joblib,Predictions
+Fold4,S,NGBoost,40,4000,38469,0.3631595357620877,0.3631595357620877,0.0,True,fitted/Fold4/S/22_NGBoost.joblib,Predictions
+Fold4,U,OLS,40,4000,38469,0.6224413784862118,0.6224413784862118,0.0,True,fitted/Fold4/U/00_OLS.joblib,Predictions
+Fold4,U,Ridge,40,4000,38469,0.5635620472330596,0.5635620472330596,0.0,True,fitted/Fold4/U/01_Ridge.joblib,Predictions
+Fold4,U,Lasso,40,4000,38469,0.6285985129849543,0.6285985129849543,0.0,True,fitted/Fold4/U/02_Lasso.joblib,Predictions
+Fold4,U,Huber,40,4000,38469,0.6198613192488978,0.6198613192488978,0.0,True,fitted/Fold4/U/03_Huber.joblib,Predictions
+Fold4,U,Median,40,4000,38469,0.6169020771588373,0.6169020771588373,0.0,True,fitted/Fold4/U/04_Median.joblib,Predictions
+Fold4,U,Gaussian KRR,40,4000,38469,0.6646431652685908,0.6646431652685908,0.0,True,fitted/Fold4/U/05_Gaussian_KRR.joblib,Predictions
+Fold4,U,Gaussian process,40,1500,38469,0.6459168299918986,0.6459168299918986,0.0,True,fitted/Fold4/U/06_Gaussian_process.joblib,Predictions
+Fold4,U,SVR,40,4000,38469,0.7056092590650149,0.7056092590650149,0.0,True,fitted/Fold4/U/07_SVR.joblib,Predictions
+Fold4,U,Tuned SVR,40,4000,38469,0.6846578618158052,0.6846578618158052,0.0,True,fitted/Fold4/U/08_Tuned_SVR.joblib,Predictions
+Fold4,U,MLP,40,4000,38469,0.6495547659518446,0.6495547659518446,0.0,True,fitted/Fold4/U/09_MLP.joblib,Predictions
+Fold4,U,Tree,40,4000,38469,0.46643455919151666,0.46643455919151666,0.0,True,fitted/Fold4/U/10_Tree.joblib,Predictions
+Fold4,U,Extra Trees,40,4000,38469,0.3906138946839246,0.3906138946839246,0.0,True,fitted/Fold4/U/11_Extra_Trees.joblib,Predictions
+Fold4,U,Tuned Extra Trees,40,4000,38469,0.6789924571633412,0.6789924571633412,0.0,True,fitted/Fold4/U/12_Tuned_Extra_Trees.joblib,Predictions
+Fold4,U,LSBoost,40,4000,38469,0.6930824052554555,0.6930824052554555,0.0,True,fitted/Fold4/U/13_LSBoost.joblib,Predictions
+Fold4,U,Boosted63,40,4000,38469,0.6956547919217329,0.6956547919217329,0.0,True,fitted/Fold4/U/14_Boosted63.joblib,Predictions
+Fold4,U,PairBoost,40,4000,38469,0.6639571214964304,0.6639571214964304,0.0,True,fitted/Fold4/U/15_PairBoost.joblib,Predictions
+Fold4,U,Stochastic GB,40,4000,38469,0.6037536617947046,0.6037536617947046,0.0,True,fitted/Fold4/U/16_Stochastic_GB.joblib,Predictions
+Fold4,U,XGBoost,40,4000,38469,0.6941932718065835,0.6941932718065835,0.0,True,fitted/Fold4/U/17_XGBoost.joblib,Predictions
+Fold4,U,DART,40,4000,38469,0.6934379226452088,0.6934379226452088,0.0,True,fitted/Fold4/U/18_DART.joblib,Predictions
+Fold4,U,LightGBM,40,4000,38469,0.7024064097840123,0.7024064097840123,0.0,True,fitted/Fold4/U/19_LightGBM.joblib,Predictions
+Fold4,U,GOSS,40,4000,38469,0.7030199851289859,0.7030199851289859,0.0,True,fitted/Fold4/U/20_GOSS.joblib,Predictions
+Fold4,U,CatBoost,40,4000,38469,0.7096338372529227,0.7096338372529227,0.0,True,fitted/Fold4/U/21_CatBoost.joblib,Predictions
+Fold4,U,NGBoost,40,4000,38469,0.6053060026530056,0.6053060026530056,0.0,True,fitted/Fold4/U/22_NGBoost.joblib,Predictions
+Fraction_40,S,LightGBM,40,192348,48087,0.6428846268117214,0.6428846268117214,,True,fitted/Fraction_40/S/LightGBM.joblib,R²
+Fraction_40,U,LightGBM,40,192348,48087,0.7941599815864959,0.7941599815864959,,True,fitted/Fraction_40/U/LightGBM.joblib,R²
+Fraction_575,S,LightGBM,575,192348,48087,0.7374443141756948,0.7374443141756948,,True,fitted/Fraction_575/S/LightGBM.joblib,R²
+Fraction_575,U,LightGBM,575,192348,48087,0.8404526215651796,0.8404526215651796,,True,fitted/Fraction_575/U/LightGBM.joblib,R²
+Full575,Kc,LightGBM,575,192348,48087,0.8437507316464357,0.8437507316464357,0.0,True,fitted/Full575/Kc/LightGBM.joblib,Predictions
+Full575,Kw,LightGBM,575,192348,48087,0.7241497805367364,0.7241497805367364,0.0,True,fitted/Full575/Kw/LightGBM.joblib,Predictions
+Full575,Qc,LightGBM,575,192348,48087,0.8534986801562364,0.8534986801562364,0.0,True,fitted/Full575/Qc/LightGBM.joblib,Predictions
+Full575,Qw,LightGBM,575,192348,48087,0.7023819069339392,0.7023819069339392,0.0,True,fitted/Full575/Qw/LightGBM.joblib,Predictions
+Full575,S,LightGBM,575,192348,48087,0.7327721775081046,0.7327721775081046,0.0,True,fitted/Full575/S/LightGBM.joblib,Predictions
+Full575,U,LightGBM,575,192348,48087,0.8364850506960358,0.8364850506960358,0.0,True,fitted/Full575/U/LightGBM.joblib,Predictions
+Group_Block,Kc,LightGBM,40,192304,48131,0.8148487111354957,0.8148487111354957,,True,fitted/Group_Block/Kc/LightGBM.joblib,R²
+Group_Block,Kw,LightGBM,40,192304,48131,0.6525486799330795,0.6525486799330795,,True,fitted/Group_Block/Kw/LightGBM.joblib,R²
+Group_Block,Qc,LightGBM,40,192304,48131,0.8268954957881258,0.8268954957881258,,True,fitted/Group_Block/Qc/LightGBM.joblib,R²
+Group_Block,Qw,LightGBM,40,192304,48131,0.6322435638639814,0.6322435638639814,,True,fitted/Group_Block/Qw/LightGBM.joblib,R²
+Group_Block,S,LightGBM,40,192304,48131,0.6683650678375666,0.6683650678375666,,True,fitted/Group_Block/S/LightGBM.joblib,R²
+Group_Block,U,LightGBM,40,192304,48131,0.8048834730347867,0.8048834730347867,,True,fitted/Group_Block/U/LightGBM.joblib,R²
+Group_Net,Kc,LightGBM,40,192627,47808,0.8059296315839473,0.8059296315839473,,True,fitted/Group_Net/Kc/LightGBM.joblib,R²
+Group_Net,Kw,LightGBM,40,192627,47808,0.6563217851764162,0.6563217851764162,,True,fitted/Group_Net/Kw/LightGBM.joblib,R²
+Group_Net,Qc,LightGBM,40,192627,47808,0.8240276313442187,0.8240276313442187,,True,fitted/Group_Net/Qc/LightGBM.joblib,R²
+Group_Net,Qw,LightGBM,40,192627,47808,0.6341286314868986,0.6341286314868986,,True,fitted/Group_Net/Qw/LightGBM.joblib,R²
+Group_Net,S,LightGBM,40,192627,47808,0.6725736193293645,0.6725736193293645,,True,fitted/Group_Net/S/LightGBM.joblib,R²
+Group_Net,U,LightGBM,40,192627,47808,0.7910239820758926,0.7910239820758926,,True,fitted/Group_Net/U/LightGBM.joblib,R²
+Group_Stem,Kc,LightGBM,40,192843,47592,0.811219912299086,0.811219912299086,,True,fitted/Group_Stem/Kc/LightGBM.joblib,R²
+Group_Stem,Kw,LightGBM,40,192843,47592,0.6567840112563363,0.6567840112563363,,True,fitted/Group_Stem/Kw/LightGBM.joblib,R²
+Group_Stem,Qc,LightGBM,40,192843,47592,0.8296990691708628,0.8296990691708628,,True,fitted/Group_Stem/Qc/LightGBM.joblib,R²
+Group_Stem,Qw,LightGBM,40,192843,47592,0.6362563986193115,0.6362563986193115,,True,fitted/Group_Stem/Qw/LightGBM.joblib,R²
+Group_Stem,S,LightGBM,40,192843,47592,0.6750816089310365,0.6750816089310365,,True,fitted/Group_Stem/S/LightGBM.joblib,R²
+Group_Stem,U,LightGBM,40,192843,47592,0.8029213192913239,0.8029213192913239,,True,fitted/Group_Stem/U/LightGBM.joblib,R²
+Large40,Kc,XGBoost,40,192348,48087,0.8343446714382958,0.8343446714382958,0.0,True,fitted/Large40/Kc/17_XGBoost.joblib,Predictions
+Large40,Kc,DART,40,192348,48087,0.8209673380689818,0.8209673380689818,0.0,True,fitted/Large40/Kc/18_DART.joblib,Predictions
+Large40,Kc,CatBoost,40,192348,48087,0.7973337314822007,0.7973337314822007,0.0,True,fitted/Large40/Kc/21_CatBoost.joblib,Predictions
+Large40,Kc,LightGBM,40,192348,48087,0.8192699587366217,0.8192699587366217,0.0,True,fitted/Large40/Kc/LightGBM.joblib,Predictions
+Large40,Kc,MLP,40,192348,48087,0.8375783610808505,0.8375783610808505,0.0,True,fitted/Large40/Kc/MLP.joblib,Predictions
+Large40,Kw,XGBoost,40,192348,48087,0.6896396741342463,0.6896396741342463,0.0,True,fitted/Large40/Kw/17_XGBoost.joblib,Predictions
+Large40,Kw,DART,40,192348,48087,0.6629623463292231,0.6629623463292231,0.0,True,fitted/Large40/Kw/18_DART.joblib,Predictions
+Large40,Kw,CatBoost,40,192348,48087,0.6229231688718543,0.6229231688718543,0.0,True,fitted/Large40/Kw/21_CatBoost.joblib,Predictions
+Large40,Kw,LightGBM,40,192348,48087,0.6583785603214751,0.6583785603214751,0.0,True,fitted/Large40/Kw/LightGBM.joblib,Predictions
+Large40,Kw,MLP,40,192348,48087,0.7397727624661268,0.7397727624661268,0.0,True,fitted/Large40/Kw/MLP.joblib,Predictions
+Large40,Qc,XGBoost,40,192348,48087,0.8451978175485025,0.8451978175485025,0.0,True,fitted/Large40/Qc/17_XGBoost.joblib,Predictions
+Large40,Qc,DART,40,192348,48087,0.8360619819263775,0.8360619819263775,0.0,True,fitted/Large40/Qc/18_DART.joblib,Predictions
+Large40,Qc,CatBoost,40,192348,48087,0.8182803149120306,0.8182803149120306,0.0,True,fitted/Large40/Qc/21_CatBoost.joblib,Predictions
+Large40,Qc,LightGBM,40,192348,48087,0.8328333426026098,0.8328333426026098,0.0,True,fitted/Large40/Qc/LightGBM.joblib,Predictions
+Large40,Qc,MLP,40,192348,48087,0.8526879883583323,0.8526879883583323,0.0,True,fitted/Large40/Qc/MLP.joblib,Predictions
+Large40,Qw,XGBoost,40,192348,48087,0.670264469360942,0.670264469360942,0.0,True,fitted/Large40/Qw/17_XGBoost.joblib,Predictions
+Large40,Qw,DART,40,192348,48087,0.6433584901274451,0.6433584901274451,0.0,True,fitted/Large40/Qw/18_DART.joblib,Predictions
+Large40,Qw,CatBoost,40,192348,48087,0.6045092036334254,0.6045092036334254,0.0,True,fitted/Large40/Qw/21_CatBoost.joblib,Predictions
+Large40,Qw,LightGBM,40,192348,48087,0.6387748057267473,0.6387748057267473,0.0,True,fitted/Large40/Qw/LightGBM.joblib,Predictions
+Large40,Qw,MLP,40,192348,48087,0.6974848363455626,0.6974848363455626,0.0,True,fitted/Large40/Qw/MLP.joblib,Predictions
+Large40,S,XGBoost,40,192348,48087,0.6997134734921608,0.6997134734921608,0.0,True,fitted/Large40/S/17_XGBoost.joblib,Predictions
+Large40,S,DART,40,192348,48087,0.6743455686688966,0.6743455686688966,0.0,True,fitted/Large40/S/18_DART.joblib,Predictions
+Large40,S,CatBoost,40,192348,48087,0.6398056070225532,0.6398056070225532,0.0,True,fitted/Large40/S/21_CatBoost.joblib,Predictions
+Large40,S,LightGBM,40,192348,48087,0.6728463508021352,0.6728463508021352,0.0,True,fitted/Large40/S/LightGBM.joblib,Predictions
+Large40,S,MLP,40,192348,48087,0.7453026294537608,0.7453026294537608,0.0,True,fitted/Large40/S/MLP.joblib,Predictions
+Large40,U,XGBoost,40,192348,48087,0.8263952014549023,0.8263952014549023,0.0,True,fitted/Large40/U/17_XGBoost.joblib,Predictions
+Large40,U,DART,40,192348,48087,0.8118638592181815,0.8118638592181815,0.0,True,fitted/Large40/U/18_DART.joblib,Predictions
+Large40,U,CatBoost,40,192348,48087,0.7886291731412935,0.7886291731412935,0.0,True,fitted/Large40/U/21_CatBoost.joblib,Predictions
+Large40,U,LightGBM,40,192348,48087,0.8103945333410645,0.8103945333410645,0.0,True,fitted/Large40/U/LightGBM.joblib,Predictions
+Large40,U,MLP,40,192348,48087,0.8253116122295838,0.8253116122295838,0.0,True,fitted/Large40/U/MLP.joblib,Predictions
+Leaf_ET_1,S,ET,40,4000,48087,0.5077759468795197,0.5077759468795197,,True,fitted/Leaf_ET_1/S/ET.joblib,R²
+Leaf_ET_1,U,ET,40,4000,48087,0.6924561071794764,0.6924561071794764,,True,fitted/Leaf_ET_1/U/ET.joblib,R²
+Leaf_ET_10,S,ET,40,4000,48087,0.4616744905331044,0.4616744905331044,,True,fitted/Leaf_ET_10/S/ET.joblib,R²
+Leaf_ET_10,U,ET,40,4000,48087,0.6671379093772511,0.6671379093772511,,True,fitted/Leaf_ET_10/U/ET.joblib,R²
+Leaf_ET_100,S,ET,40,4000,48087,0.2832942218059715,0.2832942218059715,,True,fitted/Leaf_ET_100/S/ET.joblib,R²
+Leaf_ET_100,U,ET,40,4000,48087,0.5873658686725924,0.5873658686725924,,True,fitted/Leaf_ET_100/U/ET.joblib,R²
+Leaf_ET_181,S,ET,40,4000,48087,0.23082043102985472,0.2308204310298547,,True,fitted/Leaf_ET_181/S/ET.joblib,R²
+Leaf_ET_181,U,ET,40,4000,48087,0.5631105312147124,0.5631105312147124,,True,fitted/Leaf_ET_181/U/ET.joblib,R²
+Leaf_ET_2,S,ET,40,4000,48087,0.5117236951443482,0.5117236951443482,,True,fitted/Leaf_ET_2/S/ET.joblib,R²
+Leaf_ET_2,U,ET,40,4000,48087,0.6951404885797924,0.6951404885797924,,True,fitted/Leaf_ET_2/U/ET.joblib,R²
+Leaf_ET_25,S,ET,40,4000,48087,0.39738521548902384,0.3973852154890238,,True,fitted/Leaf_ET_25/S/ET.joblib,R²
+Leaf_ET_25,U,ET,40,4000,48087,0.6371031781352825,0.6371031781352825,,True,fitted/Leaf_ET_25/U/ET.joblib,R²
+Leaf_ET_5,S,ET,40,4000,48087,0.4957628082378618,0.4957628082378618,,True,fitted/Leaf_ET_5/S/ET.joblib,R²
+Leaf_ET_5,U,ET,40,4000,48087,0.6851333785749965,0.6851333785749965,,True,fitted/Leaf_ET_5/U/ET.joblib,R²
+Leaf_ET_50,S,ET,40,4000,48087,0.34180454848013486,0.3418045484801348,,True,fitted/Leaf_ET_50/S/ET.joblib,R²
+Leaf_ET_50,U,ET,40,4000,48087,0.6139053381165214,0.6139053381165214,,True,fitted/Leaf_ET_50/U/ET.joblib,R²
+Leaf_Tree_1,S,Tree,40,4000,48087,-0.02824383809822617,-0.0282438380982261,,True,fitted/Leaf_Tree_1/S/Tree.joblib,R²
+Leaf_Tree_1,U,Tree,40,4000,48087,0.3613660935491323,0.3613660935491323,,True,fitted/Leaf_Tree_1/U/Tree.joblib,R²
+Leaf_Tree_10,S,Tree,40,4000,48087,0.24535849376570285,0.2453584937657028,,True,fitted/Leaf_Tree_10/S/Tree.joblib,R²
+Leaf_Tree_10,U,Tree,40,4000,48087,0.5445052049945736,0.5445052049945736,,True,fitted/Leaf_Tree_10/U/Tree.joblib,R²
+Leaf_Tree_100,S,Tree,40,4000,48087,0.28784689985719825,0.2878468998571982,,True,fitted/Leaf_Tree_100/S/Tree.joblib,R²
+Leaf_Tree_100,U,Tree,40,4000,48087,0.5816626081642466,0.5816626081642466,,True,fitted/Leaf_Tree_100/U/Tree.joblib,R²
+Leaf_Tree_181,S,Tree,40,4000,48087,0.2726655130038067,0.2726655130038067,,True,fitted/Leaf_Tree_181/S/Tree.joblib,R²
+Leaf_Tree_181,U,Tree,40,4000,48087,0.5563165120473048,0.5563165120473048,,True,fitted/Leaf_Tree_181/U/Tree.joblib,R²
+Leaf_Tree_2,S,Tree,40,4000,48087,0.016760421129916603,0.0167604211299166,,True,fitted/Leaf_Tree_2/S/Tree.joblib,R²
+Leaf_Tree_2,U,Tree,40,4000,48087,0.34535464548465755,0.3453546454846575,,True,fitted/Leaf_Tree_2/U/Tree.joblib,R²
+Leaf_Tree_25,S,Tree,40,4000,48087,0.3080834899643967,0.3080834899643967,,True,fitted/Leaf_Tree_25/S/Tree.joblib,R²
+Leaf_Tree_25,U,Tree,40,4000,48087,0.5848598418030833,0.5848598418030833,,True,fitted/Leaf_Tree_25/U/Tree.joblib,R²
+Leaf_Tree_5,S,Tree,40,4000,48087,0.15674582144866467,0.1567458214486646,,True,fitted/Leaf_Tree_5/S/Tree.joblib,R²
+Leaf_Tree_5,U,Tree,40,4000,48087,0.4868246960981867,0.4868246960981867,,True,fitted/Leaf_Tree_5/U/Tree.joblib,R²
+Leaf_Tree_50,S,Tree,40,4000,48087,0.326227475663188,0.326227475663188,,True,fitted/Leaf_Tree_50/S/Tree.joblib,R²
+Leaf_Tree_50,U,Tree,40,4000,48087,0.5855313038709447,0.5855313038709447,,True,fitted/Leaf_Tree_50/U/Tree.joblib,R²
+Repeat_Boosted63_51,S,Boosted63,40,4000,48087,0.5330052625655597,0.5330052625655597,,True,fitted/Repeat_Boosted63_51/S/Boosted63.joblib,R²
+Repeat_Boosted63_51,U,Boosted63,40,4000,48087,0.7019087675501944,0.7019087675501944,,True,fitted/Repeat_Boosted63_51/U/Boosted63.joblib,R²
+Repeat_Boosted63_52,S,Boosted63,40,4000,48087,0.530832501995803,0.530832501995803,,True,fitted/Repeat_Boosted63_52/S/Boosted63.joblib,R²
+Repeat_Boosted63_52,U,Boosted63,40,4000,48087,0.7037737061851952,0.7037737061851952,,True,fitted/Repeat_Boosted63_52/U/Boosted63.joblib,R²
+Repeat_Boosted63_53,S,Boosted63,40,4000,48087,0.5372540009499354,0.5372540009499354,,True,fitted/Repeat_Boosted63_53/S/Boosted63.joblib,R²
+Repeat_Boosted63_53,U,Boosted63,40,4000,48087,0.7053153586199967,0.7053153586199967,,True,fitted/Repeat_Boosted63_53/U/Boosted63.joblib,R²
+Repeat_Boosted63_54,S,Boosted63,40,4000,48087,0.528429738754554,0.528429738754554,,True,fitted/Repeat_Boosted63_54/S/Boosted63.joblib,R²
+Repeat_Boosted63_54,U,Boosted63,40,4000,48087,0.7069020551655427,0.7069020551655427,,True,fitted/Repeat_Boosted63_54/U/Boosted63.joblib,R²
+Repeat_Boosted63_55,S,Boosted63,40,4000,48087,0.5350203134748719,0.5350203134748719,,True,fitted/Repeat_Boosted63_55/S/Boosted63.joblib,R²
+Repeat_Boosted63_55,U,Boosted63,40,4000,48087,0.6969668022457962,0.6969668022457962,,True,fitted/Repeat_Boosted63_55/U/Boosted63.joblib,R²
+Repeat_CatBoost_51,S,CatBoost,40,4000,48087,0.532836838972429,0.532836838972429,,True,fitted/Repeat_CatBoost_51/S/CatBoost.joblib,R²
+Repeat_CatBoost_51,U,CatBoost,40,4000,48087,0.7097262279949565,0.7097262279949565,,True,fitted/Repeat_CatBoost_51/U/CatBoost.joblib,R²
+Repeat_CatBoost_52,S,CatBoost,40,4000,48087,0.5220402418408011,0.5220402418408011,,True,fitted/Repeat_CatBoost_52/S/CatBoost.joblib,R²
+Repeat_CatBoost_52,U,CatBoost,40,4000,48087,0.7053183314745197,0.7053183314745197,,True,fitted/Repeat_CatBoost_52/U/CatBoost.joblib,R²
+Repeat_CatBoost_53,S,CatBoost,40,4000,48087,0.5362710678056356,0.5362710678056356,,True,fitted/Repeat_CatBoost_53/S/CatBoost.joblib,R²
+Repeat_CatBoost_53,U,CatBoost,40,4000,48087,0.7163822820838839,0.7163822820838839,,True,fitted/Repeat_CatBoost_53/U/CatBoost.joblib,R²
+Repeat_CatBoost_54,S,CatBoost,40,4000,48087,0.5344641420012373,0.5344641420012373,,True,fitted/Repeat_CatBoost_54/S/CatBoost.joblib,R²
+Repeat_CatBoost_54,U,CatBoost,40,4000,48087,0.70461892933665,0.70461892933665,,True,fitted/Repeat_CatBoost_54/U/CatBoost.joblib,R²
+Repeat_CatBoost_55,S,CatBoost,40,4000,48087,0.530324004713081,0.530324004713081,,True,fitted/Repeat_CatBoost_55/S/CatBoost.joblib,R²
+Repeat_CatBoost_55,U,CatBoost,40,4000,48087,0.7075497474780242,0.7075497474780242,,True,fitted/Repeat_CatBoost_55/U/CatBoost.joblib,R²
+Repeat_DART_51,S,DART,40,4000,48087,0.5392447005920993,0.5392447005920993,,True,fitted/Repeat_DART_51/S/DART.joblib,R²
+Repeat_DART_51,U,DART,40,4000,48087,0.6958754023773581,0.6958754023773581,,True,fitted/Repeat_DART_51/U/DART.joblib,R²
+Repeat_DART_52,S,DART,40,4000,48087,0.5278430156270673,0.5278430156270673,,True,fitted/Repeat_DART_52/S/DART.joblib,R²
+Repeat_DART_52,U,DART,40,4000,48087,0.6985842235859301,0.6985842235859301,,True,fitted/Repeat_DART_52/U/DART.joblib,R²
+Repeat_DART_53,S,DART,40,4000,48087,0.5419388546732888,0.5419388546732888,,True,fitted/Repeat_DART_53/S/DART.joblib,R²
+Repeat_DART_53,U,DART,40,4000,48087,0.7107212352025444,0.7107212352025444,,True,fitted/Repeat_DART_53/U/DART.joblib,R²
+Repeat_DART_54,S,DART,40,4000,48087,0.5320898405039753,0.5320898405039753,,True,fitted/Repeat_DART_54/S/DART.joblib,R²
+Repeat_DART_54,U,DART,40,4000,48087,0.699484135052978,0.699484135052978,,True,fitted/Repeat_DART_54/U/DART.joblib,R²
+Repeat_DART_55,S,DART,40,4000,48087,0.536798008190106,0.536798008190106,,True,fitted/Repeat_DART_55/S/DART.joblib,R²
+Repeat_DART_55,U,DART,40,4000,48087,0.7014952546828317,0.7014952546828317,,True,fitted/Repeat_DART_55/U/DART.joblib,R²
+Repeat_LightGBM_51,S,LightGBM,40,4000,48087,0.53136361617267,0.53136361617267,,True,fitted/Repeat_LightGBM_51/S/LightGBM.joblib,R²
+Repeat_LightGBM_51,U,LightGBM,40,4000,48087,0.6973997940201561,0.6973997940201561,,True,fitted/Repeat_LightGBM_51/U/LightGBM.joblib,R²
+Repeat_LightGBM_52,S,LightGBM,40,4000,48087,0.5302414088560431,0.5302414088560431,,True,fitted/Repeat_LightGBM_52/S/LightGBM.joblib,R²
+Repeat_LightGBM_52,U,LightGBM,40,4000,48087,0.7027885988992406,0.7027885988992406,,True,fitted/Repeat_LightGBM_52/U/LightGBM.joblib,R²
+Repeat_LightGBM_53,S,LightGBM,40,4000,48087,0.5362058432277315,0.5362058432277315,,True,fitted/Repeat_LightGBM_53/S/LightGBM.joblib,R²
+Repeat_LightGBM_53,U,LightGBM,40,4000,48087,0.7055736082325779,0.7055736082325779,,True,fitted/Repeat_LightGBM_53/U/LightGBM.joblib,R²
+Repeat_LightGBM_54,S,LightGBM,40,4000,48087,0.5284505882853217,0.5284505882853217,,True,fitted/Repeat_LightGBM_54/S/LightGBM.joblib,R²
+Repeat_LightGBM_54,U,LightGBM,40,4000,48087,0.7026382190283691,0.7026382190283691,,True,fitted/Repeat_LightGBM_54/U/LightGBM.joblib,R²
+Repeat_LightGBM_55,S,LightGBM,40,4000,48087,0.5364615893800915,0.5364615893800915,,True,fitted/Repeat_LightGBM_55/S/LightGBM.joblib,R²
+Repeat_LightGBM_55,U,LightGBM,40,4000,48087,0.6963451054974636,0.6963451054974636,,True,fitted/Repeat_LightGBM_55/U/LightGBM.joblib,R²
+Repeat_XGBoost_51,S,XGBoost,40,4000,48087,0.5332723607833649,0.5332723607833649,,True,fitted/Repeat_XGBoost_51/S/XGBoost.joblib,R²
+Repeat_XGBoost_51,U,XGBoost,40,4000,48087,0.6909249137985356,0.6909249137985356,,True,fitted/Repeat_XGBoost_51/U/XGBoost.joblib,R²
+Repeat_XGBoost_52,S,XGBoost,40,4000,48087,0.528361271576483,0.528361271576483,,True,fitted/Repeat_XGBoost_52/S/XGBoost.joblib,R²
+Repeat_XGBoost_52,U,XGBoost,40,4000,48087,0.6993812552383329,0.6993812552383329,,True,fitted/Repeat_XGBoost_52/U/XGBoost.joblib,R²
+Repeat_XGBoost_53,S,XGBoost,40,4000,48087,0.5392703018382288,0.5392703018382288,,True,fitted/Repeat_XGBoost_53/S/XGBoost.joblib,R²
+Repeat_XGBoost_53,U,XGBoost,40,4000,48087,0.7050663507902722,0.7050663507902722,,True,fitted/Repeat_XGBoost_53/U/XGBoost.joblib,R²
+Repeat_XGBoost_54,S,XGBoost,40,4000,48087,0.5290683720514203,0.5290683720514203,,True,fitted/Repeat_XGBoost_54/S/XGBoost.joblib,R²
+Repeat_XGBoost_54,U,XGBoost,40,4000,48087,0.6964304595188304,0.6964304595188304,,True,fitted/Repeat_XGBoost_54/U/XGBoost.joblib,R²
+Repeat_XGBoost_55,S,XGBoost,40,4000,48087,0.5323694171921725,0.5323694171921725,,True,fitted/Repeat_XGBoost_55/S/XGBoost.joblib,R²
+Repeat_XGBoost_55,U,XGBoost,40,4000,48087,0.6966938030513081,0.6966938030513081,,True,fitted/Repeat_XGBoost_55/U/XGBoost.joblib,R²
+Replicate_51,Kc,LightGBM,40,4000,48087,0.7132473267624593,0.7132473267624593,0.0,True,fitted/Replicate_51/Kc/LightGBM.joblib,Predictions
+Replicate_51,Kw,LightGBM,40,4000,48087,0.5089590355117593,0.5089590355117593,0.0,True,fitted/Replicate_51/Kw/LightGBM.joblib,Predictions
+Replicate_51,S,LightGBM,40,4000,48087,0.5322612506212057,0.5322612506212057,0.0,True,fitted/Replicate_51/S/LightGBM.joblib,Predictions
+Replicate_51,U,LightGBM,40,4000,48087,0.7014436375747055,0.7014436375747055,0.0,True,fitted/Replicate_51/U/LightGBM.joblib,Predictions
+Replicate_52,Kc,LightGBM,40,4000,48087,0.7086097453938399,0.7086097453938399,0.0,True,fitted/Replicate_52/Kc/LightGBM.joblib,Predictions
+Replicate_52,Kw,LightGBM,40,4000,48087,0.5047586060569308,0.5047586060569308,0.0,True,fitted/Replicate_52/Kw/LightGBM.joblib,Predictions
+Replicate_52,S,LightGBM,40,4000,48087,0.5330343573740257,0.5330343573740257,0.0,True,fitted/Replicate_52/S/LightGBM.joblib,Predictions
+Replicate_52,U,LightGBM,40,4000,48087,0.6988349816865387,0.6988349816865387,0.0,True,fitted/Replicate_52/U/LightGBM.joblib,Predictions
+Replicate_53,Kc,LightGBM,40,4000,48087,0.71072267133103,0.71072267133103,0.0,True,fitted/Replicate_53/Kc/LightGBM.joblib,Predictions
+Replicate_53,Kw,LightGBM,40,4000,48087,0.5092382773963159,0.5092382773963159,0.0,True,fitted/Replicate_53/Kw/LightGBM.joblib,Predictions
+Replicate_53,S,LightGBM,40,4000,48087,0.5342651052227416,0.5342651052227416,0.0,True,fitted/Replicate_53/S/LightGBM.joblib,Predictions
+Replicate_53,U,LightGBM,40,4000,48087,0.7025740372871205,0.7025740372871205,0.0,True,fitted/Replicate_53/U/LightGBM.joblib,Predictions
+Replicate_54,Kc,LightGBM,40,4000,48087,0.7133786717136574,0.7133786717136574,0.0,True,fitted/Replicate_54/Kc/LightGBM.joblib,Predictions
+Replicate_54,Kw,LightGBM,40,4000,48087,0.5023366386685781,0.5023366386685781,0.0,True,fitted/Replicate_54/Kw/LightGBM.joblib,Predictions
+Replicate_54,S,LightGBM,40,4000,48087,0.5321296802843369,0.5321296802843369,0.0,True,fitted/Replicate_54/S/LightGBM.joblib,Predictions
+Replicate_54,U,LightGBM,40,4000,48087,0.7023136547352409,0.7023136547352409,0.0,True,fitted/Replicate_54/U/LightGBM.joblib,Predictions
+Replicate_55,Kc,LightGBM,40,4000,48087,0.7121851488031846,0.7121851488031846,0.0,True,fitted/Replicate_55/Kc/LightGBM.joblib,Predictions
+Replicate_55,Kw,LightGBM,40,4000,48087,0.5099566351470187,0.5099566351470187,0.0,True,fitted/Replicate_55/Kw/LightGBM.joblib,Predictions
+Replicate_55,S,LightGBM,40,4000,48087,0.5376485438589049,0.5376485438589049,0.0,True,fitted/Replicate_55/S/LightGBM.joblib,Predictions
+Replicate_55,U,LightGBM,40,4000,48087,0.6996501551784436,0.6996501551784436,0.0,True,fitted/Replicate_55/U/LightGBM.joblib,Predictions
+Scale_20000,Kc,LightGBM,40,20000,48087,0.7779945635653013,0.7779945635653013,0.0,True,fitted/Scale_20000/Kc/LightGBM.joblib,Predictions
+Scale_20000,Kw,LightGBM,40,20000,48087,0.6063774816647303,0.6063774816647303,0.0,True,fitted/Scale_20000/Kw/LightGBM.joblib,Predictions
+Scale_20000,Qc,LightGBM,40,20000,48087,0.8069289767722467,0.8069289767722467,0.0,True,fitted/Scale_20000/Qc/LightGBM.joblib,Predictions
+Scale_20000,Qw,LightGBM,40,20000,48087,0.5866250208267634,0.5866250208267634,0.0,True,fitted/Scale_20000/Qw/LightGBM.joblib,Predictions
+Scale_20000,S,LightGBM,40,20000,48087,0.6253981555577826,0.6253981555577826,0.0,True,fitted/Scale_20000/S/LightGBM.joblib,Predictions
+Scale_20000,U,LightGBM,40,20000,48087,0.7707365866320626,0.7707365866320626,0.0,True,fitted/Scale_20000/U/LightGBM.joblib,Predictions
+Scale_4000,Kc,LightGBM,40,4000,48087,0.7097273733713598,0.7097273733713598,0.0,True,fitted/Scale_4000/Kc/LightGBM.joblib,Predictions
+Scale_4000,Kw,LightGBM,40,4000,48087,0.47740248739365376,0.4774024873936537,0.0,True,fitted/Scale_4000/Kw/LightGBM.joblib,Predictions
+Scale_4000,Qc,LightGBM,40,4000,48087,0.7586922856913003,0.7586922856913003,0.0,True,fitted/Scale_4000/Qc/LightGBM.joblib,Predictions
+Scale_4000,Qw,LightGBM,40,4000,48087,0.4622116978762044,0.4622116978762044,0.0,True,fitted/Scale_4000/Qw/LightGBM.joblib,Predictions
+Scale_4000,S,LightGBM,40,4000,48087,0.510290502963175,0.510290502963175,0.0,True,fitted/Scale_4000/S/LightGBM.joblib,Predictions
+Scale_4000,U,LightGBM,40,4000,48087,0.7030211682036127,0.7030211682036127,0.0,True,fitted/Scale_4000/U/LightGBM.joblib,Predictions
+Scale_80000,Kc,LightGBM,40,80000,48087,0.8101594893594639,0.8101594893594639,0.0,True,fitted/Scale_80000/Kc/LightGBM.joblib,Predictions
+Scale_80000,Kw,LightGBM,40,80000,48087,0.6463570965705429,0.6463570965705429,0.0,True,fitted/Scale_80000/Kw/LightGBM.joblib,Predictions
+Scale_80000,Qc,LightGBM,40,80000,48087,0.8253656278586965,0.8253656278586965,0.0,True,fitted/Scale_80000/Qc/LightGBM.joblib,Predictions
+Scale_80000,Qw,LightGBM,40,80000,48087,0.6258859310180298,0.6258859310180298,0.0,True,fitted/Scale_80000/Qw/LightGBM.joblib,Predictions
+Scale_80000,S,LightGBM,40,80000,48087,0.6614178767835979,0.6614178767835979,0.0,True,fitted/Scale_80000/S/LightGBM.joblib,Predictions
+Scale_80000,U,LightGBM,40,80000,48087,0.8023918912855774,0.8023918912855774,0.0,True,fitted/Scale_80000/U/LightGBM.joblib,Predictions
+Scale_ARCMOF,Kc,LightGBM,40,19473,220962,0.6611236771229236,0.6611236771229236,,True,fitted/Scale_ARCMOF/Kc/LightGBM.joblib,R²
+Scale_ARCMOF,Kw,LightGBM,40,19473,220962,0.14529827848126287,0.1452982784812628,,True,fitted/Scale_ARCMOF/Kw/LightGBM.joblib,R²
+Scale_ARCMOF,Qc,LightGBM,40,19473,220962,0.6673252268415473,0.6673252268415473,,True,fitted/Scale_ARCMOF/Qc/LightGBM.joblib,R²
+Scale_ARCMOF,Qw,LightGBM,40,19473,220962,0.09123142509439619,0.0912314250943961,,True,fitted/Scale_ARCMOF/Qw/LightGBM.joblib,R²
+Scale_ARCMOF,S,LightGBM,40,19473,220962,0.16666585768533437,0.1666658576853343,,True,fitted/Scale_ARCMOF/S/LightGBM.joblib,R²
+Scale_ARCMOF,U,LightGBM,40,19473,220962,0.6400148178579812,0.6400148178579812,,True,fitted/Scale_ARCMOF/U/LightGBM.joblib,R²
+Scale_AnionPillared,Kc,LightGBM,40,239552,883,0.5217623787688078,0.5217623787688078,,True,fitted/Scale_AnionPillared/Kc/LightGBM.joblib,R²
+Scale_AnionPillared,Kw,LightGBM,40,239552,883,-0.13067673480758413,-0.1306767348075841,,True,fitted/Scale_AnionPillared/Kw/LightGBM.joblib,R²
+Scale_AnionPillared,Qc,LightGBM,40,239552,883,0.6839457115776109,0.6839457115776109,,True,fitted/Scale_AnionPillared/Qc/LightGBM.joblib,R²
+Scale_AnionPillared,Qw,LightGBM,40,239552,883,-0.13462056963582403,-0.134620569635824,,True,fitted/Scale_AnionPillared/Qw/LightGBM.joblib,R²
+Scale_AnionPillared,S,LightGBM,40,239552,883,-0.24811817769273525,-0.2481181776927352,,True,fitted/Scale_AnionPillared/S/LightGBM.joblib,R²
+Scale_AnionPillared,U,LightGBM,40,239552,883,0.4329011935498964,0.4329011935498964,,True,fitted/Scale_AnionPillared/U/LightGBM.joblib,R²
+Scale_MixedCollection,Kc,LightGBM,40,228309,12126,0.6220904898054868,0.6220904898054868,,True,fitted/Scale_MixedCollection/Kc/LightGBM.joblib,R²
+Scale_MixedCollection,Kw,LightGBM,40,228309,12126,0.30998152325616424,0.3099815232561642,,True,fitted/Scale_MixedCollection/Kw/LightGBM.joblib,R²
+Scale_MixedCollection,Qc,LightGBM,40,228309,12126,0.713817387728465,0.713817387728465,,True,fitted/Scale_MixedCollection/Qc/LightGBM.joblib,R²
+Scale_MixedCollection,Qw,LightGBM,40,228309,12126,0.32869103221855434,0.3286910322185543,,True,fitted/Scale_MixedCollection/Qw/LightGBM.joblib,R²
+Scale_MixedCollection,S,LightGBM,40,228309,12126,0.3398422375575749,0.3398422375575749,,True,fitted/Scale_MixedCollection/S/LightGBM.joblib,R²
+Scale_MixedCollection,U,LightGBM,40,228309,12126,0.6207566206678393,0.6207566206678393,,True,fitted/Scale_MixedCollection/U/LightGBM.joblib,R²
+Scale_QMOF,Kc,LightGBM,40,233971,6464,0.44405647582815944,0.4440564758281594,,True,fitted/Scale_QMOF/Kc/LightGBM.joblib,R²
+Scale_QMOF,Kw,LightGBM,40,233971,6464,-0.17183175065355027,-0.1718317506535502,,True,fitted/Scale_QMOF/Kw/LightGBM.joblib,R²
+Scale_QMOF,Qc,LightGBM,40,233971,6464,0.7328297154320469,0.7328297154320469,,True,fitted/Scale_QMOF/Qc/LightGBM.joblib,R²
+Scale_QMOF,Qw,LightGBM,40,233971,6464,0.07784595720757126,0.0778459572075712,,True,fitted/Scale_QMOF/Qw/LightGBM.joblib,R²
+Scale_QMOF,S,LightGBM,40,233971,6464,-0.06991061827645662,-0.0699106182764566,,True,fitted/Scale_QMOF/S/LightGBM.joblib,R²
+Scale_QMOF,U,LightGBM,40,233971,6464,0.4337735978742241,0.4337735978742241,,True,fitted/Scale_QMOF/U/LightGBM.joblib,R²
+Scale_RDF,Kc,LightGBM,30,192348,48087,0.731327043781537,0.731327043781537,0.0,True,fitted/Scale_RDF/Kc/LightGBM.joblib,Predictions
+Scale_RDF,Kw,LightGBM,30,192348,48087,0.6397993016595371,0.6397993016595371,0.0,True,fitted/Scale_RDF/Kw/LightGBM.joblib,Predictions
+Scale_RDF,Qc,LightGBM,30,192348,48087,0.7551230811315282,0.7551230811315282,0.0,True,fitted/Scale_RDF/Qc/LightGBM.joblib,Predictions
+Scale_RDF,Qw,LightGBM,30,192348,48087,0.6170360373239151,0.6170360373239151,0.0,True,fitted/Scale_RDF/Qw/LightGBM.joblib,Predictions
+Scale_RDF,S,LightGBM,30,192348,48087,0.6574510452982762,0.6574510452982762,0.0,True,fitted/Scale_RDF/S/LightGBM.joblib,Predictions
+Scale_RDF,U,LightGBM,30,192348,48087,0.7186526659114414,0.7186526659114414,0.0,True,fitted/Scale_RDF/U/LightGBM.joblib,Predictions
+Scale_geom,Kc,LightGBM,10,192348,48087,0.6295793862268737,0.6295793862268737,0.0,True,fitted/Scale_geom/Kc/LightGBM.joblib,Predictions
+Scale_geom,Kw,LightGBM,10,192348,48087,0.0974359249371527,0.0974359249371527,0.0,True,fitted/Scale_geom/Kw/LightGBM.joblib,Predictions
+Scale_geom,Qc,LightGBM,10,192348,48087,0.6837143494151376,0.6837143494151376,0.0,True,fitted/Scale_geom/Qc/LightGBM.joblib,Predictions
+Scale_geom,Qw,LightGBM,10,192348,48087,0.10767357074029704,0.107673570740297,0.0,True,fitted/Scale_geom/Qw/LightGBM.joblib,Predictions
+Scale_geom,S,LightGBM,10,192348,48087,0.1583598897538565,0.1583598897538565,0.0,True,fitted/Scale_geom/S/LightGBM.joblib,Predictions
+Scale_geom,U,LightGBM,10,192348,48087,0.622093065809024,0.622093065809024,0.0,True,fitted/Scale_geom/U/LightGBM.joblib,Predictions
+Scale_unweighted,Kc,LightGBM,16,192348,48087,0.7459135243000432,0.7459135243000432,0.0,True,fitted/Scale_unweighted/Kc/LightGBM.joblib,Predictions
+Scale_unweighted,Kw,LightGBM,16,192348,48087,0.36988041079339484,0.3698804107933948,0.0,True,fitted/Scale_unweighted/Kw/LightGBM.joblib,Predictions
+Scale_unweighted,Qc,LightGBM,16,192348,48087,0.7665636928611026,0.7665636928611026,0.0,True,fitted/Scale_unweighted/Qc/LightGBM.joblib,Predictions
+Scale_unweighted,Qw,LightGBM,16,192348,48087,0.35722432790062175,0.3572243279006217,0.0,True,fitted/Scale_unweighted/Qw/LightGBM.joblib,Predictions
+Scale_unweighted,S,LightGBM,16,192348,48087,0.4163607186427848,0.4163607186427848,0.0,True,fitted/Scale_unweighted/S/LightGBM.joblib,Predictions
+Scale_unweighted,U,LightGBM,16,192348,48087,0.740884603674123,0.740884603674123,0.0,True,fitted/Scale_unweighted/U/LightGBM.joblib,Predictions
+Seed43,S,MLP,40,192348,48087,0.744262523819555,0.744262523819555,0.0,True,fitted/Seed43/S/MLP.joblib,Predictions
+Seed43,U,MLP,40,192348,48087,0.8329695079879471,0.8329695079879471,0.0,True,fitted/Seed43/U/MLP.joblib,Predictions
+Seed44,S,MLP,40,192348,48087,0.743686549420254,0.743686549420254,0.0,True,fitted/Seed44/S/MLP.joblib,Predictions
+Seed44,U,MLP,40,192348,48087,0.8312120022554804,0.8312120022554804,0.0,True,fitted/Seed44/U/MLP.joblib,Predictions
+Transfer_ARCMOF_Clean_fit,S,LightGBM,40,19472,220437,0.15764492500362925,0.1576449250036292,,True,fitted/Transfer_ARCMOF_Clean_fit/S/LightGBM.joblib,R²
+Transfer_ARCMOF_New_label,S,LightGBM,40,19473,220962,0.16200068059855466,0.1620006805985546,,True,fitted/Transfer_ARCMOF_New_label/S/LightGBM.joblib,R²
+Transfer_Random_Clean_fit,S,LightGBM,40,191934,47975,0.6733971278632498,0.6733971278632498,,True,fitted/Transfer_Random_Clean_fit/S/LightGBM.joblib,R²
+Transfer_Random_New_label,S,LightGBM,40,192348,48087,0.672445697380381,0.672445697380381,,True,fitted/Transfer_Random_New_label/S/LightGBM.joblib,R²

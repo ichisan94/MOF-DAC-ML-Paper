@@ -1,0 +1,8 @@
+rule,checks,hits,target
+Dual,66,27,79
+Joint,66,26,79
+Shared,62,26,79
+Dual only,4,1,79
+Joint only,4,0,79
+Joint100,100,31,79
+Union,70,27,79

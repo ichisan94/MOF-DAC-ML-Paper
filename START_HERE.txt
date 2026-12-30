@@ -1,0 +1,100 @@
+sorbaMOF | Direct air capture screening at 298 K
+Edgar Clyde R. Lopez
+Research files for the secondary analysis of 240,435 simulated metal–organic frameworks
+
+GETTING STARTED
+
+All result tables, prediction arrays and analysis code are included. Option A works with this ZIP alone. Options B and C require the full matrix. Extract sorbaMOF_Full_Descriptors.zip into this same root so that X.npy sits beside compact.npy in 06_Data.
+
+Extract the entire ZIP into a short local path. Open MANIFEST.xlsx for the folder guide, fit statistics and searchable file list. Use the expected refit paths from the extracted directory. The file list excludes the workbook and checksum list themselves. The package contains research data, figures, software and saved predictions. The manuscript and submission correspondence are separate.
+
+01_Results
+Open results/inventory.csv for the full library in joint rank order. Top_100 contains six single-response lists and overall.csv. Ranking_guide.txt explains units, ranking directions and ties. The joint score is the geometric mean of uptake and selectivity percentiles. A joint ranking and simultaneous membership in two independent top lists answer different questions.
+
+02_Figures
+Figure_index.csv maps Figures 1 to 8 and S1 to S50. Main and Supplementary contain the numbered manuscript figures. Parity includes the 23-configuration atlas, the five expanded comparisons and their individual pages. Graphical_Abstract contains the transparent PNG and vector PDF. Use the numbered figures for publication. The other plot directories retain source versions.
+
+03_Benchmark
+Start with results/development.csv, results/cv.csv, results/folds.csv and audit/large.csv. Predictions/Guide.txt describes original arrays and file naming. Model_registry.csv lists each historical fit, its feature count, fitting pool, evaluation sample, R² comparison and expected refit path. The training pool includes any internal validation subset.
+
+04_Analysis_Files
+Source contains the study code, fitting procedures, permutation programs, figure scripts, environment pins and conversion utilities. The three Python tools alongside Source verify the archive, prepare isolated working directories and run inference.
+
+05_Analysis
+See results/imp0.csv through imp5.csv for permutation importance in response order Qc, Kc, Qw, Kw, S, U. The other tables cover response associations, descriptor contrasts, discrepancies and ranking comparisons.
+
+06_Data
+Read Data_dictionary.txt before interpreting predictions. 06_Data/X.npy has 575 columns listed in cols. The compact matrix is compact.npy with 40 columns listed in names. Rows follow targets.csv. Use IDs.csv and splits.npz to map predictions to frameworks. Groups contains the three proxy classifications. The two example CSVs contain the first ten development records in scoring order.
+
+07_Sensitivity
+Results include grouping, model and seed changes, perturbations, restricted tests and bootstrap intervals. Predictions contains arrays for supplementary runs. Intervals conditional on fitted predictions do not capture all retraining uncertainty.
+
+08_Engineering
+Tables describe pore accessibility, frontier membership, uptake limits, pressure references and accessible volume. The linear pressure reference and heat filters cannot establish humid mixture or cyclic performance.
+
+09_Scenarios
+Compare the priority lists, water reassignments and perturbation draws. The complete library uses 2,405 records per top 1% list. The 48,087-row development partition uses 481. These are distinct populations.
+
+MODEL PROVENANCE AND VALIDATION
+
+The study retained predictions and code. The 1,076 historical fits were checked using the original procedures, inputs, seeds and partitions. Archived predictions and result tables remain the reference. This edition excludes all trained models. Paths in the registry refer to files created by option B, relative to its working directory.
+
+  138  Benchmark     23 configurations across six responses on the limited fitting budget
+  690  Fold0 to Fold4   Five cross-validation fits per configuration and response
+   30  Large40       Five estimators across six responses on 192,348 records
+    6  Full575       LightGBM using the full descriptor set
+    4  Seed43 and Seed44   Additional full-scale MLP fits for S and U
+  208  Diagnostic fits described below
+
+Scale groups cover descriptor subsets, sample sizes and excluded source collections. Group runs use Stem, Block and Net partitions. Repeat and Replicate vary fitting samples or seeds. Leaf changes the minimum leaf size. Fraction changes the feature sampling fraction. Transfer covers filtered fits and reconstructed selectivity labels. Control omits individual records. Equivalent fits reused across analyses appear once. Pilot tuning trials and intermediate optimizer states are not separate model files. IDs 13, 14 and 15 retain the code labels LSBoost, Boosted63 and PairBoost for histogram boosting with 21 leaves, 63 leaves and depth two, respectively.
+
+The registry reports earlier checks of the serialized models. Predictions denotes comparison against the original arrays using absolute and relative tolerances of 0.00001. R² denotes comparison with the archived score to an absolute tolerance of 0.0000001 when row predictions were unavailable. A blank maximum prediction difference signifies a score-only check. All scores use fitting scale. These checks assess reproduction, not independent validation. The development partition was examined during analysis.
+
+RUNNING THE SOFTWARE
+
+Use a trusted copy. Loading an untrusted joblib file can execute code. Check the files first. Commands below assume Python 3.12 on Linux or Windows Subsystem for Linux with Bash, starting at the extracted package root. Use a fresh virtual environment. The checksum tool uses only the standard library.
+
+  python 04_Analysis_Files/verify_files.py
+  python -m venv ../sorba_env
+  source ../sorba_env/bin/activate
+  python -m pip install -r 04_Analysis_Files/Source/requirements.txt
+
+Only after completing option B, return to the package root. Score a compact example and a full-descriptor example. Choose unused output paths.
+
+  python 04_Analysis_Files/predict.py --models ../sorba_fit/fitted Large40/U/MLP.joblib 06_Data/Example_compact.csv ../uptake.csv
+  python 04_Analysis_Files/predict.py --models ../sorba_fit/fitted Full575/S/LightGBM.joblib 06_Data/Example_full.csv ../selectivity.csv
+
+Use the part of the registry path after fitted/ as the first argument. Supply all required numeric columns by name in source units. The script selects the appropriate subset for the geometry, unweighted and radial descriptor models. Use the full example for Full575 and Fraction_575. Other groups accept compact inputs. Outputs include native values and, where applicable, log₁₀ predictions. The Transfer models marked New_label predict reconstructed selectivity. Use the main fits for routine scoring. Fold models support validation audits.
+
+REPLAY AND REFITTING
+
+Start each option at the extracted package root and choose a new destination. Allow several gigabytes for working files. Full retraining is computationally intensive. Individual procedures can vary slightly across platforms.
+
+A. Recreate merged prediction arrays, check metrics and regenerate selected result tables using saved predictions.
+
+  python 04_Analysis_Files/prepare.py replay ../sorba_replay
+  cd ../sorba_replay
+  bash replay.sh
+
+B. Refit and save all estimators. The argument sets the worker count for the main fitting loops. The fitted directory will contain joblib models with individual JSON checks.
+
+  python 04_Analysis_Files/prepare.py refit ../sorba_fit
+  cd ../sorba_fit
+  bash fit_all.sh 2
+
+C. Rebuild the computational study from the supplied matrices. Install a C++17 compiler named g++ for the randomization programs. Use a clean directory. Run option B separately if new serialized models are needed.
+
+  python 04_Analysis_Files/prepare.py rebuild ../sorba_rebuild
+  cd ../sorba_rebuild
+  bash revised_run.sh
+  bash extra_run.sh
+  python nature/plot.py
+
+Optional commands in the rebuilt directory are python predpack.py and python rankzip.py. These produce separate exports of the predictions and rankings.
+
+DATA CREDIT
+
+[1] S. Bonakala et al., “sorbaMOF DB,” ver. 1.0, Zenodo, doi: 10.5281/zenodo.20848031. https://doi.org/10.5281/zenodo.20848031
+Source data are licensed under CC BY 4.0. https://creativecommons.org/licenses/by/4.0/
+
+The source authors supplied simulations. This archive adds derived descriptors, splits, rankings, analyses and fit statistics. The external CSV and Parquet are excluded. The original Parquet conversion was not repeated. See 06_Data/Data_dictionary.txt for the CSV fingerprint and Source/convert_checked.py for the optional conversion check using DuckDB 1.4.3.

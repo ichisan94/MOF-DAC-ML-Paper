@@ -1,0 +1,59 @@
+﻿Figure,File,Caption or atlas page
+1,Main/Figure_01.png,Figure 1. CO₂ loading and ideal selectivity. (a) The line shows equality between the 40 Pa Henry estimate and simulated uptake in mmol g⁻¹. (b) Selectivity decreases as water affinity rises. Both Henry constants use mol kg⁻¹ Pa⁻¹. Hexagon color varies from purple to yellow with increasing log count.
+2,Main/Figure_02.png,"Figure 2. Observed overlap and two conditional comparisons. (a) Means and central 95% ranges for independent lists, label matching within source, aperture and density groups, and reassigned water slopes. (b) Distribution from 10,000 water permutations. All comparisons use 2,405 places per response. The water comparison uses the reconstructed ratio throughout."
+3,Main/Figure_03.png,"Figure 3. Upper to lower quartile ratios of geometric means for the normalized short-range polarizability descriptor. The first five comparisons condition on aperture and density within sources. The final two pool the groups across sources after adding cavity size and then accessible volume fraction. Whiskers span the middle 95% of 1,000 group resamples."
+4,Main/Figure_04.png,Figure 4. Maximum simulated uptake as the minimum selectivity rises. Every curve recomputes nondominance after filtering. Area requires positive probe-accessible surface area. A35 also requires PLD ≥ 3.5 Å. AW requires area and |Qw| < 44 kJ mol⁻¹. AW35 and AW40 add aperture floors of 3.5 and 4.0 Å. Curves coincide where the same record sets the bound.
+5,Main/Figure_05.png,"Figure 5. Development R² and number recovered among 481 leaders. Shading is clipped at zero for negative R² values. The last row is a separate 192,348-row compact model. All columns follow Table 1. Supplementary Section S5 reports fitting, pooled validation and development errors."
+6,Main/Figure_06.png,"Figure 6. Parity plots for compact LightGBM models trained on 192,348 records. Both axes use signed heat values or log₁₀ of the numerical response in the units of Table 1. The dashed line indicates equality. Hexagons represent counts on a logarithmic color scale. Supplementary Figures S23–S45 show the 138 benchmark comparisons and Figures S46–S50 show the 30 large-sample comparisons."
+7,Main/Figure_07.png,Figure 7. Five leading predictors per response for the compact fit. Blue indicates geometric variables and teal denotes radial means. Error bars are one standard deviation over five permutations. Radial labels give the weighting and starting distance in Å.
+8,Main/Figure_08.png,Figure 8. Development scores after changing inputs and R² after withholding each source. The color scale spans −1 to 1 to include negative R² values. The two panels use the same six response definitions. Source-specific training sizes and rank correlations appear in Supplementary Section S7.
+S1,Supplementary/Figure_S01.png,Fig. S1. Simulation responses against the leading inputs for Qc. Heats use signed native values. Other responses are shown as base-10 logarithms of their numerical values in the stated units.
+S2,Supplementary/Figure_S02.png,Fig. S2. Simulation responses against the leading inputs for Kc. Heats use signed native values. Other responses are shown as base-10 logarithms of their numerical values in the stated units.
+S3,Supplementary/Figure_S03.png,Fig. S3. Simulation responses against the leading inputs for Qw. Heats use signed native values. Other responses are shown as base-10 logarithms of their numerical values in the stated units.
+S4,Supplementary/Figure_S04.png,Fig. S4. Simulation responses against the leading inputs for Kw. Heats use signed native values. Other responses are shown as base-10 logarithms of their numerical values in the stated units.
+S5,Supplementary/Figure_S05.png,Fig. S5. Simulation responses against the leading inputs for S. Heats use signed native values. Other responses are shown as base-10 logarithms of their numerical values in the stated units.
+S6,Supplementary/Figure_S06.png,Fig. S6. Simulation responses against the leading inputs for U. Heats use signed native values. Other responses are shown as base-10 logarithms of their numerical values in the stated units.
+S7,Supplementary/Figure_S07.png,Fig. S7. Matched contrasts for weighted radial means divided by the corresponding unweighted mean. The horizontal axis gives the lower edge of each interval. Positive responses are log₁₀ differences. Signed heats are absolute-scale differences.
+S8,Supplementary/Figure_S08.png,"Figure S8. Henry extrapolation and the size of the screening list. (a) Median ratio of simulated to estimated uptake, with the 10th to 90th percentile band. (b) Fractions below half and above twice the Henry estimate. Each point includes the indicated number of structures with the largest Kc."
+S9,Supplementary/Figure_S09.png,Figure S9. Source representation and the choice of reference population. (a) Share of each list divided by the collection’s share of all structures. Unity indicates proportional representation. (b) Fraction of uptake leaders that also lead in selectivity using global cutoffs or new 1% cutoffs within each collection.
+S10,Supplementary/Figure_S10.png,"Figure S10. Directional screening across the six responses. (a) Shared identifiers for each pair of 2,405-member lists, using the preferences in Table 1. (b) Median Henry constants in the four disjoint subsets defined by uptake and selectivity membership."
+S11,Supplementary/Figure_S11.png,"Figure S11. Median responses in ten equal-frequency PLD groups. Points are at the group median aperture. Signed heats use kJ mol⁻¹, Henry constants use mol kg⁻¹ Pa⁻¹ and U uses mmol g⁻¹. Positive responses have logarithmic vertical axes. Connecting lines guide the eye."
+S12,Supplementary/Figure_S12.png,"Figure S12. Rank associations for selected descriptors and all six responses. Left, full-library correlations. Right, correlations after subtracting group mean ranks within source, aperture and density groups. A suffix of 2 denotes the 2 to <3 Å radial band. ASA is accessible surface area and AVF is accessible volume fraction."
+S13,Supplementary/Figure_S13.png,Figure S13. Sensitivity of the 100-member joint list to uptake weight and additional screening criteria. The left panel counts overlap after reranking. The right panel counts original candidates that satisfy both thresholds before replacements are made.
+S14,Supplementary/Figure_S14.png,Figure S14. Joint-list retention and frontier size in 500 independent perturbations. Numbers above bars count scenarios. The first panel tracks the identities of the original top 100. The second counts every nondominated structure after perturbation.
+S15,Supplementary/Figure_S15.png,Figure S15. Eligibility and verification workload. Area requires positive accessible area and water requires |Qw| below 44 kJ mol⁻¹. Both applies the two rules together. The final two bars add the indicated PLD floor. The right panel gives the last original rank required to fill 100 positions.
+S16,Supplementary/Figure_S16.png,"Figure S16. Development recovery after model selection within training. The three procedures choose a model by pooled RMSE, overlap at 1% or overlap at 100. Each then predicts the same development population. The recovery budget differs between panels."
+S17,Supplementary/Figure_S17.png,"Figure S17. Mean favorable-direction error within ordered development groups. Positive values indicate that the predictions understate the favorable reference response. The remaining group contains ranks 12,023 to 48,087. These groups use simulated ranks and serve as retrospective diagnostics."
+S18,Supplementary/Figure_S18.png,Figure S18. Reference leaders recovered as the number of predicted structures inspected increases. Each curve holds the reference population fixed at 100 or 481. Joint refers to the geometric mean of the two percentile scores.
+S19,Supplementary/Figure_S19.png,Figure S19. Recovery after combining prediction routes at a common verification budget. Each label gives the target list size followed by the number of distinct structures in the union. The two single-route lists are extended to the same length as the union.
+S20,Supplementary/Figure_S20.png,Figure S20. Two definitions of successful joint screening. The left panel reports recovery of the highest geometric scores. The right panel requires membership in both individual 1% lists. Numeric labels designate training sample sizes for compact models. The other rows use all training structures.
+S21,Supplementary/Figure_S21.png,"Figure S21. Nested fitting samples and a common development set. Left, fitting-scale R². Right, the corresponding recovery of 481 reference leaders. Each point represents one fit per response and sample size."
+S22,Supplementary/Figure_S22.png,Figure S22. Performance within each collection under random assignment and complete source exclusion. The mixed split evaluates only the development members of each source. The second fit evaluates every member after excluding the source from training. The comparison changes the training sample and the evaluation population.
+S23,Parity/Figure_S23.png,Parity/Parity_atlas.pdf page 1
+S24,Parity/Figure_S24.png,Parity/Parity_atlas.pdf page 2
+S25,Parity/Figure_S25.png,Parity/Parity_atlas.pdf page 3
+S26,Parity/Figure_S26.png,Parity/Parity_atlas.pdf page 4
+S27,Parity/Figure_S27.png,Parity/Parity_atlas.pdf page 5
+S28,Parity/Figure_S28.png,Parity/Parity_atlas.pdf page 6
+S29,Parity/Figure_S29.png,Parity/Parity_atlas.pdf page 7
+S30,Parity/Figure_S30.png,Parity/Parity_atlas.pdf page 8
+S31,Parity/Figure_S31.png,Parity/Parity_atlas.pdf page 9
+S32,Parity/Figure_S32.png,Parity/Parity_atlas.pdf page 10
+S33,Parity/Figure_S33.png,Parity/Parity_atlas.pdf page 11
+S34,Parity/Figure_S34.png,Parity/Parity_atlas.pdf page 12
+S35,Parity/Figure_S35.png,Parity/Parity_atlas.pdf page 13
+S36,Parity/Figure_S36.png,Parity/Parity_atlas.pdf page 14
+S37,Parity/Figure_S37.png,Parity/Parity_atlas.pdf page 15
+S38,Parity/Figure_S38.png,Parity/Parity_atlas.pdf page 16
+S39,Parity/Figure_S39.png,Parity/Parity_atlas.pdf page 17
+S40,Parity/Figure_S40.png,Parity/Parity_atlas.pdf page 18
+S41,Parity/Figure_S41.png,Parity/Parity_atlas.pdf page 19
+S42,Parity/Figure_S42.png,Parity/Parity_atlas.pdf page 20
+S43,Parity/Figure_S43.png,Parity/Parity_atlas.pdf page 21
+S44,Parity/Figure_S44.png,Parity/Parity_atlas.pdf page 22
+S45,Parity/Figure_S45.png,Parity/Parity_atlas.pdf page 23
+S46,Parity/Figure_S46.png,Parity/Expanded_parity.pdf page 1
+S47,Parity/Figure_S47.png,Parity/Expanded_parity.pdf page 2
+S48,Parity/Figure_S48.png,Parity/Expanded_parity.pdf page 3
+S49,Parity/Figure_S49.png,Parity/Expanded_parity.pdf page 4
+S50,Parity/Figure_S50.png,Parity/Expanded_parity.pdf page 5

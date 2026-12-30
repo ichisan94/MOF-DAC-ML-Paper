@@ -1,0 +1,15 @@
+from rank import *
+u,s=R[5],R[4];n=2405;ids=top(s,n);th=np.sort(u)[-n];m=sum(u>th);b=sum(u==th);a=sum(u[ids]>th);c=sum(u[ids]==th)
+print('boundary',a,c,m,b,a+max(0,n-m-b+c),a+min(c,n-m))
+print('u vs s joint',sum((s>=s[ids[-1]])&(u>=th)))
+t=pd.read_csv('results/inventory.csv');a=t.iloc[:2];print(a.score.diff().iloc[-1]);print(t.nlargest(100,'U').ASA.eq(0).sum(),t.nlargest(100,'S').ASA.eq(0).sum())
+print(t.nsmallest(100,'overall').groupby('source').size());print('s>1',sum(t.S>1))
+print(t[t.U>0.5].shape);print(sum((t.U>0.5)&(t.S>=100)))
+print('both 1%',D.source_db.iloc[list(set(top(u,n))&set(ids))].value_counts())
+print('fixed',t.loc[t.ID.isin(D.FrameworkName.iloc[list(set(top(u,n))&set(ids))]),['PLD','density','ASA','U','S','Qw']].median())
+print('high counts',[(j,sum((t.U>=th)&(t.S>=s[ids[-1]])&(t.PLD>=j)&(t.Qw>-44))) for j in [0,3.3,3.5,4]])
+print('dev',len(te))
+for name,cond in [('original',np.ones(len(t),bool)),('water',t.Qw>-44),('water_access',(t.Qw>-44)&(t.ASA>0)),('strict',(t.Qw>-44)&(t.ASA>0)&(t.PLD>=3.5)),('reported',(t.Qw>-44)&(t.U>.5)&(t.Qc< -40))]:
+ a=t[cond].copy();a['constrained_front']=np.isin(np.arange(len(a)),front(a.U.values,a.S.values));print(name,len(a),a.constrained_front.sum(),a.ID.iloc[0],sum(a.overall<=100))
+ a[a.constrained_front|(np.arange(len(a))<100)].to_csv('results/priority_'+name+'.csv',index=False)
+print('gate strict',t[(t.Qw>-44)&(t.ASA>0)&(t.PLD>=3.5)].iloc[:4][['ID','overall','U','S']])

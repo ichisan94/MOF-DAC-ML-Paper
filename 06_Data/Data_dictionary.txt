@@ -1,0 +1,12 @@
+S. Bonakala et al., sorbaMOF DB v1.0, https://doi.org/10.5281/zenodo.20848031, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. The authors of the source database produced the original simulations. Edgar Clyde R. Lopez conducted the secondary study. Data here are derived numerical representations of the supplied CSV, with identifiers and responses preserved in source order. The source CSV had 1,567,022,878 bytes and MD5 f18672fb67e3fec95575e9ff62e52baf. The original CSV and Parquet files are external. Conversion utilities in 04_Analysis_Files/Source require the original Parquet and DuckDB 1.4.3. Conversion from the external file was not rerun.
+
+The optional sorbaMOF_Full_Descriptors.zip supplies 06_Data/X.npy. Its SHA-256 is a2a2af16043f874fad0fbb7b3d693bdd7d2a5f35657abef24266dc92d1c533be. X.npy contains 240,435 rows and 575 float32 descriptor columns ordered as in cols. compact.npy contains the same records with 40 float64 values per record, ordered as in names. The first 10 describe geometry. The remaining 30 average five radial channels over six intervals. The exact extraction rules are in common.py. targets.csv contains the source name, provenance, flag and six simulation labels. IDs.csv and splits.npz record zero-based positions. A fold value of -1 denotes a development record. The group arrays use the same order and encode proxy groups rather than verified chemical identities.
+
+Response order and native units at 298 K
+Qc    signed CO₂ heat, kJ mol⁻¹
+Kc    CO₂ Henry constant, mol kg⁻¹ Pa⁻¹
+Qw    signed H₂O heat, kJ mol⁻¹
+Kw    H₂O Henry constant, mol kg⁻¹ Pa⁻¹
+S     deposited CO₂/H₂O selectivity, dimensionless
+U     CO₂ uptake at 40 Pa, mmol g⁻¹
+Only Qc and Qw use the native scale in fitted models. The other four outputs are log₁₀ values. Apply 10 raised to the prediction to obtain the native value. Names, source database and flags are not predictors.
